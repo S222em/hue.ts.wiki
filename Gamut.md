@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/color/Gamut.ts:14](https://github.com/S222em/hue.ts/blob/4b0d002/src/color/Gamut.ts#L14)
+[src/color/Gamut.ts:14](https://github.com/S222em/hue.ts/blob/0ee5950/src/color/Gamut.ts#L14)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/color/Gamut.ts:12](https://github.com/S222em/hue.ts/blob/4b0d002/src/color/Gamut.ts#L12)
+[src/color/Gamut.ts:12](https://github.com/S222em/hue.ts/blob/0ee5950/src/color/Gamut.ts#L12)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[src/color/Gamut.ts:11](https://github.com/S222em/hue.ts/blob/4b0d002/src/color/Gamut.ts#L11)
+[src/color/Gamut.ts:11](https://github.com/S222em/hue.ts/blob/0ee5950/src/color/Gamut.ts#L11)
 
 ___
 
@@ -56,4 +56,4 @@ ___
 
 #### Defined in
 
-[src/color/Gamut.ts:10](https://github.com/S222em/hue.ts/blob/4b0d002/src/color/Gamut.ts#L10)
+[src/color/Gamut.ts:10](https://github.com/S222em/hue.ts/blob/0ee5950/src/color/Gamut.ts#L10)
