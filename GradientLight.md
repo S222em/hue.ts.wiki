@@ -84,7 +84,7 @@ Represents a Hue light capable of gradients
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -100,7 +100,7 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L11)
 
 ___
 
@@ -116,7 +116,7 @@ Capabilities e.g. color range
 
 #### Defined in
 
-[src/structures/Light.ts:41](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L41)
+[src/structures/Light.ts:41](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L41)
 
 ___
 
@@ -132,7 +132,7 @@ Resolves colors between hex, rgb and xy format
 
 #### Defined in
 
-[src/structures/ColorLight.ts:15](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/ColorLight.ts#L15)
+[src/structures/ColorLight.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/ColorLight.ts#L15)
 
 ___
 
@@ -148,7 +148,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L15)
 
 ___
 
@@ -164,7 +164,7 @@ Extended type of the light e.g. color
 
 #### Defined in
 
-[src/structures/GradientLight.ts:10](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GradientLight.ts#L10)
+[src/structures/GradientLight.ts:10](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/GradientLight.ts#L10)
 
 ___
 
@@ -180,7 +180,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Light.ts:33](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L33)
+[src/structures/Light.ts:33](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L33)
 
 ## Accessors
 
@@ -200,7 +200,7 @@ ColorLight.brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:14](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/DimmableLight.ts#L14)
+[src/structures/DimmableLight.ts:14](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/DimmableLight.ts#L14)
 
 ___
 
@@ -220,7 +220,7 @@ ColorLight.color
 
 #### Defined in
 
-[src/structures/ColorLight.ts:20](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/ColorLight.ts#L20)
+[src/structures/ColorLight.ts:20](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/ColorLight.ts#L20)
 
 ___
 
@@ -240,7 +240,7 @@ ColorLight.device
 
 #### Defined in
 
-[src/structures/Light.ts:46](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L46)
+[src/structures/Light.ts:46](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L46)
 
 ___
 
@@ -260,7 +260,7 @@ ColorLight.deviceId
 
 #### Defined in
 
-[src/structures/Light.ts:53](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L53)
+[src/structures/Light.ts:53](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L53)
 
 ___
 
@@ -276,7 +276,7 @@ Current gradient
 
 #### Defined in
 
-[src/structures/GradientLight.ts:15](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GradientLight.ts#L15)
+[src/structures/GradientLight.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/GradientLight.ts#L15)
 
 ___
 
@@ -296,7 +296,7 @@ ColorLight.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Resource.ts#L16)
 
 ___
 
@@ -316,7 +316,7 @@ ColorLight.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/NamedResource.ts#L12)
 
 ___
 
@@ -336,7 +336,7 @@ ColorLight.room
 
 #### Defined in
 
-[src/structures/Light.ts:60](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L60)
+[src/structures/Light.ts:60](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L60)
 
 ___
 
@@ -356,7 +356,7 @@ ColorLight.roomId
 
 #### Defined in
 
-[src/structures/Light.ts:69](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L69)
+[src/structures/Light.ts:69](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L69)
 
 ___
 
@@ -376,7 +376,7 @@ ColorLight.temperature
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:15](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/TemperatureLight.ts#L15)
+[src/structures/TemperatureLight.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/TemperatureLight.ts#L15)
 
 ___
 
@@ -396,7 +396,7 @@ ColorLight.zones
 
 #### Defined in
 
-[src/structures/Light.ts:76](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L76)
+[src/structures/Light.ts:76](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L76)
 
 ## Methods
 
@@ -418,7 +418,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L34)
 
 ___
 
@@ -447,7 +447,7 @@ Edits this group with raw API data structure
 
 #### Defined in
 
-[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L234)
+[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L234)
 
 ___
 
@@ -475,7 +475,7 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L26)
 
 ___
 
@@ -503,7 +503,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L43)
 
 ___
 
@@ -529,7 +529,7 @@ Adds this light to a group
 
 #### Defined in
 
-[src/structures/Light.ts:137](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L137)
+[src/structures/Light.ts:137](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L137)
 
 ___
 
@@ -555,7 +555,7 @@ Edits this light with new data e.g. new name
 
 #### Defined in
 
-[src/structures/Light.ts:129](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L129)
+[src/structures/Light.ts:129](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L129)
 
 ___
 
@@ -575,7 +575,7 @@ Fetch this light from the bridge
 
 #### Defined in
 
-[src/structures/Light.ts:120](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L120)
+[src/structures/Light.ts:120](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L120)
 
 ___
 
@@ -595,7 +595,7 @@ this is ColorLight \| GradientLight
 
 #### Defined in
 
-[src/structures/Light.ts:216](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L216)
+[src/structures/Light.ts:216](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L216)
 
 ___
 
@@ -615,7 +615,7 @@ this is DimmableLight \| TemperatureLight \| ColorLight \| GradientLight
 
 #### Defined in
 
-[src/structures/Light.ts:193](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L193)
+[src/structures/Light.ts:193](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L193)
 
 ___
 
@@ -635,7 +635,7 @@ this is GradientLight
 
 #### Defined in
 
-[src/structures/Light.ts:223](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L223)
+[src/structures/Light.ts:223](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L223)
 
 ___
 
@@ -655,7 +655,7 @@ this is TemperatureLight \| ColorLight \| GradientLight
 
 #### Defined in
 
-[src/structures/Light.ts:207](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L207)
+[src/structures/Light.ts:207](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L207)
 
 ___
 
@@ -675,7 +675,7 @@ this is ColorLight
 
 #### Defined in
 
-[src/structures/Light.ts:179](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L179)
+[src/structures/Light.ts:179](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L179)
 
 ___
 
@@ -695,7 +695,7 @@ this is DimmableLight
 
 #### Defined in
 
-[src/structures/Light.ts:165](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L165)
+[src/structures/Light.ts:165](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L165)
 
 ___
 
@@ -715,7 +715,7 @@ this is GradientLight
 
 #### Defined in
 
-[src/structures/Light.ts:186](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L186)
+[src/structures/Light.ts:186](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L186)
 
 ___
 
@@ -735,7 +735,7 @@ Whether the light is on
 
 #### Defined in
 
-[src/structures/Light.ts:158](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L158)
+[src/structures/Light.ts:158](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L158)
 
 ___
 
@@ -755,7 +755,7 @@ this is TemperatureLight
 
 #### Defined in
 
-[src/structures/Light.ts:172](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L172)
+[src/structures/Light.ts:172](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L172)
 
 ___
 
@@ -781,7 +781,7 @@ Edits the on state of all lights to false
 
 #### Defined in
 
-[src/structures/Light.ts:105](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L105)
+[src/structures/Light.ts:105](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L105)
 
 ___
 
@@ -807,7 +807,7 @@ Edits the on state of all lights to true
 
 #### Defined in
 
-[src/structures/Light.ts:97](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L97)
+[src/structures/Light.ts:97](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L97)
 
 ___
 
@@ -833,7 +833,7 @@ Removes this light from a group
 
 #### Defined in
 
-[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L148)
+[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L148)
 
 ___
 
@@ -863,7 +863,7 @@ light.setBrightness(100);
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:39](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/DimmableLight.ts#L39)
+[src/structures/DimmableLight.ts:39](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/DimmableLight.ts#L39)
 
 ___
 
@@ -893,7 +893,7 @@ light.setColor('#58ff05');
 
 #### Defined in
 
-[src/structures/ColorLight.ts:51](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/ColorLight.ts#L51)
+[src/structures/ColorLight.ts:51](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/ColorLight.ts#L51)
 
 ___
 
@@ -919,7 +919,7 @@ light.setGradient(['#58ff05','#1411bf']);
 
 #### Defined in
 
-[src/structures/GradientLight.ts:45](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GradientLight.ts#L45)
+[src/structures/GradientLight.ts:45](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/GradientLight.ts#L45)
 
 ___
 
@@ -945,7 +945,7 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -975,7 +975,7 @@ light.setTemperature(light.capabilities.maxTemperature);
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:40](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/TemperatureLight.ts#L40)
+[src/structures/TemperatureLight.ts:40](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/TemperatureLight.ts#L40)
 
 ___
 
@@ -1005,7 +1005,7 @@ light.state({ on: true, gradient: ['#58ff05','#1411bf'] });
 
 #### Defined in
 
-[src/structures/GradientLight.ts:34](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GradientLight.ts#L34)
+[src/structures/GradientLight.ts:34](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/GradientLight.ts#L34)
 
 ___
 
@@ -1031,4 +1031,4 @@ Toggles the on state of all lights
 
 #### Defined in
 
-[src/structures/Light.ts:113](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Light.ts#L113)
+[src/structures/Light.ts:113](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Light.ts#L113)
