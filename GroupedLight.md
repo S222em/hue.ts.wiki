@@ -57,7 +57,7 @@ Represents a Hue grouped light
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -73,7 +73,7 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L11)
 
 ___
 
@@ -89,7 +89,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L15)
 
 ___
 
@@ -105,7 +105,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L14)
+[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L14)
 
 ## Accessors
 
@@ -121,7 +121,7 @@ Connected group
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:26](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L26)
+[src/structures/GroupedLight.ts:26](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L26)
 
 ___
 
@@ -137,7 +137,7 @@ Connected group ID
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:39](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L39)
+[src/structures/GroupedLight.ts:39](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L39)
 
 ___
 
@@ -157,7 +157,7 @@ Resource.id
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:19](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L19)
+[src/structures/GroupedLight.ts:19](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L19)
 
 ## Methods
 
@@ -179,7 +179,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L34)
 
 ___
 
@@ -207,7 +207,7 @@ Edits this group light with raw API data structure
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:95](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L95)
+[src/structures/GroupedLight.ts:95](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L95)
 
 ___
 
@@ -235,7 +235,7 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L26)
 
 ___
 
@@ -263,7 +263,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/Base.ts#L43)
 
 ___
 
@@ -283,7 +283,7 @@ Fetch this grouped light from the bridge
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:77](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L77)
+[src/structures/GroupedLight.ts:77](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L77)
 
 ___
 
@@ -299,7 +299,7 @@ Whether a light in the group is on
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:85](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L85)
+[src/structures/GroupedLight.ts:85](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L85)
 
 ___
 
@@ -315,7 +315,7 @@ Edits the on state of all lights to false
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:63](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L63)
+[src/structures/GroupedLight.ts:63](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L63)
 
 ___
 
@@ -331,7 +331,7 @@ Edits the on state of all lights to true
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L56)
+[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L56)
 
 ___
 
@@ -356,7 +356,7 @@ groupedLight.state({ on: true });
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:49](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L49)
+[src/structures/GroupedLight.ts:49](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L49)
 
 ___
 
@@ -372,4 +372,4 @@ Toggles the on state of all lights
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:70](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L70)
+[src/structures/GroupedLight.ts:70](https://github.com/S222em/hue.ts/blob/628c05a/src/structures/GroupedLight.ts#L70)

@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/types/api/common.ts:29](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/common.ts#L29)
+[src/types/api/common.ts:29](https://github.com/S222em/hue.ts/blob/628c05a/src/types/api/common.ts#L29)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:30](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/common.ts#L30)
+[src/types/api/common.ts:30](https://github.com/S222em/hue.ts/blob/628c05a/src/types/api/common.ts#L30)
