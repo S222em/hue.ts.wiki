@@ -64,20 +64,18 @@
 - [ApiZone](../wiki/ApiZone)
 - [BridgeEvents](../wiki/BridgeEvents)
 - [BridgeOptions](../wiki/BridgeOptions)
-- [DeviceEditOptions](../wiki/DeviceEditOptions)
+- [DeviceOptions](../wiki/DeviceOptions)
 - [GamutOptions](../wiki/GamutOptions)
-- [GroupEditOptions](../wiki/GroupEditOptions)
-- [GroupStateOptions](../wiki/GroupStateOptions)
-- [GroupedLightStateOptions](../wiki/GroupedLightStateOptions)
-- [LightEditOptions](../wiki/LightEditOptions)
+- [GroupOptions](../wiki/GroupOptions)
+- [LightOptions](../wiki/LightOptions)
 - [LightStateOptions](../wiki/LightStateOptions)
 - [ManagerOptions](../wiki/ManagerOptions)
 - [ResourceManagerOptions](../wiki/ResourceManagerOptions)
 - [RouteOptions](../wiki/RouteOptions)
 - [RouteRateLimitOptions](../wiki/RouteRateLimitOptions)
-- [SceneActionEditOptions](../wiki/SceneActionEditOptions)
+- [SceneActionOptions](../wiki/SceneActionOptions)
 - [SceneApplyOptions](../wiki/SceneApplyOptions)
-- [SceneEditOptions](../wiki/SceneEditOptions)
+- [SceneOptions](../wiki/SceneOptions)
 - [TransitionOptions](../wiki/TransitionOptions)
 
 ### Type aliases
@@ -96,7 +94,9 @@
 - [ApiScenePut](../wiki/Exports#apisceneput-1)
 - [ApiZoneGet](../wiki/Exports#apizoneget-1)
 - [ApiZonePut](../wiki/Exports#apizoneput-1)
+- [GroupStateOptions](../wiki/Exports#groupstateoptions-1)
 - [GroupedLightResolvable](../wiki/Exports#groupedlightresolvable-1)
+- [GroupedLightStateOptions](../wiki/Exports#groupedlightstateoptions-1)
 - [LightResolvable](../wiki/Exports#lightresolvable-1)
 - [RoomResolvable](../wiki/Exports#roomresolvable-1)
 - [RouteLike](../wiki/Exports#routelike-1)
@@ -109,16 +109,6 @@
 - [Events](../wiki/Exports#events-1)
 - [Routes](../wiki/Exports#routes-1)
 
-### Functions
-
-- [deviceEditTransformer](../wiki/Exports#deviceedittransformer-1)
-- [groupEditTransformer](../wiki/Exports#groupedittransformer-1)
-- [groupedLightStateTransformer](../wiki/Exports#groupedlightstatetransformer-1)
-- [lightEditTransformer](../wiki/Exports#lightedittransformer-1)
-- [lightStateTransformer](../wiki/Exports#lightstatetransformer-1)
-- [sceneActionEditTransformer](../wiki/Exports#sceneactionedittransformer-1)
-- [sceneEditTransformer](../wiki/Exports#sceneedittransformer-1)
-
 ## Type aliases
 
 ### ApiGroupedLightGet
@@ -127,7 +117,7 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/grouped_light.ts#L13)
+[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/grouped_light.ts#L13)
 
 ___
 
@@ -137,7 +127,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/grouped_light.ts#L14)
+[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/grouped_light.ts#L14)
 
 ___
 
@@ -147,7 +137,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/light.ts#L65)
+[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/light.ts#L65)
 
 ___
 
@@ -157,7 +147,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/light.ts#L66)
+[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/light.ts#L66)
 
 ___
 
@@ -173,7 +163,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/common.ts#L47)
+[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/common.ts#L47)
 
 ___
 
@@ -189,7 +179,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/common.ts#L48)
+[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/common.ts#L48)
 
 ___
 
@@ -199,7 +189,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/room.ts#L11)
+[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/room.ts#L11)
 
 ___
 
@@ -209,7 +199,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/room.ts#L12)
+[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/room.ts#L12)
 
 ___
 
@@ -219,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/scene.ts#L44)
+[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/scene.ts#L44)
 
 ___
 
@@ -229,7 +219,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/scene.ts#L42)
+[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/scene.ts#L42)
 
 ___
 
@@ -239,7 +229,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/scene.ts#L45)
+[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/scene.ts#L45)
 
 ___
 
@@ -249,7 +239,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/scene.ts#L43)
+[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/scene.ts#L43)
 
 ___
 
@@ -259,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/zone.ts#L11)
+[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/zone.ts#L11)
 
 ___
 
@@ -269,7 +259,17 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/types/api/zone.ts#L12)
+[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/fff92cf/src/types/api/zone.ts#L12)
+
+___
+
+### GroupStateOptions
+
+Ƭ **GroupStateOptions**: [`LightStateOptions`](../wiki/LightStateOptions)
+
+#### Defined in
+
+[src/structures/Group.ts:14](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Group.ts#L14)
 
 ___
 
@@ -279,7 +279,17 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/GroupedLight.ts#L8)
+[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/GroupedLight.ts#L8)
+
+___
+
+### GroupedLightStateOptions
+
+Ƭ **GroupedLightStateOptions**: `Pick`<[`LightStateOptions`](../wiki/LightStateOptions), ``"on"``\>
+
+#### Defined in
+
+[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/GroupedLight.ts#L10)
 
 ___
 
@@ -289,7 +299,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:19](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Light.ts#L19)
+[src/structures/Light.ts:18](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L18)
 
 ___
 
@@ -299,7 +309,7 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Room.ts#L9)
+[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Room.ts#L9)
 
 ___
 
@@ -309,7 +319,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/d5a8f26/src/bridge/rest/Route.ts#L3)
+[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/fff92cf/src/bridge/rest/Route.ts#L3)
 
 ___
 
@@ -319,7 +329,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Scene.ts#L11)
 
 ___
 
@@ -329,7 +339,7 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L8)
+[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Zone.ts#L8)
 
 ## Variables
 
@@ -339,7 +349,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/d5a8f26/src/bridge/Bridge.ts#L23)
+[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/fff92cf/src/bridge/Bridge.ts#L23)
 
 ___
 
@@ -380,7 +390,7 @@ ___
 
 #### Defined in
 
-[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/d5a8f26/src/util/Events.ts#L32)
+[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/fff92cf/src/util/Events.ts#L32)
 
 ___
 
@@ -402,148 +412,4 @@ ___
 
 #### Defined in
 
-[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/d5a8f26/src/util/Routes.ts#L6)
-
-## Functions
-
-### deviceEditTransformer
-
-▸ **deviceEditTransformer**(`options`): `ApiDevice`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`DeviceEditOptions`](../wiki/DeviceEditOptions) |
-
-#### Returns
-
-`ApiDevice`
-
-#### Defined in
-
-[src/transformers/DeviceEdit.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/DeviceEdit.ts#L7)
-
-___
-
-### groupEditTransformer
-
-▸ **groupEditTransformer**(`options`, `group`): [`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`GroupEditOptions`](../wiki/GroupEditOptions) |
-| `group` | [`Group`](../wiki/Group)<[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)\> |
-
-#### Returns
-
-[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
-
-#### Defined in
-
-[src/transformers/GroupEdit.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/GroupEdit.ts#L12)
-
-___
-
-### groupedLightStateTransformer
-
-▸ **groupedLightStateTransformer**(`options`): [`ApiGroupedLight`](../wiki/ApiGroupedLight)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`GroupedLightStateOptions`](../wiki/GroupedLightStateOptions) |
-
-#### Returns
-
-[`ApiGroupedLight`](../wiki/ApiGroupedLight)
-
-#### Defined in
-
-[src/transformers/GroupedLightState.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/GroupedLightState.ts#L7)
-
-___
-
-### lightEditTransformer
-
-▸ **lightEditTransformer**(`options`): [`ApiLight`](../wiki/ApiLight)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`LightEditOptions`](../wiki/LightEditOptions) |
-
-#### Returns
-
-[`ApiLight`](../wiki/ApiLight)
-
-#### Defined in
-
-[src/transformers/LightEdit.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightEdit.ts#L7)
-
-___
-
-### lightStateTransformer
-
-▸ **lightStateTransformer**(`options`, `light`): [`ApiLight`](../wiki/ApiLight)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`LightStateOptions`](../wiki/LightStateOptions) |
-| `light` | [`Light`](../wiki/Light) |
-
-#### Returns
-
-[`ApiLight`](../wiki/ApiLight)
-
-#### Defined in
-
-[src/transformers/LightState.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L12)
-
-___
-
-### sceneActionEditTransformer
-
-▸ **sceneActionEditTransformer**(`options`, `light`): [`ApiSceneAction`](../wiki/ApiSceneAction)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`SceneActionEditOptions`](../wiki/SceneActionEditOptions) |
-| `light` | [`Light`](../wiki/Light) |
-
-#### Returns
-
-[`ApiSceneAction`](../wiki/ApiSceneAction)
-
-#### Defined in
-
-[src/transformers/SceneActionEdit.ts:15](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L15)
-
-___
-
-### sceneEditTransformer
-
-▸ **sceneEditTransformer**(`options`, `scene`): [`ApiScene`](../wiki/ApiScene)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`SceneEditOptions`](../wiki/SceneEditOptions) |
-| `scene` | [`Scene`](../wiki/Scene) |
-
-#### Returns
-
-[`ApiScene`](../wiki/ApiScene)
-
-#### Defined in
-
-[src/transformers/SceneEdit.ts:10](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneEdit.ts#L10)
+[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/fff92cf/src/util/Routes.ts#L6)

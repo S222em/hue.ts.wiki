@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/transformers/LightState.ts:6](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L6)
+[src/structures/Light.ts:34](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L34)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/transformers/LightState.ts:8](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L8)
+[src/structures/Light.ts:36](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L36)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/transformers/LightState.ts:9](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L9)
+[src/structures/Light.ts:37](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L37)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/transformers/LightState.ts:5](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L5)
+[src/structures/Light.ts:33](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L33)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/transformers/LightState.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightState.ts#L7)
+[src/structures/Light.ts:35](https://github.com/S222em/hue.ts/blob/fff92cf/src/structures/Light.ts#L35)
