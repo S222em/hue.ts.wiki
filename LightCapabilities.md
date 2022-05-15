@@ -36,7 +36,7 @@ Represents the capabilities of a light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:37](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L37)
+[src/structures/LightCapabilities.ts:37](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L37)
 
 ## Properties
 
@@ -48,7 +48,7 @@ The connected light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:35](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L35)
+[src/structures/LightCapabilities.ts:35](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L35)
 
 ## Accessors
 
@@ -64,7 +64,7 @@ The maximum blue color of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:73](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L73)
+[src/structures/LightCapabilities.ts:73](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L73)
 
 ___
 
@@ -80,7 +80,7 @@ The maximum green color of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:62](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L62)
+[src/structures/LightCapabilities.ts:62](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L62)
 
 ___
 
@@ -96,7 +96,7 @@ The maximum gradient points of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:44](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L44)
+[src/structures/LightCapabilities.ts:44](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L44)
 
 ___
 
@@ -112,7 +112,7 @@ The maximum temperature color of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:84](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L84)
+[src/structures/LightCapabilities.ts:84](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L84)
 
 ___
 
@@ -128,7 +128,7 @@ The minimum brightness of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:98](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L98)
+[src/structures/LightCapabilities.ts:98](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L98)
 
 ___
 
@@ -144,7 +144,7 @@ The minimum temperature color of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:91](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L91)
+[src/structures/LightCapabilities.ts:91](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L91)
 
 ___
 
@@ -160,4 +160,4 @@ The maximum red color of the light
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:51](https://github.com/S222em/hue.ts/blob/0ee5950/src/structures/LightCapabilities.ts#L51)
+[src/structures/LightCapabilities.ts:51](https://github.com/S222em/hue.ts/blob/8ec3a7a/src/structures/LightCapabilities.ts#L51)
