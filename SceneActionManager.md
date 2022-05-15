@@ -44,7 +44,7 @@ Manager for scene actions
 
 #### Defined in
 
-[src/managers/SceneActionManager.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/SceneActionManager.ts#L15)
+[src/managers/SceneActionManager.ts:15](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/SceneActionManager.ts#L15)
 
 ## Properties
 
@@ -58,7 +58,7 @@ Manager for scene actions
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/Manager.ts#L12)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/Manager.ts#L13)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/Manager.ts#L14)
 
 ___
 
@@ -128,7 +128,7 @@ The scene this manager belongs to
 
 #### Defined in
 
-[src/managers/SceneActionManager.ts:13](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/SceneActionManager.ts#L13)
+[src/managers/SceneActionManager.ts:13](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/SceneActionManager.ts#L13)
 
 ## Methods
 
@@ -156,7 +156,7 @@ Adds or updates a resource in the cache
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/Manager.ts#L28)
 
 ___
 
@@ -182,4 +182,4 @@ Resolves a resolvable to a resource
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/7a04f2c/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/fb52e3f/src/managers/Manager.ts#L42)

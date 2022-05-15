@@ -59,7 +59,7 @@ Represents a Hue scene
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -71,7 +71,7 @@ The actions to perform when the scene is activated
 
 #### Defined in
 
-[src/structures/Scene.ts:25](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L25)
+[src/structures/Scene.ts:25](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L25)
 
 ___
 
@@ -87,7 +87,7 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L11)
 
 ___
 
@@ -103,7 +103,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L15)
 
 ___
 
@@ -119,7 +119,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Scene.ts:21](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L21)
+[src/structures/Scene.ts:21](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L21)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ The connected group
 
 #### Defined in
 
-[src/structures/Scene.ts:30](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L30)
+[src/structures/Scene.ts:30](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L30)
 
 ___
 
@@ -151,7 +151,7 @@ The connected group ID
 
 #### Defined in
 
-[src/structures/Scene.ts:37](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L37)
+[src/structures/Scene.ts:37](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L37)
 
 ___
 
@@ -171,7 +171,7 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Resource.ts#L16)
 
 ___
 
@@ -191,7 +191,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/NamedResource.ts#L12)
 
 ## Methods
 
@@ -213,7 +213,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L34)
 
 ___
 
@@ -241,7 +241,7 @@ Edits this scene with raw API data structure
 
 #### Defined in
 
-[src/structures/Scene.ts:104](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L104)
+[src/structures/Scene.ts:104](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L104)
 
 ___
 
@@ -269,7 +269,7 @@ Patches this Scene with new data received from the API
 
 #### Defined in
 
-[src/structures/Scene.ts:46](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L46)
+[src/structures/Scene.ts:46](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L46)
 
 ___
 
@@ -297,7 +297,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L43)
 
 ___
 
@@ -319,7 +319,7 @@ Applies this scene to the connected group
 
 #### Defined in
 
-[src/structures/Scene.ts:57](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L57)
+[src/structures/Scene.ts:57](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L57)
 
 ___
 
@@ -335,7 +335,7 @@ Deletes this scene
 
 #### Defined in
 
-[src/structures/Scene.ts:86](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L86)
+[src/structures/Scene.ts:86](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L86)
 
 ___
 
@@ -349,7 +349,7 @@ Edits this scene e.g. new name
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `SceneEditOptions` |
+| `options` | [`SceneEditOptions`](../wiki/SceneEditOptions) |
 
 #### Returns
 
@@ -361,7 +361,7 @@ Edits this scene e.g. new name
 
 #### Defined in
 
-[src/structures/Scene.ts:71](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L71)
+[src/structures/Scene.ts:71](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L71)
 
 ___
 
@@ -381,7 +381,7 @@ Fetches this Scene from the Bridge
 
 #### Defined in
 
-[src/structures/Scene.ts:93](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L93)
+[src/structures/Scene.ts:93](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L93)
 
 ___
 
@@ -395,7 +395,7 @@ Edits the actions for this scenes activation
 
 | Name | Type |
 | :------ | :------ |
-| `actions` | `SceneActionEditOptions`[] |
+| `actions` | [`SceneActionEditOptions`](../wiki/SceneActionEditOptions)[] |
 
 #### Returns
 
@@ -403,7 +403,7 @@ Edits the actions for this scenes activation
 
 #### Defined in
 
-[src/structures/Scene.ts:79](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/Scene.ts#L79)
+[src/structures/Scene.ts:79](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Scene.ts#L79)
 
 ___
 
@@ -429,4 +429,4 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/7a04f2c/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/NamedResource.ts#L19)

@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/7a04f2c/src/types/common.ts#L2)
+[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/fb52e3f/src/types/common.ts#L2)
