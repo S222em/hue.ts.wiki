@@ -110,7 +110,7 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/grouped_light.ts#L13)
+[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/grouped_light.ts#L13)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/grouped_light.ts#L14)
+[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/grouped_light.ts#L14)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/light.ts#L65)
+[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/light.ts#L65)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/light.ts#L66)
+[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/light.ts#L66)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/common.ts#L47)
+[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/common.ts#L47)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/common.ts#L48)
+[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/common.ts#L48)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/room.ts#L11)
+[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/room.ts#L11)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/room.ts#L12)
+[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/room.ts#L12)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/scene.ts#L44)
+[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/scene.ts#L44)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/scene.ts#L42)
+[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/scene.ts#L42)
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/scene.ts#L45)
+[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/scene.ts#L45)
 
 ___
 
@@ -232,7 +232,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/scene.ts#L43)
+[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/scene.ts#L43)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/zone.ts#L11)
+[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/zone.ts#L11)
 
 ___
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/d4fc174/src/types/api/zone.ts#L12)
+[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/e65317a/src/types/api/zone.ts#L12)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/GroupedLight.ts#L8)
+[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/GroupedLight.ts#L8)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:19](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Light.ts#L19)
+[src/structures/Light.ts:19](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Light.ts#L19)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Room.ts#L9)
+[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Room.ts#L9)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/d4fc174/src/bridge/rest/Route.ts#L3)
+[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/e65317a/src/bridge/rest/Route.ts#L3)
 
 ___
 
@@ -302,7 +302,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Scene.ts#L11)
 
 ___
 
@@ -312,7 +312,7 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Zone.ts#L8)
+[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Zone.ts#L8)
 
 ## Variables
 
@@ -322,7 +322,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/d4fc174/src/bridge/Bridge.ts#L23)
+[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/e65317a/src/bridge/Bridge.ts#L23)
 
 ___
 
@@ -363,7 +363,7 @@ ___
 
 #### Defined in
 
-[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/d4fc174/src/util/Events.ts#L32)
+[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/e65317a/src/util/Events.ts#L32)
 
 ___
 
@@ -385,4 +385,4 @@ ___
 
 #### Defined in
 
-[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/d4fc174/src/util/Routes.ts#L6)
+[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/e65317a/src/util/Routes.ts#L6)

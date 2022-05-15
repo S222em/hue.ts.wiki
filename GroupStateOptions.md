@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/structures/Group.ts:17](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Group.ts#L17)
+[src/structures/Group.ts:17](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Group.ts#L17)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:19](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Group.ts#L19)
+[src/structures/Group.ts:19](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Group.ts#L19)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:20](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Group.ts#L20)
+[src/structures/Group.ts:20](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Group.ts#L20)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:16](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Group.ts#L16)
+[src/structures/Group.ts:16](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Group.ts#L16)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:18](https://github.com/S222em/hue.ts/blob/d4fc174/src/structures/Group.ts#L18)
+[src/structures/Group.ts:18](https://github.com/S222em/hue.ts/blob/e65317a/src/structures/Group.ts#L18)
