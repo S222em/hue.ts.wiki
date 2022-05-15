@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/transformers/GroupEdit.ts:9](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/GroupEdit.ts#L9)
+[src/transformers/GroupEdit.ts:9](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/GroupEdit.ts#L9)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/transformers/GroupEdit.ts:8](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/GroupEdit.ts#L8)
+[src/transformers/GroupEdit.ts:8](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/GroupEdit.ts#L8)

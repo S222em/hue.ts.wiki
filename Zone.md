@@ -36,7 +36,6 @@ Represents a Hue zone
 - [\_patch](../wiki/Zone#_patch-1)
 - [\_update](../wiki/Zone#_update-1)
 - [addLight](../wiki/Zone#addlight-1)
-- [applyScene](../wiki/Zone#applyscene-1)
 - [delete](../wiki/Zone#delete-1)
 - [edit](../wiki/Zone#edit-1)
 - [fetch](../wiki/Zone#fetch-1)
@@ -68,7 +67,7 @@ Represents a Hue zone
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -84,7 +83,7 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L11)
 
 ___
 
@@ -100,7 +99,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L15)
 
 ___
 
@@ -116,7 +115,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Zone.ts:14](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Zone.ts#L14)
+[src/structures/Zone.ts:14](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L14)
 
 ## Accessors
 
@@ -136,7 +135,7 @@ Group.groupedLight
 
 #### Defined in
 
-[src/structures/Group.ts:35](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L35)
+[src/structures/Group.ts:34](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L34)
 
 ___
 
@@ -156,7 +155,7 @@ Group.groupedLightId
 
 #### Defined in
 
-[src/structures/Group.ts:42](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L42)
+[src/structures/Group.ts:41](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L41)
 
 ___
 
@@ -176,7 +175,7 @@ Group.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Resource.ts#L16)
 
 ___
 
@@ -196,7 +195,7 @@ Group.lights
 
 #### Defined in
 
-[src/structures/Zone.ts:19](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Zone.ts#L19)
+[src/structures/Zone.ts:19](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L19)
 
 ___
 
@@ -216,7 +215,7 @@ Group.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/NamedResource.ts#L12)
 
 ___
 
@@ -236,7 +235,7 @@ Group.scenes
 
 #### Defined in
 
-[src/structures/Group.ts:49](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L49)
+[src/structures/Group.ts:48](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L48)
 
 ## Methods
 
@@ -258,7 +257,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L34)
 
 ___
 
@@ -286,7 +285,7 @@ Edits this zone with raw API data structure
 
 #### Defined in
 
-[src/structures/Zone.ts:46](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Zone.ts#L46)
+[src/structures/Zone.ts:46](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L46)
 
 ___
 
@@ -314,7 +313,7 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L26)
 
 ___
 
@@ -342,7 +341,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Base.ts#L43)
 
 ___
 
@@ -368,34 +367,7 @@ Adds a new light to this group
 
 #### Defined in
 
-[src/structures/Group.ts:110](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L110)
-
-___
-
-### applyScene
-
-▸ **applyScene**(`resolvable`, `options?`): `Promise`<`void`\>
-
-Applies a scene to the lights in this group
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `resolvable` | [`SceneResolvable`](../wiki/Exports#sceneresolvable-1) |
-| `options?` | [`SceneApplyOptions`](../wiki/SceneApplyOptions) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Group](../wiki/Group).[applyScene](../wiki/Group#applyscene-1)
-
-#### Defined in
-
-[src/structures/Group.ts:93](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L93)
+[src/structures/Group.ts:99](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L99)
 
 ___
 
@@ -415,7 +387,7 @@ Deletes this zone
 
 #### Defined in
 
-[src/structures/Zone.ts:28](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Zone.ts#L28)
+[src/structures/Zone.ts:28](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L28)
 
 ___
 
@@ -441,7 +413,7 @@ Edits this group with new data e.g. new name
 
 #### Defined in
 
-[src/structures/Group.ts:102](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L102)
+[src/structures/Group.ts:91](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L91)
 
 ___
 
@@ -461,7 +433,7 @@ Fetches this Zone from the Bridge
 
 #### Defined in
 
-[src/structures/Zone.ts:35](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Zone.ts#L35)
+[src/structures/Zone.ts:35](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Zone.ts#L35)
 
 ___
 
@@ -481,7 +453,7 @@ Whether a light in the group is on
 
 #### Defined in
 
-[src/structures/Group.ts:127](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L127)
+[src/structures/Group.ts:116](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L116)
 
 ___
 
@@ -501,7 +473,7 @@ this is Room
 
 #### Defined in
 
-[src/structures/Group.ts:134](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L134)
+[src/structures/Group.ts:123](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L123)
 
 ___
 
@@ -521,7 +493,7 @@ this is Zone
 
 #### Defined in
 
-[src/structures/Group.ts:141](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L141)
+[src/structures/Group.ts:130](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L130)
 
 ___
 
@@ -547,7 +519,7 @@ Edits the on state of all lights to false
 
 #### Defined in
 
-[src/structures/Group.ts:65](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L65)
+[src/structures/Group.ts:64](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L64)
 
 ___
 
@@ -573,7 +545,7 @@ Edits the on state of all lights to true
 
 #### Defined in
 
-[src/structures/Group.ts:57](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L57)
+[src/structures/Group.ts:56](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L56)
 
 ___
 
@@ -599,7 +571,7 @@ Removes a light from this group
 
 #### Defined in
 
-[src/structures/Group.ts:119](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L119)
+[src/structures/Group.ts:108](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L108)
 
 ___
 
@@ -625,7 +597,7 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -652,7 +624,7 @@ Edits the state of the group
 
 #### Defined in
 
-[src/structures/Group.ts:82](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L82)
+[src/structures/Group.ts:81](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L81)
 
 ___
 
@@ -678,4 +650,4 @@ Toggles the on state of all lights
 
 #### Defined in
 
-[src/structures/Group.ts:73](https://github.com/S222em/hue.ts/blob/fb52e3f/src/structures/Group.ts#L73)
+[src/structures/Group.ts:72](https://github.com/S222em/hue.ts/blob/d5a8f26/src/structures/Group.ts#L72)

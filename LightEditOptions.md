@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/transformers/LightEdit.ts:4](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/LightEdit.ts#L4)
+[src/transformers/LightEdit.ts:4](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/LightEdit.ts#L4)

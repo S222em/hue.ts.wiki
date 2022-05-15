@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/transformers/SceneEdit.ts:7](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneEdit.ts#L7)
+[src/transformers/SceneEdit.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneEdit.ts#L7)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneEdit.ts:6](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneEdit.ts#L6)
+[src/transformers/SceneEdit.ts:6](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneEdit.ts#L6)

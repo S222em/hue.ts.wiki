@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:9](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L9)
+[src/transformers/SceneActionEdit.ts:9](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L9)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:11](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L11)
+[src/transformers/SceneActionEdit.ts:11](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L11)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:12](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L12)
+[src/transformers/SceneActionEdit.ts:12](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L12)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:7](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L7)
+[src/transformers/SceneActionEdit.ts:7](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L7)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:8](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L8)
+[src/transformers/SceneActionEdit.ts:8](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L8)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[src/transformers/SceneActionEdit.ts:10](https://github.com/S222em/hue.ts/blob/fb52e3f/src/transformers/SceneActionEdit.ts#L10)
+[src/transformers/SceneActionEdit.ts:10](https://github.com/S222em/hue.ts/blob/d5a8f26/src/transformers/SceneActionEdit.ts#L10)
