@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [alert](../wiki/ApiGroupedLight#alert-1)
-- [id](../wiki/ApiGroupedLight#id-1)
-- [on](../wiki/ApiGroupedLight#on-1)
-- [type](../wiki/ApiGroupedLight#type-1)
+- [alert](../wiki/ApiGroupedLight#alert)
+- [id](../wiki/ApiGroupedLight#id)
+- [on](../wiki/ApiGroupedLight#on)
+- [type](../wiki/ApiGroupedLight#type)
 
 ## Properties
 
@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:7](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L7)
+[src/types/api/grouped_light.ts:7](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L7)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L5)
+[src/types/api/grouped_light.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L5)
 
 ___
 
@@ -43,14 +43,14 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L6)
+[src/types/api/grouped_light.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L6)
 
 ___
 
 ### type
 
-• `Optional` **type**: [`GroupedLight`](../wiki/ApiResourceType#groupedlight-1)
+• `Optional` **type**: [`GroupedLight`](../wiki/ApiResourceType#groupedlight)
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:4](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L4)
+[src/types/api/grouped_light.ts:4](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L4)

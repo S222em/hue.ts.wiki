@@ -26,28 +26,28 @@ Base for all named resources
 
 ### Constructors
 
-- [constructor](../wiki/NamedResource#constructor-1)
+- [constructor](../wiki/NamedResource#constructor)
 
 ### Properties
 
-- [bridge](../wiki/NamedResource#bridge-1)
-- [data](../wiki/NamedResource#data-1)
-- [type](../wiki/NamedResource#type-1)
+- [bridge](../wiki/NamedResource#bridge)
+- [data](../wiki/NamedResource#data)
+- [type](../wiki/NamedResource#type)
 
 ### Accessors
 
-- [id](../wiki/NamedResource#id-1)
-- [name](../wiki/NamedResource#name-1)
+- [id](../wiki/NamedResource#id)
+- [name](../wiki/NamedResource#name)
 
 ### Methods
 
-- [\_clone](../wiki/NamedResource#_clone-1)
-- [\_edit](../wiki/NamedResource#_edit-1)
-- [\_patch](../wiki/NamedResource#_patch-1)
-- [\_update](../wiki/NamedResource#_update-1)
-- [edit](../wiki/NamedResource#edit-1)
-- [fetch](../wiki/NamedResource#fetch-1)
-- [setName](../wiki/NamedResource#setname-1)
+- [\_clone](../wiki/NamedResource#_clone)
+- [\_edit](../wiki/NamedResource#_edit)
+- [\_patch](../wiki/NamedResource#_patch)
+- [\_update](../wiki/NamedResource#_update)
+- [edit](../wiki/NamedResource#edit)
+- [fetch](../wiki/NamedResource#fetch)
+- [setName](../wiki/NamedResource#setname)
 
 ## Constructors
 
@@ -69,11 +69,11 @@ Base for all named resources
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[constructor](../wiki/Resource#constructor-1)
+[Resource](../wiki/Resource).[constructor](../wiki/Resource#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -85,11 +85,11 @@ The bridge this Base belongs to
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[bridge](../wiki/Resource#bridge-1)
+[Resource](../wiki/Resource).[bridge](../wiki/Resource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L11)
 
 ___
 
@@ -101,11 +101,11 @@ Raw data received from the API
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[data](../wiki/Resource#data-1)
+[Resource](../wiki/Resource).[data](../wiki/Resource#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L15)
 
 ___
 
@@ -117,11 +117,11 @@ The type of this resource
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[type](../wiki/Resource#type-1)
+[Resource](../wiki/Resource).[type](../wiki/Resource#type)
 
 #### Defined in
 
-[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L11)
+[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L11)
 
 ## Accessors
 
@@ -141,7 +141,7 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L16)
 
 ___
 
@@ -157,7 +157,7 @@ The name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L12)
 
 ## Methods
 
@@ -175,11 +175,11 @@ Clones this Base
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[_clone](../wiki/Resource#_clone-1)
+[Resource](../wiki/Resource).[_clone](../wiki/Resource#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L34)
 
 ___
 
@@ -199,11 +199,11 @@ ___
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[_edit](../wiki/Resource#_edit-1)
+[Resource](../wiki/Resource).[_edit](../wiki/Resource#_edit)
 
 #### Defined in
 
-[src/structures/Resource.ts:21](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L21)
+[src/structures/Resource.ts:21](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L21)
 
 ___
 
@@ -227,11 +227,11 @@ Patches this Base with new data received from the API
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[_patch](../wiki/Resource#_patch-1)
+[Resource](../wiki/Resource).[_patch](../wiki/Resource#_patch)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L26)
 
 ___
 
@@ -255,11 +255,11 @@ Clones and patches this Base
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[_update](../wiki/Resource#_update-1)
+[Resource](../wiki/Resource).[_update](../wiki/Resource#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L43)
 
 ___
 
@@ -279,7 +279,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L23)
+[src/structures/NamedResource.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L23)
 
 ___
 
@@ -293,11 +293,11 @@ ___
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[fetch](../wiki/Resource#fetch-1)
+[Resource](../wiki/Resource).[fetch](../wiki/Resource#fetch)
 
 #### Defined in
 
-[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L20)
+[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L20)
 
 ___
 
@@ -319,4 +319,4 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L19)

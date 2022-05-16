@@ -10,7 +10,7 @@
 
 ### Properties
 
-- [duration](../wiki/TransitionOptions#duration-1)
+- [duration](../wiki/TransitionOptions#duration)
 
 ## Properties
 
@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/623ce53/src/types/common.ts#L2)
+[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/common.ts#L2)

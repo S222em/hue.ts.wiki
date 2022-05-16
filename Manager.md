@@ -19,18 +19,18 @@
 
 ### Constructors
 
-- [constructor](../wiki/Manager#constructor-1)
+- [constructor](../wiki/Manager#constructor)
 
 ### Properties
 
-- [cache](../wiki/Manager#cache-1)
-- [makeCache](../wiki/Manager#makecache-1)
-- [resolveId](../wiki/Manager#resolveid-1)
+- [cache](../wiki/Manager#cache)
+- [makeCache](../wiki/Manager#makecache)
+- [resolveId](../wiki/Manager#resolveid)
 
 ### Methods
 
-- [\_add](../wiki/Manager#_add-1)
-- [resolve](../wiki/Manager#resolve-1)
+- [\_add](../wiki/Manager#_add)
+- [resolve](../wiki/Manager#resolve)
 
 ## Constructors
 
@@ -53,7 +53,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L16)
+[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L16)
 
 ## Properties
 
@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L12)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L13)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L14)
 
 ## Methods
 
@@ -137,7 +137,7 @@ Adds or updates a resource in the cache
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L28)
 
 ___
 
@@ -159,4 +159,4 @@ Resolves a resolvable to a resource
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L42)

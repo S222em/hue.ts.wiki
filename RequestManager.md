@@ -4,18 +4,18 @@
 
 ### Constructors
 
-- [constructor](../wiki/RequestManager#constructor-1)
+- [constructor](../wiki/RequestManager#constructor)
 
 ### Properties
 
-- [bridge](../wiki/RequestManager#bridge-1)
-- [dispatcher](../wiki/RequestManager#dispatcher-1)
-- [handlers](../wiki/RequestManager#handlers-1)
+- [bridge](../wiki/RequestManager#bridge)
+- [dispatcher](../wiki/RequestManager#dispatcher)
+- [handlers](../wiki/RequestManager#handlers)
 
 ### Methods
 
-- [debug](../wiki/RequestManager#debug-1)
-- [queueRequest](../wiki/RequestManager#queuerequest-1)
+- [debug](../wiki/RequestManager#debug)
+- [queueRequest](../wiki/RequestManager#queuerequest)
 
 ## Constructors
 
@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L13)
+[src/bridge/rest/RequestManager.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L13)
 
 ## Properties
 
@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:9](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L9)
+[src/bridge/rest/RequestManager.ts:9](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L9)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L11)
+[src/bridge/rest/RequestManager.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L11)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L10)
+[src/bridge/rest/RequestManager.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L10)
 
 ## Methods
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:27](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L27)
+[src/bridge/rest/RequestManager.ts:27](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L27)
 
 ___
 
@@ -103,4 +103,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:31](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/RequestManager.ts#L31)
+[src/bridge/rest/RequestManager.ts:31](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/RequestManager.ts#L31)

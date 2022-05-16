@@ -4,21 +4,21 @@
 
 ### Constructors
 
-- [constructor](../wiki/Route#constructor-1)
+- [constructor](../wiki/Route#constructor)
 
 ### Properties
 
-- [\_id](../wiki/Route#_id-1)
-- [base](../wiki/Route#base-1)
-- [ratelimit](../wiki/Route#ratelimit-1)
+- [\_id](../wiki/Route#_id)
+- [base](../wiki/Route#base)
+- [ratelimit](../wiki/Route#ratelimit)
 
 ### Methods
 
-- [global](../wiki/Route#global-1)
-- [id](../wiki/Route#id-1)
-- [join](../wiki/Route#join-1)
-- [route](../wiki/Route#route-1)
-- [setRatelimitOptions](../wiki/Route#setratelimitoptions-1)
+- [global](../wiki/Route#global)
+- [id](../wiki/Route#id)
+- [join](../wiki/Route#join)
+- [route](../wiki/Route#route)
+- [setRatelimitOptions](../wiki/Route#setratelimitoptions)
 
 ## Constructors
 
@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:21](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L21)
+[src/bridge/rest/Route.ts:21](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L21)
 
 ## Properties
 
@@ -45,7 +45,7 @@
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L19)
+[src/bridge/rest/Route.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L19)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L17)
+[src/bridge/rest/Route.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L17)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L18)
+[src/bridge/rest/Route.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L18)
 
 ## Methods
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:41](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L41)
+[src/bridge/rest/Route.ts:41](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L41)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:45](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L45)
+[src/bridge/rest/Route.ts:45](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L45)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L26)
+[src/bridge/rest/Route.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L26)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:36](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L36)
+[src/bridge/rest/Route.ts:36](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L36)
 
 ___
 
@@ -153,4 +153,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:30](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L30)
+[src/bridge/rest/Route.ts:30](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L30)

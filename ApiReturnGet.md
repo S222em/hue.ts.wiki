@@ -10,8 +10,8 @@
 
 ### Properties
 
-- [data](../wiki/ApiReturnGet#data-1)
-- [errors](../wiki/ApiReturnGet#errors-1)
+- [data](../wiki/ApiReturnGet#data)
+- [errors](../wiki/ApiReturnGet#errors)
 
 ## Properties
 
@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/types/api/common.ts:39](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L39)
+[src/types/api/common.ts:39](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L39)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:38](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L38)
+[src/types/api/common.ts:38](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L38)

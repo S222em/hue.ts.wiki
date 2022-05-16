@@ -12,48 +12,48 @@ Represents a Hue bridge
 
 ### Constructors
 
-- [constructor](../wiki/Bridge#constructor-1)
+- [constructor](../wiki/Bridge#constructor)
 
 ### Properties
 
-- [actions](../wiki/Bridge#actions-1)
-- [devices](../wiki/Bridge#devices-1)
-- [emit](../wiki/Bridge#emit-1)
-- [groupedLights](../wiki/Bridge#groupedlights-1)
-- [lights](../wiki/Bridge#lights-1)
-- [off](../wiki/Bridge#off-1)
-- [on](../wiki/Bridge#on-2)
-- [once](../wiki/Bridge#once-2)
-- [options](../wiki/Bridge#options-1)
-- [removeAllListeners](../wiki/Bridge#removealllisteners-1)
-- [rest](../wiki/Bridge#rest-1)
-- [rooms](../wiki/Bridge#rooms-1)
-- [scenes](../wiki/Bridge#scenes-1)
-- [socket](../wiki/Bridge#socket-1)
-- [zones](../wiki/Bridge#zones-1)
-- [captureRejectionSymbol](../wiki/Bridge#capturerejectionsymbol-1)
-- [captureRejections](../wiki/Bridge#capturerejections-1)
-- [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners-1)
-- [errorMonitor](../wiki/Bridge#errormonitor-1)
+- [actions](../wiki/Bridge#actions)
+- [devices](../wiki/Bridge#devices)
+- [emit](../wiki/Bridge#emit)
+- [groupedLights](../wiki/Bridge#groupedlights)
+- [lights](../wiki/Bridge#lights)
+- [off](../wiki/Bridge#off)
+- [on](../wiki/Bridge#on)
+- [once](../wiki/Bridge#once)
+- [options](../wiki/Bridge#options)
+- [removeAllListeners](../wiki/Bridge#removealllisteners)
+- [rest](../wiki/Bridge#rest)
+- [rooms](../wiki/Bridge#rooms)
+- [scenes](../wiki/Bridge#scenes)
+- [socket](../wiki/Bridge#socket)
+- [zones](../wiki/Bridge#zones)
+- [captureRejectionSymbol](../wiki/Bridge#capturerejectionsymbol)
+- [captureRejections](../wiki/Bridge#capturerejections)
+- [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners)
+- [errorMonitor](../wiki/Bridge#errormonitor)
 
 ### Methods
 
-- [addListener](../wiki/Bridge#addlistener-1)
-- [connect](../wiki/Bridge#connect-1)
-- [eventNames](../wiki/Bridge#eventnames-1)
-- [getMaxListeners](../wiki/Bridge#getmaxlisteners-1)
-- [listenerCount](../wiki/Bridge#listenercount-2)
-- [listeners](../wiki/Bridge#listeners-1)
-- [prependListener](../wiki/Bridge#prependlistener-1)
-- [prependOnceListener](../wiki/Bridge#prependoncelistener-1)
-- [rawListeners](../wiki/Bridge#rawlisteners-1)
-- [removeListener](../wiki/Bridge#removelistener-1)
-- [setMaxListeners](../wiki/Bridge#setmaxlisteners-2)
-- [getEventListeners](../wiki/Bridge#geteventlisteners-1)
-- [listenerCount](../wiki/Bridge#listenercount-3)
-- [on](../wiki/Bridge#on-3)
-- [once](../wiki/Bridge#once-3)
-- [setMaxListeners](../wiki/Bridge#setmaxlisteners-3)
+- [addListener](../wiki/Bridge#addlistener)
+- [connect](../wiki/Bridge#connect)
+- [eventNames](../wiki/Bridge#eventnames)
+- [getMaxListeners](../wiki/Bridge#getmaxlisteners)
+- [listenerCount](../wiki/Bridge#listenercount)
+- [listeners](../wiki/Bridge#listeners)
+- [prependListener](../wiki/Bridge#prependlistener)
+- [prependOnceListener](../wiki/Bridge#prependoncelistener)
+- [rawListeners](../wiki/Bridge#rawlisteners)
+- [removeListener](../wiki/Bridge#removelistener)
+- [setMaxListeners](../wiki/Bridge#setmaxlisteners)
+- [getEventListeners](../wiki/Bridge#geteventlisteners)
+- [listenerCount](../wiki/Bridge#listenercount-1)
+- [on](../wiki/Bridge#on-1)
+- [once](../wiki/Bridge#once-1)
+- [setMaxListeners](../wiki/Bridge#setmaxlisteners-1)
 
 ## Constructors
 
@@ -79,7 +79,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L124)
+[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L124)
 
 ## Properties
 
@@ -93,7 +93,7 @@ Actions to execute when bridge#events receives an event
 
 #### Defined in
 
-[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L108)
+[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L108)
 
 ___
 
@@ -105,7 +105,7 @@ All devices that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L83)
+[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L83)
 
 ___
 
@@ -140,7 +140,7 @@ EventEmitter.emit
 
 #### Defined in
 
-[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L111)
+[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L111)
 
 ___
 
@@ -152,7 +152,7 @@ All grouped lights that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L91)
+[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L91)
 
 ___
 
@@ -164,7 +164,7 @@ All lights that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L87)
+[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L87)
 
 ___
 
@@ -199,7 +199,7 @@ EventEmitter.off
 
 #### Defined in
 
-[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L112)
+[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L112)
 
 ___
 
@@ -234,7 +234,7 @@ EventEmitter.on
 
 #### Defined in
 
-[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L109)
+[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L109)
 
 ___
 
@@ -269,7 +269,7 @@ EventEmitter.once
 
 #### Defined in
 
-[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L110)
+[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L110)
 
 ___
 
@@ -281,7 +281,7 @@ The options this bridge was instantiated with
 
 #### Defined in
 
-[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L69)
+[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L69)
 
 ___
 
@@ -315,7 +315,7 @@ EventEmitter.removeAllListeners
 
 #### Defined in
 
-[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L113)
+[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L113)
 
 ___
 
@@ -329,7 +329,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L74)
+[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L74)
 
 ___
 
@@ -341,7 +341,7 @@ All rooms that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L95)
+[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L95)
 
 ___
 
@@ -353,7 +353,7 @@ All scenes that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L103)
+[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L103)
 
 ___
 
@@ -367,7 +367,7 @@ Event source for updates from the bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L79)
+[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L79)
 
 ___
 
@@ -379,13 +379,13 @@ All zones that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L99)
+[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L99)
 
 ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/Bridge#capturerejectionsymbol-1)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/Bridge#capturerejectionsymbol)
 
 #### Inherited from
 
@@ -429,7 +429,7 @@ ___
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/Bridge#errormonitor-1)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/Bridge#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -490,7 +490,7 @@ Initiates a connection with the bridge and fetches all resources
 
 #### Defined in
 
-[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L134)
+[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L134)
 
 ___
 
@@ -535,7 +535,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners-1).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners).
 
 **`since`** v1.0.0
 

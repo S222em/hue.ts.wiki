@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [action](../wiki/ApiSceneAction#action-1)
-- [target](../wiki/ApiSceneAction#target-1)
+- [action](../wiki/ApiSceneAction#action)
+- [target](../wiki/ApiSceneAction#target)
 
 ## Properties
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[src/types/api/scene_action.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene_action.ts#L5)
+[src/types/api/scene_action.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene_action.ts#L5)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/types/api/scene_action.ts:4](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene_action.ts#L4)
+[src/types/api/scene_action.ts:4](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene_action.ts#L4)

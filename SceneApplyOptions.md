@@ -10,8 +10,8 @@
 
 ### Properties
 
-- [brightness](../wiki/SceneApplyOptions#brightness-1)
-- [duration](../wiki/SceneApplyOptions#duration-1)
+- [brightness](../wiki/SceneApplyOptions#brightness)
+- [duration](../wiki/SceneApplyOptions#duration)
 
 ## Properties
 
@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L14)
+[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L14)
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 #### Inherited from
 
-[TransitionOptions](../wiki/TransitionOptions).[duration](../wiki/TransitionOptions#duration-1)
+[TransitionOptions](../wiki/TransitionOptions).[duration](../wiki/TransitionOptions#duration)
 
 #### Defined in
 
-[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/623ce53/src/types/common.ts#L2)
+[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/common.ts#L2)

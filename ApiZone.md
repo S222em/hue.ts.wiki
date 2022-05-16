@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [children](../wiki/ApiZone#children-1)
-- [id](../wiki/ApiZone#id-1)
-- [metadata](../wiki/ApiZone#metadata-1)
-- [services](../wiki/ApiZone#services-1)
-- [type](../wiki/ApiZone#type-1)
+- [children](../wiki/ApiZone#children)
+- [id](../wiki/ApiZone#id)
+- [metadata](../wiki/ApiZone#metadata)
+- [services](../wiki/ApiZone#services)
+- [type](../wiki/ApiZone#type)
 
 ## Properties
 
@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/types/api/zone.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L8)
+[src/types/api/zone.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L8)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L5)
+[src/types/api/zone.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L5)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:7](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L7)
+[src/types/api/zone.ts:7](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L7)
 
 ___
 
@@ -48,14 +48,14 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L6)
+[src/types/api/zone.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L6)
 
 ___
 
 ### type
 
-• `Optional` **type**: [`Zone`](../wiki/ApiResourceType#zone-1)
+• `Optional` **type**: [`Zone`](../wiki/ApiResourceType#zone)
 
 #### Defined in
 
-[src/types/api/zone.ts:4](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L4)
+[src/types/api/zone.ts:4](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L4)

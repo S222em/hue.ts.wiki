@@ -12,35 +12,35 @@ Represents a Hue scene
 
 ### Constructors
 
-- [constructor](../wiki/Scene#constructor-1)
+- [constructor](../wiki/Scene#constructor)
 
 ### Properties
 
-- [actions](../wiki/Scene#actions-1)
-- [bridge](../wiki/Scene#bridge-1)
-- [data](../wiki/Scene#data-1)
-- [type](../wiki/Scene#type-1)
+- [actions](../wiki/Scene#actions)
+- [bridge](../wiki/Scene#bridge)
+- [data](../wiki/Scene#data)
+- [type](../wiki/Scene#type)
 
 ### Accessors
 
-- [group](../wiki/Scene#group-1)
-- [groupId](../wiki/Scene#groupid-1)
-- [id](../wiki/Scene#id-1)
-- [name](../wiki/Scene#name-1)
+- [group](../wiki/Scene#group)
+- [groupId](../wiki/Scene#groupid)
+- [id](../wiki/Scene#id)
+- [name](../wiki/Scene#name)
 
 ### Methods
 
-- [\_clone](../wiki/Scene#_clone-1)
-- [\_edit](../wiki/Scene#_edit-1)
-- [\_patch](../wiki/Scene#_patch-1)
-- [\_update](../wiki/Scene#_update-1)
-- [apply](../wiki/Scene#apply-1)
-- [delete](../wiki/Scene#delete-1)
-- [edit](../wiki/Scene#edit-1)
-- [fetch](../wiki/Scene#fetch-1)
-- [setActions](../wiki/Scene#setactions-1)
-- [setName](../wiki/Scene#setname-1)
-- [transform](../wiki/Scene#transform-1)
+- [\_clone](../wiki/Scene#_clone)
+- [\_edit](../wiki/Scene#_edit)
+- [\_patch](../wiki/Scene#_patch)
+- [\_update](../wiki/Scene#_update)
+- [apply](../wiki/Scene#apply)
+- [delete](../wiki/Scene#delete)
+- [edit](../wiki/Scene#edit)
+- [fetch](../wiki/Scene#fetch)
+- [setActions](../wiki/Scene#setactions)
+- [setName](../wiki/Scene#setname)
+- [transform](../wiki/Scene#transform)
 
 ## Constructors
 
@@ -56,11 +56,11 @@ Represents a Hue scene
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor-1)
+[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -72,7 +72,7 @@ The actions to perform when the scene is activated
 
 #### Defined in
 
-[src/structures/Scene.ts:30](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L30)
+[src/structures/Scene.ts:30](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L30)
 
 ___
 
@@ -84,11 +84,11 @@ The bridge this Base belongs to
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge-1)
+[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L11)
 
 ___
 
@@ -100,11 +100,11 @@ Raw data received from the API
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data-1)
+[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L15)
 
 ___
 
@@ -116,11 +116,11 @@ The type of this resource
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type-1)
+[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
 
 #### Defined in
 
-[src/structures/Scene.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L26)
+[src/structures/Scene.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L26)
 
 ## Accessors
 
@@ -136,7 +136,7 @@ The connected group
 
 #### Defined in
 
-[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L35)
+[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L35)
 
 ___
 
@@ -152,7 +152,7 @@ The connected group ID
 
 #### Defined in
 
-[src/structures/Scene.ts:42](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L42)
+[src/structures/Scene.ts:42](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L42)
 
 ___
 
@@ -172,7 +172,7 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L16)
 
 ___
 
@@ -192,7 +192,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L12)
 
 ## Methods
 
@@ -210,11 +210,11 @@ Clones this Base
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone-1)
+[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L34)
 
 ___
 
@@ -238,11 +238,11 @@ Edits this scene with raw API data structure
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit-1)
+[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit)
 
 #### Defined in
 
-[src/structures/Scene.ts:109](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L109)
+[src/structures/Scene.ts:109](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L109)
 
 ___
 
@@ -266,11 +266,11 @@ Patches this Scene with new data received from the API
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch-1)
+[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
 
 #### Defined in
 
-[src/structures/Scene.ts:51](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L51)
+[src/structures/Scene.ts:51](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L51)
 
 ___
 
@@ -294,11 +294,11 @@ Clones and patches this Base
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update-1)
+[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L43)
 
 ___
 
@@ -320,7 +320,7 @@ Applies this scene to the connected group
 
 #### Defined in
 
-[src/structures/Scene.ts:62](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L62)
+[src/structures/Scene.ts:62](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L62)
 
 ___
 
@@ -336,7 +336,7 @@ Deletes this scene
 
 #### Defined in
 
-[src/structures/Scene.ts:91](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L91)
+[src/structures/Scene.ts:91](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L91)
 
 ___
 
@@ -358,11 +358,11 @@ Edits this scene e.g. new name
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit-1)
+[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit)
 
 #### Defined in
 
-[src/structures/Scene.ts:76](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L76)
+[src/structures/Scene.ts:76](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L76)
 
 ___
 
@@ -378,11 +378,11 @@ Fetches this Scene from the Bridge
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch-1)
+[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch)
 
 #### Defined in
 
-[src/structures/Scene.ts:98](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L98)
+[src/structures/Scene.ts:98](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L98)
 
 ___
 
@@ -404,7 +404,7 @@ Edits the actions for this scenes activation
 
 #### Defined in
 
-[src/structures/Scene.ts:84](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L84)
+[src/structures/Scene.ts:84](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L84)
 
 ___
 
@@ -426,11 +426,11 @@ Edits the name of this resource
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname-1)
+[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -451,4 +451,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:113](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L113)
+[src/structures/Scene.ts:113](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L113)

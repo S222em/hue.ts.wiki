@@ -8,20 +8,20 @@ Manager for requests to the bridge
 
 ### Constructors
 
-- [constructor](../wiki/REST#constructor-1)
+- [constructor](../wiki/REST#constructor)
 
 ### Properties
 
-- [bridge](../wiki/REST#bridge-1)
-- [manager](../wiki/REST#manager-1)
+- [bridge](../wiki/REST#bridge)
+- [manager](../wiki/REST#manager)
 
 ### Methods
 
-- [delete](../wiki/REST#delete-1)
-- [get](../wiki/REST#get-1)
-- [post](../wiki/REST#post-1)
-- [put](../wiki/REST#put-1)
-- [request](../wiki/REST#request-1)
+- [delete](../wiki/REST#delete)
+- [get](../wiki/REST#get)
+- [post](../wiki/REST#post)
+- [put](../wiki/REST#put)
+- [request](../wiki/REST#request)
 
 ## Constructors
 
@@ -37,7 +37,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L14)
+[src/bridge/rest/REST.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L14)
 
 ## Properties
 
@@ -47,7 +47,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L11)
+[src/bridge/rest/REST.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L11)
 
 ___
 
@@ -57,13 +57,13 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L12)
+[src/bridge/rest/REST.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L12)
 
 ## Methods
 
 ### delete
 
-▸ **delete**(`route`, `data?`): `Promise`<[`ApiReturnDelete`](../wiki/Exports#apireturndelete-1)<`any`\>\>
+▸ **delete**(`route`, `data?`): `Promise`<[`ApiReturnDelete`](../wiki/Exports#apireturndelete)<`any`\>\>
 
 #### Parameters
 
@@ -74,11 +74,11 @@ ___
 
 #### Returns
 
-`Promise`<[`ApiReturnDelete`](../wiki/Exports#apireturndelete-1)<`any`\>\>
+`Promise`<[`ApiReturnDelete`](../wiki/Exports#apireturndelete)<`any`\>\>
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:31](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L31)
+[src/bridge/rest/REST.ts:31](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L31)
 
 ___
 
@@ -99,13 +99,13 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L19)
+[src/bridge/rest/REST.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L19)
 
 ___
 
 ### post
 
-▸ **post**(`route`, `data?`): `Promise`<[`ApiReturnPost`](../wiki/Exports#apireturnpost-1)<`any`\>\>
+▸ **post**(`route`, `data?`): `Promise`<[`ApiReturnPost`](../wiki/Exports#apireturnpost)<`any`\>\>
 
 #### Parameters
 
@@ -116,11 +116,11 @@ ___
 
 #### Returns
 
-`Promise`<[`ApiReturnPost`](../wiki/Exports#apireturnpost-1)<`any`\>\>
+`Promise`<[`ApiReturnPost`](../wiki/Exports#apireturnpost)<`any`\>\>
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:27](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L27)
+[src/bridge/rest/REST.ts:27](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L27)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L23)
+[src/bridge/rest/REST.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L23)
 
 ___
 
@@ -163,4 +163,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:35](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/REST.ts#L35)
+[src/bridge/rest/REST.ts:35](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/REST.ts#L35)

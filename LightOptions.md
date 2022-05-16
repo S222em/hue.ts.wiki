@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [name](../wiki/LightOptions#name-1)
+- [name](../wiki/LightOptions#name)
 
 ## Properties
 
@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/structures/Light.ts:29](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L29)
+[src/structures/Light.ts:29](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L29)

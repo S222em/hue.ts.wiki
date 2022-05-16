@@ -17,14 +17,14 @@
 
 ### Properties
 
-- [createCollection](../wiki/ResourceManagerOptions#createcollection-1)
-- [route](../wiki/ResourceManagerOptions#route-1)
+- [createCollection](../wiki/ResourceManagerOptions#createcollection)
+- [route](../wiki/ResourceManagerOptions#route)
 
 ### Methods
 
-- [getCache](../wiki/ResourceManagerOptions#getcache-1)
-- [makeCache](../wiki/ResourceManagerOptions#makecache-1)
-- [resolveId](../wiki/ResourceManagerOptions#resolveid-1)
+- [getCache](../wiki/ResourceManagerOptions#getcache)
+- [makeCache](../wiki/ResourceManagerOptions#makecache)
+- [resolveId](../wiki/ResourceManagerOptions#resolveid)
 
 ## Properties
 
@@ -34,11 +34,11 @@
 
 #### Inherited from
 
-[ManagerOptions](../wiki/ManagerOptions).[createCollection](../wiki/ManagerOptions#createcollection-1)
+[ManagerOptions](../wiki/ManagerOptions).[createCollection](../wiki/ManagerOptions#createcollection)
 
 #### Defined in
 
-[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L8)
+[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L8)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/ResourceManager.ts#L10)
+[src/managers/ResourceManager.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/ResourceManager.ts#L10)
 
 ## Methods
 
@@ -62,11 +62,11 @@ ___
 
 #### Inherited from
 
-[ManagerOptions](../wiki/ManagerOptions).[getCache](../wiki/ManagerOptions#getcache-1)
+[ManagerOptions](../wiki/ManagerOptions).[getCache](../wiki/ManagerOptions#getcache)
 
 #### Defined in
 
-[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L6)
+[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L6)
 
 ___
 
@@ -87,11 +87,11 @@ ___
 
 #### Inherited from
 
-[ManagerOptions](../wiki/ManagerOptions).[makeCache](../wiki/ManagerOptions#makecache-1)
+[ManagerOptions](../wiki/ManagerOptions).[makeCache](../wiki/ManagerOptions#makecache)
 
 #### Defined in
 
-[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L5)
+[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L5)
 
 ___
 
@@ -112,8 +112,8 @@ ___
 
 #### Inherited from
 
-[ManagerOptions](../wiki/ManagerOptions).[resolveId](../wiki/ManagerOptions#resolveid-1)
+[ManagerOptions](../wiki/ManagerOptions).[resolveId](../wiki/ManagerOptions#resolveid)
 
 #### Defined in
 
-[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L7)
+[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L7)

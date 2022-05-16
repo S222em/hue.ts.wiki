@@ -4,18 +4,18 @@
 
 ### Properties
 
-- [alert](../wiki/ApiLight#alert-1)
-- [color](../wiki/ApiLight#color-1)
-- [color\_temperature](../wiki/ApiLight#color_temperature-1)
-- [dimming](../wiki/ApiLight#dimming-1)
-- [dynamics](../wiki/ApiLight#dynamics-1)
-- [gradient](../wiki/ApiLight#gradient-1)
-- [id](../wiki/ApiLight#id-1)
-- [metadata](../wiki/ApiLight#metadata-1)
-- [mode](../wiki/ApiLight#mode-1)
-- [on](../wiki/ApiLight#on-1)
-- [owner](../wiki/ApiLight#owner-1)
-- [type](../wiki/ApiLight#type-1)
+- [alert](../wiki/ApiLight#alert)
+- [color](../wiki/ApiLight#color)
+- [color\_temperature](../wiki/ApiLight#color_temperature)
+- [dimming](../wiki/ApiLight#dimming)
+- [dynamics](../wiki/ApiLight#dynamics)
+- [gradient](../wiki/ApiLight#gradient)
+- [id](../wiki/ApiLight#id)
+- [metadata](../wiki/ApiLight#metadata)
+- [mode](../wiki/ApiLight#mode)
+- [on](../wiki/ApiLight#on)
+- [owner](../wiki/ApiLight#owner)
+- [type](../wiki/ApiLight#type)
 
 ## Properties
 
@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[src/types/api/light.ts:54](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L54)
+[src/types/api/light.ts:54](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L54)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:30](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L30)
+[src/types/api/light.ts:30](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L30)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L23)
+[src/types/api/light.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L23)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:20](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L20)
+[src/types/api/light.ts:20](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L20)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:47](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L47)
+[src/types/api/light.ts:47](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L47)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:60](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L60)
+[src/types/api/light.ts:60](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L60)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L16)
+[src/types/api/light.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L16)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L18)
+[src/types/api/light.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L18)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:59](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L59)
+[src/types/api/light.ts:59](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L59)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L19)
+[src/types/api/light.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L19)
 
 ___
 
@@ -141,14 +141,14 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L17)
+[src/types/api/light.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L17)
 
 ___
 
 ### type
 
-• `Optional` **type**: [`Light`](../wiki/ApiResourceType#light-1)
+• `Optional` **type**: [`Light`](../wiki/ApiResourceType#light)
 
 #### Defined in
 
-[src/types/api/light.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L15)
+[src/types/api/light.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L15)

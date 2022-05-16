@@ -4,18 +4,18 @@
 
 ### Properties
 
-- [lights](../wiki/GroupOptions#lights-1)
-- [name](../wiki/GroupOptions#name-1)
+- [lights](../wiki/GroupOptions#lights)
+- [name](../wiki/GroupOptions#name)
 
 ## Properties
 
 ### lights
 
-• `Optional` **lights**: [`LightResolvable`](../wiki/Exports#lightresolvable-1)[]
+• `Optional` **lights**: [`LightResolvable`](../wiki/Exports#lightresolvable)[]
 
 #### Defined in
 
-[src/structures/Group.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L18)
+[src/structures/Group.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L18)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L17)
+[src/structures/Group.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L17)

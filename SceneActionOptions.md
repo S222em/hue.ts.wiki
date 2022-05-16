@@ -4,12 +4,12 @@
 
 ### Properties
 
-- [brightness](../wiki/SceneActionOptions#brightness-1)
-- [color](../wiki/SceneActionOptions#color-1)
-- [gradient](../wiki/SceneActionOptions#gradient-1)
-- [light](../wiki/SceneActionOptions#light-1)
-- [on](../wiki/SceneActionOptions#on-1)
-- [temperature](../wiki/SceneActionOptions#temperature-1)
+- [brightness](../wiki/SceneActionOptions#brightness)
+- [color](../wiki/SceneActionOptions#color)
+- [gradient](../wiki/SceneActionOptions#gradient)
+- [light](../wiki/SceneActionOptions#light)
+- [on](../wiki/SceneActionOptions#on)
+- [temperature](../wiki/SceneActionOptions#temperature)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[src/structures/SceneAction.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L12)
+[src/structures/SceneAction.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L12)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L14)
+[src/structures/SceneAction.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L14)
 
 ___
 
@@ -39,17 +39,17 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L15)
+[src/structures/SceneAction.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L15)
 
 ___
 
 ### light
 
-• **light**: [`LightResolvable`](../wiki/Exports#lightresolvable-1)
+• **light**: [`LightResolvable`](../wiki/Exports#lightresolvable)
 
 #### Defined in
 
-[src/structures/SceneAction.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L10)
+[src/structures/SceneAction.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L10)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L11)
+[src/structures/SceneAction.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L11)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/SceneAction.ts#L13)
+[src/structures/SceneAction.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/SceneAction.ts#L13)

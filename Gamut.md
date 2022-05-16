@@ -4,13 +4,13 @@
 
 ### Constructors
 
-- [constructor](../wiki/Gamut#constructor-1)
+- [constructor](../wiki/Gamut#constructor)
 
 ### Properties
 
-- [blue](../wiki/Gamut#blue-1)
-- [green](../wiki/Gamut#green-1)
-- [red](../wiki/Gamut#red-1)
+- [blue](../wiki/Gamut#blue)
+- [green](../wiki/Gamut#green)
+- [red](../wiki/Gamut#red)
 
 ## Constructors
 
@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/color/Gamut.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/color/Gamut.ts#L14)
+[src/color/Gamut.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/Gamut.ts#L14)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/color/Gamut.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/color/Gamut.ts#L12)
+[src/color/Gamut.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/Gamut.ts#L12)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[src/color/Gamut.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/color/Gamut.ts#L11)
+[src/color/Gamut.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/Gamut.ts#L11)
 
 ___
 
@@ -56,4 +56,4 @@ ___
 
 #### Defined in
 
-[src/color/Gamut.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/color/Gamut.ts#L10)
+[src/color/Gamut.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/Gamut.ts#L10)

@@ -10,8 +10,8 @@
 
 ### Properties
 
-- [rid](../wiki/ApiConnectedResource#rid-1)
-- [rtype](../wiki/ApiConnectedResource#rtype-1)
+- [rid](../wiki/ApiConnectedResource#rid)
+- [rtype](../wiki/ApiConnectedResource#rtype)
 
 ## Properties
 
@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/types/api/common.ts:29](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L29)
+[src/types/api/common.ts:29](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L29)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:30](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L30)
+[src/types/api/common.ts:30](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L30)

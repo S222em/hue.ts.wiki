@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [baseRoute](../wiki/RouteOptions#baseroute-1)
-- [maxRequests](../wiki/RouteOptions#maxrequests-1)
-- [perInterval](../wiki/RouteOptions#perinterval-1)
+- [baseRoute](../wiki/RouteOptions#baseroute)
+- [maxRequests](../wiki/RouteOptions#maxrequests)
+- [perInterval](../wiki/RouteOptions#perinterval)
 
 ## Properties
 
@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L6)
+[src/bridge/rest/Route.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L6)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:7](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L7)
+[src/bridge/rest/Route.ts:7](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L7)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L8)
+[src/bridge/rest/Route.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L8)

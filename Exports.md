@@ -80,34 +80,34 @@
 
 ### Type aliases
 
-- [ApiGroupedLightGet](../wiki/Exports#apigroupedlightget-1)
-- [ApiGroupedLightPut](../wiki/Exports#apigroupedlightput-1)
-- [ApiLightGet](../wiki/Exports#apilightget-1)
-- [ApiLightPut](../wiki/Exports#apilightput-1)
-- [ApiReturnDelete](../wiki/Exports#apireturndelete-1)
-- [ApiReturnPost](../wiki/Exports#apireturnpost-1)
-- [ApiRoomGet](../wiki/Exports#apiroomget-1)
-- [ApiRoomPut](../wiki/Exports#apiroomput-1)
-- [ApiSceneDelete](../wiki/Exports#apiscenedelete-1)
-- [ApiSceneGet](../wiki/Exports#apisceneget-1)
-- [ApiScenePost](../wiki/Exports#apiscenepost-1)
-- [ApiScenePut](../wiki/Exports#apisceneput-1)
-- [ApiZoneGet](../wiki/Exports#apizoneget-1)
-- [ApiZonePut](../wiki/Exports#apizoneput-1)
-- [GroupStateOptions](../wiki/Exports#groupstateoptions-1)
-- [GroupedLightResolvable](../wiki/Exports#groupedlightresolvable-1)
-- [GroupedLightStateOptions](../wiki/Exports#groupedlightstateoptions-1)
-- [LightResolvable](../wiki/Exports#lightresolvable-1)
-- [RoomResolvable](../wiki/Exports#roomresolvable-1)
-- [RouteLike](../wiki/Exports#routelike-1)
-- [SceneResolvable](../wiki/Exports#sceneresolvable-1)
-- [ZoneResolvable](../wiki/Exports#zoneresolvable-1)
+- [ApiGroupedLightGet](../wiki/Exports#apigroupedlightget)
+- [ApiGroupedLightPut](../wiki/Exports#apigroupedlightput)
+- [ApiLightGet](../wiki/Exports#apilightget)
+- [ApiLightPut](../wiki/Exports#apilightput)
+- [ApiReturnDelete](../wiki/Exports#apireturndelete)
+- [ApiReturnPost](../wiki/Exports#apireturnpost)
+- [ApiRoomGet](../wiki/Exports#apiroomget)
+- [ApiRoomPut](../wiki/Exports#apiroomput)
+- [ApiSceneDelete](../wiki/Exports#apiscenedelete)
+- [ApiSceneGet](../wiki/Exports#apisceneget)
+- [ApiScenePost](../wiki/Exports#apiscenepost)
+- [ApiScenePut](../wiki/Exports#apisceneput)
+- [ApiZoneGet](../wiki/Exports#apizoneget)
+- [ApiZonePut](../wiki/Exports#apizoneput)
+- [GroupStateOptions](../wiki/Exports#groupstateoptions)
+- [GroupedLightResolvable](../wiki/Exports#groupedlightresolvable)
+- [GroupedLightStateOptions](../wiki/Exports#groupedlightstateoptions)
+- [LightResolvable](../wiki/Exports#lightresolvable)
+- [RoomResolvable](../wiki/Exports#roomresolvable)
+- [RouteLike](../wiki/Exports#routelike)
+- [SceneResolvable](../wiki/Exports#sceneresolvable)
+- [ZoneResolvable](../wiki/Exports#zoneresolvable)
 
 ### Variables
 
-- [BridgeCA](../wiki/Exports#bridgeca-1)
-- [Events](../wiki/Exports#events-1)
-- [Routes](../wiki/Exports#routes-1)
+- [BridgeCA](../wiki/Exports#bridgeca)
+- [Events](../wiki/Exports#events)
+- [Routes](../wiki/Exports#routes)
 
 ## Type aliases
 
@@ -117,17 +117,17 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L13)
+[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L13)
 
 ___
 
 ### ApiGroupedLightPut
 
-Ƭ **ApiGroupedLightPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`GroupedLight`](../wiki/ApiResourceType#groupedlight-1)\>
+Ƭ **ApiGroupedLightPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`GroupedLight`](../wiki/ApiResourceType#groupedlight)\>
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/grouped_light.ts#L14)
+[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/grouped_light.ts#L14)
 
 ___
 
@@ -137,17 +137,17 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L65)
+[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L65)
 
 ___
 
 ### ApiLightPut
 
-Ƭ **ApiLightPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Light`](../wiki/ApiResourceType#light-1)\>
+Ƭ **ApiLightPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Light`](../wiki/ApiResourceType#light)\>
 
 #### Defined in
 
-[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/light.ts#L66)
+[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/light.ts#L66)
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L47)
+[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L47)
 
 ___
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/common.ts#L48)
+[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/common.ts#L48)
 
 ___
 
@@ -189,27 +189,27 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/room.ts#L11)
+[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/room.ts#L11)
 
 ___
 
 ### ApiRoomPut
 
-Ƭ **ApiRoomPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Room`](../wiki/ApiResourceType#room-1)\>
+Ƭ **ApiRoomPut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Room`](../wiki/ApiResourceType#room)\>
 
 #### Defined in
 
-[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/room.ts#L12)
+[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/room.ts#L12)
 
 ___
 
 ### ApiSceneDelete
 
-Ƭ **ApiSceneDelete**: [`ApiReturnDelete`](../wiki/Exports#apireturndelete-1)<[`Scene`](../wiki/ApiResourceType#scene-1)\>
+Ƭ **ApiSceneDelete**: [`ApiReturnDelete`](../wiki/Exports#apireturndelete)<[`Scene`](../wiki/ApiResourceType#scene)\>
 
 #### Defined in
 
-[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L44)
+[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L44)
 
 ___
 
@@ -219,27 +219,27 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L42)
+[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L42)
 
 ___
 
 ### ApiScenePost
 
-Ƭ **ApiScenePost**: [`ApiReturnPost`](../wiki/Exports#apireturnpost-1)<[`Scene`](../wiki/ApiResourceType#scene-1)\>
+Ƭ **ApiScenePost**: [`ApiReturnPost`](../wiki/Exports#apireturnpost)<[`Scene`](../wiki/ApiResourceType#scene)\>
 
 #### Defined in
 
-[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L45)
+[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L45)
 
 ___
 
 ### ApiScenePut
 
-Ƭ **ApiScenePut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Scene`](../wiki/ApiResourceType#scene-1)\>
+Ƭ **ApiScenePut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Scene`](../wiki/ApiResourceType#scene)\>
 
 #### Defined in
 
-[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L43)
+[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L43)
 
 ___
 
@@ -249,17 +249,17 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L11)
+[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L11)
 
 ___
 
 ### ApiZonePut
 
-Ƭ **ApiZonePut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Zone`](../wiki/ApiResourceType#zone-1)\>
+Ƭ **ApiZonePut**: [`ApiReturnPut`](../wiki/ApiReturnPut)<[`Zone`](../wiki/ApiResourceType#zone)\>
 
 #### Defined in
 
-[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/zone.ts#L12)
+[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/zone.ts#L12)
 
 ___
 
@@ -269,7 +269,7 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L14)
+[src/structures/Group.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L14)
 
 ___
 
@@ -279,7 +279,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/GroupedLight.ts#L8)
+[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/GroupedLight.ts#L8)
 
 ___
 
@@ -289,7 +289,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/GroupedLight.ts#L10)
+[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/GroupedLight.ts#L10)
 
 ___
 
@@ -299,7 +299,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L18)
+[src/structures/Light.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L18)
 
 ___
 
@@ -309,7 +309,7 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Room.ts#L9)
+[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Room.ts#L9)
 
 ___
 
@@ -319,7 +319,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/rest/Route.ts#L3)
+[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/rest/Route.ts#L3)
 
 ___
 
@@ -329,7 +329,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L11)
 
 ___
 
@@ -339,7 +339,7 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Zone.ts#L8)
+[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Zone.ts#L8)
 
 ## Variables
 
@@ -349,7 +349,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/bridge/Bridge.ts#L23)
+[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/bridge/Bridge.ts#L23)
 
 ___
 
@@ -390,7 +390,7 @@ ___
 
 #### Defined in
 
-[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/623ce53/src/util/Events.ts#L32)
+[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/2b1bfda/src/util/Events.ts#L32)
 
 ___
 
@@ -412,4 +412,4 @@ ___
 
 #### Defined in
 
-[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/util/Routes.ts#L6)
+[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/util/Routes.ts#L6)

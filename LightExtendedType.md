@@ -4,11 +4,11 @@
 
 ### Enumeration members
 
-- [Color](../wiki/LightExtendedType#color-1)
-- [Dimmable](../wiki/LightExtendedType#dimmable-1)
-- [Gradient](../wiki/LightExtendedType#gradient-1)
-- [Normal](../wiki/LightExtendedType#normal-1)
-- [Temperature](../wiki/LightExtendedType#temperature-1)
+- [Color](../wiki/LightExtendedType#color)
+- [Dimmable](../wiki/LightExtendedType#dimmable)
+- [Gradient](../wiki/LightExtendedType#gradient)
+- [Normal](../wiki/LightExtendedType#normal)
+- [Temperature](../wiki/LightExtendedType#temperature)
 
 ## Enumeration members
 
@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/structures/Light.ts:24](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L24)
+[src/structures/Light.ts:24](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L24)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:22](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L22)
+[src/structures/Light.ts:22](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L22)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:25](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L25)
+[src/structures/Light.ts:25](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L25)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:21](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L21)
+[src/structures/Light.ts:21](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L21)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L23)
+[src/structures/Light.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L23)

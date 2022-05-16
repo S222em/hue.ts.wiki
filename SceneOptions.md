@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [actions](../wiki/SceneOptions#actions-1)
-- [name](../wiki/SceneOptions#name-1)
+- [actions](../wiki/SceneOptions#actions)
+- [name](../wiki/SceneOptions#name)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L19)
+[src/structures/Scene.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L19)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Scene.ts#L18)
+[src/structures/Scene.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Scene.ts#L18)

@@ -9,23 +9,23 @@ Python code converted to TypeScript and modified for use in this project
 
 ### Constructors
 
-- [constructor](../wiki/ColorResolver#constructor-1)
+- [constructor](../wiki/ColorResolver#constructor)
 
 ### Properties
 
-- [capabilities](../wiki/ColorResolver#capabilities-1)
+- [capabilities](../wiki/ColorResolver#capabilities)
 
 ### Methods
 
-- [checkPointInLampsReach](../wiki/ColorResolver#checkpointinlampsreach-1)
-- [getClosestPoint](../wiki/ColorResolver#getclosestpoint-1)
-- [getClosestPointToLine](../wiki/ColorResolver#getclosestpointtoline-1)
-- [hexToRgb](../wiki/ColorResolver#hextorgb-1)
-- [rgbToHex](../wiki/ColorResolver#rgbtohex-1)
-- [rgbToXyPoint](../wiki/ColorResolver#rgbtoxypoint-1)
-- [xyPointToRgb](../wiki/ColorResolver#xypointtorgb-1)
-- [crossPoints](../wiki/ColorResolver#crosspoints-1)
-- [getDistanceBetweenPoints](../wiki/ColorResolver#getdistancebetweenpoints-1)
+- [checkPointInLampsReach](../wiki/ColorResolver#checkpointinlampsreach)
+- [getClosestPoint](../wiki/ColorResolver#getclosestpoint)
+- [getClosestPointToLine](../wiki/ColorResolver#getclosestpointtoline)
+- [hexToRgb](../wiki/ColorResolver#hextorgb)
+- [rgbToHex](../wiki/ColorResolver#rgbtohex)
+- [rgbToXyPoint](../wiki/ColorResolver#rgbtoxypoint)
+- [xyPointToRgb](../wiki/ColorResolver#xypointtorgb)
+- [crossPoints](../wiki/ColorResolver#crosspoints)
+- [getDistanceBetweenPoints](../wiki/ColorResolver#getdistancebetweenpoints)
 
 ## Constructors
 
@@ -41,7 +41,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L14)
+[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L14)
 
 ## Properties
 
@@ -51,7 +51,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L12)
+[src/color/ColorResolver.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L12)
 
 ## Methods
 
@@ -71,7 +71,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:35](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L35)
+[src/color/ColorResolver.ts:35](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L35)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:66](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L66)
+[src/color/ColorResolver.ts:66](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L66)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:52](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L52)
+[src/color/ColorResolver.ts:52](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L52)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L18)
+[src/color/ColorResolver.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L18)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:30](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L30)
+[src/color/ColorResolver.ts:30](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L30)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:90](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L90)
+[src/color/ColorResolver.ts:90](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L90)
 
 ___
 
@@ -214,7 +214,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:113](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L113)
+[src/color/ColorResolver.ts:113](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L113)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:147](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L147)
+[src/color/ColorResolver.ts:147](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L147)
 
 ___
 
@@ -256,4 +256,4 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:151](https://github.com/S222em/hue.ts/blob/623ce53/src/color/ColorResolver.ts#L151)
+[src/color/ColorResolver.ts:151](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/ColorResolver.ts#L151)

@@ -17,13 +17,13 @@
 
 ### Properties
 
-- [createCollection](../wiki/ManagerOptions#createcollection-1)
+- [createCollection](../wiki/ManagerOptions#createcollection)
 
 ### Methods
 
-- [getCache](../wiki/ManagerOptions#getcache-1)
-- [makeCache](../wiki/ManagerOptions#makecache-1)
-- [resolveId](../wiki/ManagerOptions#resolveid-1)
+- [getCache](../wiki/ManagerOptions#getcache)
+- [makeCache](../wiki/ManagerOptions#makecache)
+- [resolveId](../wiki/ManagerOptions#resolveid)
 
 ## Properties
 
@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L8)
+[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L8)
 
 ## Methods
 
@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L6)
+[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L6)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L5)
+[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L5)
 
 ___
 
@@ -89,4 +89,4 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L7)
+[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L7)

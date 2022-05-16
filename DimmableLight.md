@@ -14,54 +14,54 @@ Represents a Hue light capable of dimming
 
 ### Constructors
 
-- [constructor](../wiki/DimmableLight#constructor-1)
+- [constructor](../wiki/DimmableLight#constructor)
 
 ### Properties
 
-- [bridge](../wiki/DimmableLight#bridge-1)
-- [capabilities](../wiki/DimmableLight#capabilities-1)
-- [data](../wiki/DimmableLight#data-1)
-- [extendedType](../wiki/DimmableLight#extendedtype-1)
-- [type](../wiki/DimmableLight#type-1)
+- [bridge](../wiki/DimmableLight#bridge)
+- [capabilities](../wiki/DimmableLight#capabilities)
+- [data](../wiki/DimmableLight#data)
+- [extendedType](../wiki/DimmableLight#extendedtype)
+- [type](../wiki/DimmableLight#type)
 
 ### Accessors
 
-- [brightness](../wiki/DimmableLight#brightness-1)
-- [device](../wiki/DimmableLight#device-1)
-- [deviceId](../wiki/DimmableLight#deviceid-1)
-- [id](../wiki/DimmableLight#id-1)
-- [name](../wiki/DimmableLight#name-1)
-- [room](../wiki/DimmableLight#room-1)
-- [roomId](../wiki/DimmableLight#roomid-1)
-- [zones](../wiki/DimmableLight#zones-1)
+- [brightness](../wiki/DimmableLight#brightness)
+- [device](../wiki/DimmableLight#device)
+- [deviceId](../wiki/DimmableLight#deviceid)
+- [id](../wiki/DimmableLight#id)
+- [name](../wiki/DimmableLight#name)
+- [room](../wiki/DimmableLight#room)
+- [roomId](../wiki/DimmableLight#roomid)
+- [zones](../wiki/DimmableLight#zones)
 
 ### Methods
 
-- [\_clone](../wiki/DimmableLight#_clone-1)
-- [\_edit](../wiki/DimmableLight#_edit-1)
-- [\_patch](../wiki/DimmableLight#_patch-1)
-- [\_update](../wiki/DimmableLight#_update-1)
-- [addToGroup](../wiki/DimmableLight#addtogroup-1)
-- [edit](../wiki/DimmableLight#edit-1)
-- [fetch](../wiki/DimmableLight#fetch-1)
-- [isCapableOfColor](../wiki/DimmableLight#iscapableofcolor-1)
-- [isCapableOfDimming](../wiki/DimmableLight#iscapableofdimming-1)
-- [isCapableOfGradient](../wiki/DimmableLight#iscapableofgradient-1)
-- [isCapableOfTemperature](../wiki/DimmableLight#iscapableoftemperature-1)
-- [isColor](../wiki/DimmableLight#iscolor-1)
-- [isDimmable](../wiki/DimmableLight#isdimmable-1)
-- [isGradient](../wiki/DimmableLight#isgradient-1)
-- [isOn](../wiki/DimmableLight#ison-1)
-- [isTemperature](../wiki/DimmableLight#istemperature-1)
-- [off](../wiki/DimmableLight#off-1)
-- [on](../wiki/DimmableLight#on-1)
-- [removeFromGroup](../wiki/DimmableLight#removefromgroup-1)
-- [setBrightness](../wiki/DimmableLight#setbrightness-1)
-- [setName](../wiki/DimmableLight#setname-1)
-- [state](../wiki/DimmableLight#state-1)
-- [toggle](../wiki/DimmableLight#toggle-1)
-- [transform](../wiki/DimmableLight#transform-1)
-- [transformState](../wiki/DimmableLight#transformstate-1)
+- [\_clone](../wiki/DimmableLight#_clone)
+- [\_edit](../wiki/DimmableLight#_edit)
+- [\_patch](../wiki/DimmableLight#_patch)
+- [\_update](../wiki/DimmableLight#_update)
+- [addToGroup](../wiki/DimmableLight#addtogroup)
+- [edit](../wiki/DimmableLight#edit)
+- [fetch](../wiki/DimmableLight#fetch)
+- [isCapableOfColor](../wiki/DimmableLight#iscapableofcolor)
+- [isCapableOfDimming](../wiki/DimmableLight#iscapableofdimming)
+- [isCapableOfGradient](../wiki/DimmableLight#iscapableofgradient)
+- [isCapableOfTemperature](../wiki/DimmableLight#iscapableoftemperature)
+- [isColor](../wiki/DimmableLight#iscolor)
+- [isDimmable](../wiki/DimmableLight#isdimmable)
+- [isGradient](../wiki/DimmableLight#isgradient)
+- [isOn](../wiki/DimmableLight#ison)
+- [isTemperature](../wiki/DimmableLight#istemperature)
+- [off](../wiki/DimmableLight#off)
+- [on](../wiki/DimmableLight#on)
+- [removeFromGroup](../wiki/DimmableLight#removefromgroup)
+- [setBrightness](../wiki/DimmableLight#setbrightness)
+- [setName](../wiki/DimmableLight#setname)
+- [state](../wiki/DimmableLight#state)
+- [toggle](../wiki/DimmableLight#toggle)
+- [transform](../wiki/DimmableLight#transform)
+- [transformState](../wiki/DimmableLight#transformstate)
 
 ## Constructors
 
@@ -77,11 +77,11 @@ Represents a Hue light capable of dimming
 
 #### Inherited from
 
-[Light](../wiki/Light).[constructor](../wiki/Light#constructor-1)
+[Light](../wiki/Light).[constructor](../wiki/Light#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -93,11 +93,11 @@ The bridge this Base belongs to
 
 #### Inherited from
 
-[Light](../wiki/Light).[bridge](../wiki/Light#bridge-1)
+[Light](../wiki/Light).[bridge](../wiki/Light#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L11)
 
 ___
 
@@ -109,11 +109,11 @@ Capabilities e.g. color range
 
 #### Inherited from
 
-[Light](../wiki/Light).[capabilities](../wiki/Light#capabilities-1)
+[Light](../wiki/Light).[capabilities](../wiki/Light#capabilities)
 
 #### Defined in
 
-[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L52)
+[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L52)
 
 ___
 
@@ -125,11 +125,11 @@ Raw data received from the API
 
 #### Inherited from
 
-[Light](../wiki/Light).[data](../wiki/Light#data-1)
+[Light](../wiki/Light).[data](../wiki/Light#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L15)
 
 ___
 
@@ -141,11 +141,11 @@ Extended type of the light e.g. color
 
 #### Overrides
 
-[Light](../wiki/Light).[extendedType](../wiki/Light#extendedtype-1)
+[Light](../wiki/Light).[extendedType](../wiki/Light#extendedtype)
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:8](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L8)
+[src/structures/DimmableLight.ts:8](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L8)
 
 ___
 
@@ -157,11 +157,11 @@ The type of this resource
 
 #### Inherited from
 
-[Light](../wiki/Light).[type](../wiki/Light#type-1)
+[Light](../wiki/Light).[type](../wiki/Light#type)
 
 #### Defined in
 
-[src/structures/Light.ts:44](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L44)
+[src/structures/Light.ts:44](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L44)
 
 ## Accessors
 
@@ -177,7 +177,7 @@ Current brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L13)
+[src/structures/DimmableLight.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L13)
 
 ___
 
@@ -197,7 +197,7 @@ Light.device
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L57)
+[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L57)
 
 ___
 
@@ -217,7 +217,7 @@ Light.deviceId
 
 #### Defined in
 
-[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L64)
+[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L64)
 
 ___
 
@@ -237,7 +237,7 @@ Light.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L16)
 
 ___
 
@@ -257,7 +257,7 @@ Light.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L12)
 
 ___
 
@@ -277,7 +277,7 @@ Light.room
 
 #### Defined in
 
-[src/structures/Light.ts:71](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L71)
+[src/structures/Light.ts:71](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L71)
 
 ___
 
@@ -297,7 +297,7 @@ Light.roomId
 
 #### Defined in
 
-[src/structures/Light.ts:80](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L80)
+[src/structures/Light.ts:80](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L80)
 
 ___
 
@@ -317,7 +317,7 @@ Light.zones
 
 #### Defined in
 
-[src/structures/Light.ts:87](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L87)
+[src/structures/Light.ts:87](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L87)
 
 ## Methods
 
@@ -335,11 +335,11 @@ Clones this Base
 
 #### Inherited from
 
-[Light](../wiki/Light).[_clone](../wiki/Light#_clone-1)
+[Light](../wiki/Light).[_clone](../wiki/Light#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L34)
 
 ___
 
@@ -364,11 +364,11 @@ Edits this group with raw API data structure
 
 #### Inherited from
 
-[Light](../wiki/Light).[_edit](../wiki/Light#_edit-1)
+[Light](../wiki/Light).[_edit](../wiki/Light#_edit)
 
 #### Defined in
 
-[src/structures/Light.ts:245](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L245)
+[src/structures/Light.ts:245](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L245)
 
 ___
 
@@ -392,11 +392,11 @@ Patches this Base with new data received from the API
 
 #### Inherited from
 
-[Light](../wiki/Light).[_patch](../wiki/Light#_patch-1)
+[Light](../wiki/Light).[_patch](../wiki/Light#_patch)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L26)
 
 ___
 
@@ -420,11 +420,11 @@ Clones and patches this Base
 
 #### Inherited from
 
-[Light](../wiki/Light).[_update](../wiki/Light#_update-1)
+[Light](../wiki/Light).[_update](../wiki/Light#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L43)
 
 ___
 
@@ -446,11 +446,11 @@ Adds this light to a group
 
 #### Inherited from
 
-[Light](../wiki/Light).[addToGroup](../wiki/Light#addtogroup-1)
+[Light](../wiki/Light).[addToGroup](../wiki/Light#addtogroup)
 
 #### Defined in
 
-[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L148)
+[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L148)
 
 ___
 
@@ -472,11 +472,11 @@ Edits this light with new data e.g. new name
 
 #### Inherited from
 
-[Light](../wiki/Light).[edit](../wiki/Light#edit-1)
+[Light](../wiki/Light).[edit](../wiki/Light#edit)
 
 #### Defined in
 
-[src/structures/Light.ts:140](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L140)
+[src/structures/Light.ts:140](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L140)
 
 ___
 
@@ -492,11 +492,11 @@ Fetch this light from the bridge
 
 #### Inherited from
 
-[Light](../wiki/Light).[fetch](../wiki/Light#fetch-1)
+[Light](../wiki/Light).[fetch](../wiki/Light#fetch)
 
 #### Defined in
 
-[src/structures/Light.ts:131](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L131)
+[src/structures/Light.ts:131](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L131)
 
 ___
 
@@ -512,11 +512,11 @@ this is ColorLight \| GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfColor](../wiki/Light#iscapableofcolor-1)
+[Light](../wiki/Light).[isCapableOfColor](../wiki/Light#iscapableofcolor)
 
 #### Defined in
 
-[src/structures/Light.ts:227](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L227)
+[src/structures/Light.ts:227](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L227)
 
 ___
 
@@ -532,11 +532,11 @@ this is DimmableLight \| TemperatureLight \| ColorLight \| GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfDimming](../wiki/Light#iscapableofdimming-1)
+[Light](../wiki/Light).[isCapableOfDimming](../wiki/Light#iscapableofdimming)
 
 #### Defined in
 
-[src/structures/Light.ts:204](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L204)
+[src/structures/Light.ts:204](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L204)
 
 ___
 
@@ -552,11 +552,11 @@ this is GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfGradient](../wiki/Light#iscapableofgradient-1)
+[Light](../wiki/Light).[isCapableOfGradient](../wiki/Light#iscapableofgradient)
 
 #### Defined in
 
-[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L234)
+[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L234)
 
 ___
 
@@ -572,11 +572,11 @@ this is TemperatureLight \| ColorLight \| GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfTemperature](../wiki/Light#iscapableoftemperature-1)
+[Light](../wiki/Light).[isCapableOfTemperature](../wiki/Light#iscapableoftemperature)
 
 #### Defined in
 
-[src/structures/Light.ts:218](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L218)
+[src/structures/Light.ts:218](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L218)
 
 ___
 
@@ -592,11 +592,11 @@ this is ColorLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isColor](../wiki/Light#iscolor-1)
+[Light](../wiki/Light).[isColor](../wiki/Light#iscolor)
 
 #### Defined in
 
-[src/structures/Light.ts:190](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L190)
+[src/structures/Light.ts:190](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L190)
 
 ___
 
@@ -612,11 +612,11 @@ this is DimmableLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isDimmable](../wiki/Light#isdimmable-1)
+[Light](../wiki/Light).[isDimmable](../wiki/Light#isdimmable)
 
 #### Defined in
 
-[src/structures/Light.ts:176](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L176)
+[src/structures/Light.ts:176](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L176)
 
 ___
 
@@ -632,11 +632,11 @@ this is GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isGradient](../wiki/Light#isgradient-1)
+[Light](../wiki/Light).[isGradient](../wiki/Light#isgradient)
 
 #### Defined in
 
-[src/structures/Light.ts:197](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L197)
+[src/structures/Light.ts:197](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L197)
 
 ___
 
@@ -652,11 +652,11 @@ Whether the light is on
 
 #### Inherited from
 
-[Light](../wiki/Light).[isOn](../wiki/Light#ison-1)
+[Light](../wiki/Light).[isOn](../wiki/Light#ison)
 
 #### Defined in
 
-[src/structures/Light.ts:169](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L169)
+[src/structures/Light.ts:169](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L169)
 
 ___
 
@@ -672,11 +672,11 @@ this is TemperatureLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isTemperature](../wiki/Light#istemperature-1)
+[Light](../wiki/Light).[isTemperature](../wiki/Light#istemperature)
 
 #### Defined in
 
-[src/structures/Light.ts:183](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L183)
+[src/structures/Light.ts:183](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L183)
 
 ___
 
@@ -698,11 +698,11 @@ Edits the on state of all lights to false
 
 #### Inherited from
 
-[Light](../wiki/Light).[off](../wiki/Light#off-1)
+[Light](../wiki/Light).[off](../wiki/Light#off)
 
 #### Defined in
 
-[src/structures/Light.ts:116](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L116)
+[src/structures/Light.ts:116](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L116)
 
 ___
 
@@ -724,11 +724,11 @@ Edits the on state of all lights to true
 
 #### Inherited from
 
-[Light](../wiki/Light).[on](../wiki/Light#on-1)
+[Light](../wiki/Light).[on](../wiki/Light#on)
 
 #### Defined in
 
-[src/structures/Light.ts:108](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L108)
+[src/structures/Light.ts:108](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L108)
 
 ___
 
@@ -750,11 +750,11 @@ Removes this light from a group
 
 #### Inherited from
 
-[Light](../wiki/Light).[removeFromGroup](../wiki/Light#removefromgroup-1)
+[Light](../wiki/Light).[removeFromGroup](../wiki/Light#removefromgroup)
 
 #### Defined in
 
-[src/structures/Light.ts:159](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L159)
+[src/structures/Light.ts:159](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L159)
 
 ___
 
@@ -780,7 +780,7 @@ light.setBrightness(100);
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:38](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L38)
+[src/structures/DimmableLight.ts:38](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L38)
 
 ___
 
@@ -802,11 +802,11 @@ Edits the name of this resource
 
 #### Inherited from
 
-[Light](../wiki/Light).[setName](../wiki/Light#setname-1)
+[Light](../wiki/Light).[setName](../wiki/Light#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -832,11 +832,11 @@ light.state({ on: true, brightness: 100 });
 
 #### Overrides
 
-[Light](../wiki/Light).[state](../wiki/Light#state-1)
+[Light](../wiki/Light).[state](../wiki/Light#state)
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:24](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L24)
+[src/structures/DimmableLight.ts:24](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L24)
 
 ___
 
@@ -858,11 +858,11 @@ Toggles the on state of all lights
 
 #### Inherited from
 
-[Light](../wiki/Light).[toggle](../wiki/Light#toggle-1)
+[Light](../wiki/Light).[toggle](../wiki/Light#toggle)
 
 #### Defined in
 
-[src/structures/Light.ts:124](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L124)
+[src/structures/Light.ts:124](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L124)
 
 ___
 
@@ -882,11 +882,11 @@ ___
 
 #### Inherited from
 
-[Light](../wiki/Light).[transform](../wiki/Light#transform-1)
+[Light](../wiki/Light).[transform](../wiki/Light#transform)
 
 #### Defined in
 
-[src/structures/Light.ts:252](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L252)
+[src/structures/Light.ts:252](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L252)
 
 ___
 
@@ -899,7 +899,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable-1) |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
 | `options` | [`LightStateOptions`](../wiki/LightStateOptions) |
 
 #### Returns
@@ -908,8 +908,8 @@ ___
 
 #### Inherited from
 
-[Light](../wiki/Light).[transformState](../wiki/Light#transformstate-1)
+[Light](../wiki/Light).[transformState](../wiki/Light#transformstate)
 
 #### Defined in
 
-[src/structures/Light.ts:258](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L258)
+[src/structures/Light.ts:258](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L258)

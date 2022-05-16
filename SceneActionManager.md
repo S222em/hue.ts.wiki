@@ -12,19 +12,19 @@ Manager for scene actions
 
 ### Constructors
 
-- [constructor](../wiki/SceneActionManager#constructor-1)
+- [constructor](../wiki/SceneActionManager#constructor)
 
 ### Properties
 
-- [cache](../wiki/SceneActionManager#cache-1)
-- [makeCache](../wiki/SceneActionManager#makecache-1)
-- [resolveId](../wiki/SceneActionManager#resolveid-1)
-- [scene](../wiki/SceneActionManager#scene-1)
+- [cache](../wiki/SceneActionManager#cache)
+- [makeCache](../wiki/SceneActionManager#makecache)
+- [resolveId](../wiki/SceneActionManager#resolveid)
+- [scene](../wiki/SceneActionManager#scene)
 
 ### Methods
 
-- [\_add](../wiki/SceneActionManager#_add-1)
-- [resolve](../wiki/SceneActionManager#resolve-1)
+- [\_add](../wiki/SceneActionManager#_add)
+- [resolve](../wiki/SceneActionManager#resolve)
 
 ## Constructors
 
@@ -40,11 +40,11 @@ Manager for scene actions
 
 #### Overrides
 
-[Manager](../wiki/Manager).[constructor](../wiki/Manager#constructor-1)
+[Manager](../wiki/Manager).[constructor](../wiki/Manager#constructor)
 
 #### Defined in
 
-[src/managers/SceneActionManager.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/SceneActionManager.ts#L15)
+[src/managers/SceneActionManager.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/SceneActionManager.ts#L15)
 
 ## Properties
 
@@ -54,11 +54,11 @@ Manager for scene actions
 
 #### Inherited from
 
-[Manager](../wiki/Manager).[cache](../wiki/Manager#cache-1)
+[Manager](../wiki/Manager).[cache](../wiki/Manager#cache)
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L12)
 
 ___
 
@@ -83,11 +83,11 @@ ___
 
 #### Inherited from
 
-[Manager](../wiki/Manager).[makeCache](../wiki/Manager#makecache-1)
+[Manager](../wiki/Manager).[makeCache](../wiki/Manager#makecache)
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L13)
 
 ___
 
@@ -112,11 +112,11 @@ ___
 
 #### Inherited from
 
-[Manager](../wiki/Manager).[resolveId](../wiki/Manager#resolveid-1)
+[Manager](../wiki/Manager).[resolveId](../wiki/Manager#resolveid)
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L14)
 
 ___
 
@@ -128,7 +128,7 @@ The scene this manager belongs to
 
 #### Defined in
 
-[src/managers/SceneActionManager.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/SceneActionManager.ts#L13)
+[src/managers/SceneActionManager.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/SceneActionManager.ts#L13)
 
 ## Methods
 
@@ -152,11 +152,11 @@ Adds or updates a resource in the cache
 
 #### Inherited from
 
-[Manager](../wiki/Manager).[_add](../wiki/Manager#_add-1)
+[Manager](../wiki/Manager).[_add](../wiki/Manager#_add)
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L28)
 
 ___
 
@@ -178,8 +178,8 @@ Resolves a resolvable to a resource
 
 #### Inherited from
 
-[Manager](../wiki/Manager).[resolve](../wiki/Manager#resolve-1)
+[Manager](../wiki/Manager).[resolve](../wiki/Manager#resolve)
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L42)

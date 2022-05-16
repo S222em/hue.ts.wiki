@@ -4,12 +4,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/XyPoint#constructor-1)
+- [constructor](../wiki/XyPoint#constructor)
 
 ### Properties
 
-- [x](../wiki/XyPoint#x-1)
-- [y](../wiki/XyPoint#y-1)
+- [x](../wiki/XyPoint#x)
+- [y](../wiki/XyPoint#y)
 
 ## Constructors
 
@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/623ce53/src/color/XyPoint.ts#L5)
+[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/XyPoint.ts#L5)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/623ce53/src/color/XyPoint.ts#L2)
+[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/XyPoint.ts#L2)
 
 ___
 
@@ -46,4 +46,4 @@ ___
 
 #### Defined in
 
-[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/623ce53/src/color/XyPoint.ts#L3)
+[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/2b1bfda/src/color/XyPoint.ts#L3)

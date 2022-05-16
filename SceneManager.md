@@ -12,21 +12,21 @@ Manager for all Hue scenes
 
 ### Constructors
 
-- [constructor](../wiki/SceneManager#constructor-1)
+- [constructor](../wiki/SceneManager#constructor)
 
 ### Properties
 
-- [bridge](../wiki/SceneManager#bridge-1)
-- [cache](../wiki/SceneManager#cache-1)
-- [makeCache](../wiki/SceneManager#makecache-1)
-- [resolveId](../wiki/SceneManager#resolveid-1)
-- [route](../wiki/SceneManager#route-1)
+- [bridge](../wiki/SceneManager#bridge)
+- [cache](../wiki/SceneManager#cache)
+- [makeCache](../wiki/SceneManager#makecache)
+- [resolveId](../wiki/SceneManager#resolveid)
+- [route](../wiki/SceneManager#route)
 
 ### Methods
 
-- [\_add](../wiki/SceneManager#_add-1)
-- [fetch](../wiki/SceneManager#fetch-1)
-- [resolve](../wiki/SceneManager#resolve-1)
+- [\_add](../wiki/SceneManager#_add)
+- [fetch](../wiki/SceneManager#fetch)
+- [resolve](../wiki/SceneManager#resolve)
 
 ## Constructors
 
@@ -42,11 +42,11 @@ Manager for all Hue scenes
 
 #### Overrides
 
-[ResourceManager](../wiki/ResourceManager).[constructor](../wiki/ResourceManager#constructor-1)
+[ResourceManager](../wiki/ResourceManager).[constructor](../wiki/ResourceManager#constructor)
 
 #### Defined in
 
-[src/managers/SceneManager.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/SceneManager.ts#L11)
+[src/managers/SceneManager.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/SceneManager.ts#L11)
 
 ## Properties
 
@@ -58,11 +58,11 @@ The bridge this manager belongs to
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[bridge](../wiki/ResourceManager#bridge-1)
+[ResourceManager](../wiki/ResourceManager).[bridge](../wiki/ResourceManager#bridge)
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/ResourceManager.ts#L17)
+[src/managers/ResourceManager.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/ResourceManager.ts#L17)
 
 ___
 
@@ -72,11 +72,11 @@ ___
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[cache](../wiki/ResourceManager#cache-1)
+[ResourceManager](../wiki/ResourceManager).[cache](../wiki/ResourceManager#cache)
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L12)
 
 ___
 
@@ -101,11 +101,11 @@ ___
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[makeCache](../wiki/ResourceManager#makecache-1)
+[ResourceManager](../wiki/ResourceManager).[makeCache](../wiki/ResourceManager#makecache)
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L13)
 
 ___
 
@@ -130,11 +130,11 @@ ___
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[resolveId](../wiki/ResourceManager#resolveid-1)
+[ResourceManager](../wiki/ResourceManager).[resolveId](../wiki/ResourceManager#resolveid)
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L14)
 
 ___
 
@@ -144,11 +144,11 @@ ___
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[route](../wiki/ResourceManager#route-1)
+[ResourceManager](../wiki/ResourceManager).[route](../wiki/ResourceManager#route)
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/ResourceManager.ts#L19)
+[src/managers/ResourceManager.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/ResourceManager.ts#L19)
 
 ## Methods
 
@@ -172,11 +172,11 @@ Adds or updates a resource in the cache
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[_add](../wiki/ResourceManager#_add-1)
+[ResourceManager](../wiki/ResourceManager).[_add](../wiki/ResourceManager#_add)
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L28)
 
 ___
 
@@ -200,11 +200,11 @@ Fetches a specific resource from the bridge
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[fetch](../wiki/ResourceManager#fetch-1)
+[ResourceManager](../wiki/ResourceManager).[fetch](../wiki/ResourceManager#fetch)
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:32](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/ResourceManager.ts#L32)
+[src/managers/ResourceManager.ts:32](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/ResourceManager.ts#L32)
 
 ___
 
@@ -226,8 +226,8 @@ Resolves a resolvable to a resource
 
 #### Inherited from
 
-[ResourceManager](../wiki/ResourceManager).[resolve](../wiki/ResourceManager#resolve-1)
+[ResourceManager](../wiki/ResourceManager).[resolve](../wiki/ResourceManager#resolve)
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/623ce53/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/2b1bfda/src/managers/Manager.ts#L42)

@@ -4,14 +4,14 @@
 
 ### Properties
 
-- [actions](../wiki/ApiScene#actions-1)
-- [group](../wiki/ApiScene#group-1)
-- [id](../wiki/ApiScene#id-1)
-- [metadata](../wiki/ApiScene#metadata-1)
-- [palette](../wiki/ApiScene#palette-1)
-- [recall](../wiki/ApiScene#recall-1)
-- [speed](../wiki/ApiScene#speed-1)
-- [type](../wiki/ApiScene#type-1)
+- [actions](../wiki/ApiScene#actions)
+- [group](../wiki/ApiScene#group)
+- [id](../wiki/ApiScene#id)
+- [metadata](../wiki/ApiScene#metadata)
+- [palette](../wiki/ApiScene#palette)
+- [recall](../wiki/ApiScene#recall)
+- [speed](../wiki/ApiScene#speed)
+- [type](../wiki/ApiScene#type)
 
 ## Properties
 
@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/types/api/scene.ts:22](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L22)
+[src/types/api/scene.ts:22](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L22)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:21](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L21)
+[src/types/api/scene.ts:21](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L21)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L17)
+[src/types/api/scene.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L17)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:18](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L18)
+[src/types/api/scene.ts:18](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L18)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:23](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L23)
+[src/types/api/scene.ts:23](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L23)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L34)
+[src/types/api/scene.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L34)
 
 ___
 
@@ -100,14 +100,14 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:33](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L33)
+[src/types/api/scene.ts:33](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L33)
 
 ___
 
 ### type
 
-• `Optional` **type**: [`Scene`](../wiki/ApiResourceType#scene-1)
+• `Optional` **type**: [`Scene`](../wiki/ApiResourceType#scene)
 
 #### Defined in
 
-[src/types/api/scene.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/types/api/scene.ts#L16)
+[src/types/api/scene.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/types/api/scene.ts#L16)

@@ -14,59 +14,59 @@ Represents a Hue light capable of displaying color
 
 ### Constructors
 
-- [constructor](../wiki/ColorLight#constructor-1)
+- [constructor](../wiki/ColorLight#constructor)
 
 ### Properties
 
-- [bridge](../wiki/ColorLight#bridge-1)
-- [capabilities](../wiki/ColorLight#capabilities-1)
-- [colorResolver](../wiki/ColorLight#colorresolver-1)
-- [data](../wiki/ColorLight#data-1)
-- [extendedType](../wiki/ColorLight#extendedtype-1)
-- [type](../wiki/ColorLight#type-1)
+- [bridge](../wiki/ColorLight#bridge)
+- [capabilities](../wiki/ColorLight#capabilities)
+- [colorResolver](../wiki/ColorLight#colorresolver)
+- [data](../wiki/ColorLight#data)
+- [extendedType](../wiki/ColorLight#extendedtype)
+- [type](../wiki/ColorLight#type)
 
 ### Accessors
 
-- [brightness](../wiki/ColorLight#brightness-1)
-- [color](../wiki/ColorLight#color-1)
-- [device](../wiki/ColorLight#device-1)
-- [deviceId](../wiki/ColorLight#deviceid-1)
-- [id](../wiki/ColorLight#id-1)
-- [name](../wiki/ColorLight#name-1)
-- [room](../wiki/ColorLight#room-1)
-- [roomId](../wiki/ColorLight#roomid-1)
-- [temperature](../wiki/ColorLight#temperature-1)
-- [zones](../wiki/ColorLight#zones-1)
+- [brightness](../wiki/ColorLight#brightness)
+- [color](../wiki/ColorLight#color)
+- [device](../wiki/ColorLight#device)
+- [deviceId](../wiki/ColorLight#deviceid)
+- [id](../wiki/ColorLight#id)
+- [name](../wiki/ColorLight#name)
+- [room](../wiki/ColorLight#room)
+- [roomId](../wiki/ColorLight#roomid)
+- [temperature](../wiki/ColorLight#temperature)
+- [zones](../wiki/ColorLight#zones)
 
 ### Methods
 
-- [\_clone](../wiki/ColorLight#_clone-1)
-- [\_edit](../wiki/ColorLight#_edit-1)
-- [\_patch](../wiki/ColorLight#_patch-1)
-- [\_update](../wiki/ColorLight#_update-1)
-- [addToGroup](../wiki/ColorLight#addtogroup-1)
-- [edit](../wiki/ColorLight#edit-1)
-- [fetch](../wiki/ColorLight#fetch-1)
-- [isCapableOfColor](../wiki/ColorLight#iscapableofcolor-1)
-- [isCapableOfDimming](../wiki/ColorLight#iscapableofdimming-1)
-- [isCapableOfGradient](../wiki/ColorLight#iscapableofgradient-1)
-- [isCapableOfTemperature](../wiki/ColorLight#iscapableoftemperature-1)
-- [isColor](../wiki/ColorLight#iscolor-1)
-- [isDimmable](../wiki/ColorLight#isdimmable-1)
-- [isGradient](../wiki/ColorLight#isgradient-1)
-- [isOn](../wiki/ColorLight#ison-1)
-- [isTemperature](../wiki/ColorLight#istemperature-1)
-- [off](../wiki/ColorLight#off-1)
-- [on](../wiki/ColorLight#on-1)
-- [removeFromGroup](../wiki/ColorLight#removefromgroup-1)
-- [setBrightness](../wiki/ColorLight#setbrightness-1)
-- [setColor](../wiki/ColorLight#setcolor-1)
-- [setName](../wiki/ColorLight#setname-1)
-- [setTemperature](../wiki/ColorLight#settemperature-1)
-- [state](../wiki/ColorLight#state-1)
-- [toggle](../wiki/ColorLight#toggle-1)
-- [transform](../wiki/ColorLight#transform-1)
-- [transformState](../wiki/ColorLight#transformstate-1)
+- [\_clone](../wiki/ColorLight#_clone)
+- [\_edit](../wiki/ColorLight#_edit)
+- [\_patch](../wiki/ColorLight#_patch)
+- [\_update](../wiki/ColorLight#_update)
+- [addToGroup](../wiki/ColorLight#addtogroup)
+- [edit](../wiki/ColorLight#edit)
+- [fetch](../wiki/ColorLight#fetch)
+- [isCapableOfColor](../wiki/ColorLight#iscapableofcolor)
+- [isCapableOfDimming](../wiki/ColorLight#iscapableofdimming)
+- [isCapableOfGradient](../wiki/ColorLight#iscapableofgradient)
+- [isCapableOfTemperature](../wiki/ColorLight#iscapableoftemperature)
+- [isColor](../wiki/ColorLight#iscolor)
+- [isDimmable](../wiki/ColorLight#isdimmable)
+- [isGradient](../wiki/ColorLight#isgradient)
+- [isOn](../wiki/ColorLight#ison)
+- [isTemperature](../wiki/ColorLight#istemperature)
+- [off](../wiki/ColorLight#off)
+- [on](../wiki/ColorLight#on)
+- [removeFromGroup](../wiki/ColorLight#removefromgroup)
+- [setBrightness](../wiki/ColorLight#setbrightness)
+- [setColor](../wiki/ColorLight#setcolor)
+- [setName](../wiki/ColorLight#setname)
+- [setTemperature](../wiki/ColorLight#settemperature)
+- [state](../wiki/ColorLight#state)
+- [toggle](../wiki/ColorLight#toggle)
+- [transform](../wiki/ColorLight#transform)
+- [transformState](../wiki/ColorLight#transformstate)
 
 ## Constructors
 
@@ -82,11 +82,11 @@ Represents a Hue light capable of displaying color
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[constructor](../wiki/TemperatureLight#constructor-1)
+[TemperatureLight](../wiki/TemperatureLight).[constructor](../wiki/TemperatureLight#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -98,11 +98,11 @@ The bridge this Base belongs to
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[bridge](../wiki/TemperatureLight#bridge-1)
+[TemperatureLight](../wiki/TemperatureLight).[bridge](../wiki/TemperatureLight#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L11)
 
 ___
 
@@ -114,11 +114,11 @@ Capabilities e.g. color range
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[capabilities](../wiki/TemperatureLight#capabilities-1)
+[TemperatureLight](../wiki/TemperatureLight).[capabilities](../wiki/TemperatureLight#capabilities)
 
 #### Defined in
 
-[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L52)
+[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L52)
 
 ___
 
@@ -130,7 +130,7 @@ Resolves colors between hex, rgb and xy format
 
 #### Defined in
 
-[src/structures/ColorLight.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/ColorLight.ts#L14)
+[src/structures/ColorLight.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/ColorLight.ts#L14)
 
 ___
 
@@ -142,11 +142,11 @@ Raw data received from the API
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[data](../wiki/TemperatureLight#data-1)
+[TemperatureLight](../wiki/TemperatureLight).[data](../wiki/TemperatureLight#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L15)
 
 ___
 
@@ -158,11 +158,11 @@ Extended type of the light e.g. color
 
 #### Overrides
 
-[TemperatureLight](../wiki/TemperatureLight).[extendedType](../wiki/TemperatureLight#extendedtype-1)
+[TemperatureLight](../wiki/TemperatureLight).[extendedType](../wiki/TemperatureLight#extendedtype)
 
 #### Defined in
 
-[src/structures/ColorLight.ts:10](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/ColorLight.ts#L10)
+[src/structures/ColorLight.ts:10](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/ColorLight.ts#L10)
 
 ___
 
@@ -174,11 +174,11 @@ The type of this resource
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[type](../wiki/TemperatureLight#type-1)
+[TemperatureLight](../wiki/TemperatureLight).[type](../wiki/TemperatureLight#type)
 
 #### Defined in
 
-[src/structures/Light.ts:44](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L44)
+[src/structures/Light.ts:44](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L44)
 
 ## Accessors
 
@@ -198,7 +198,7 @@ TemperatureLight.brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:13](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L13)
+[src/structures/DimmableLight.ts:13](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L13)
 
 ___
 
@@ -214,7 +214,7 @@ Current color
 
 #### Defined in
 
-[src/structures/ColorLight.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/ColorLight.ts#L19)
+[src/structures/ColorLight.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/ColorLight.ts#L19)
 
 ___
 
@@ -234,7 +234,7 @@ TemperatureLight.device
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L57)
+[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L57)
 
 ___
 
@@ -254,7 +254,7 @@ TemperatureLight.deviceId
 
 #### Defined in
 
-[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L64)
+[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L64)
 
 ___
 
@@ -274,7 +274,7 @@ TemperatureLight.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L16)
 
 ___
 
@@ -294,7 +294,7 @@ TemperatureLight.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L12)
 
 ___
 
@@ -314,7 +314,7 @@ TemperatureLight.room
 
 #### Defined in
 
-[src/structures/Light.ts:71](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L71)
+[src/structures/Light.ts:71](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L71)
 
 ___
 
@@ -334,7 +334,7 @@ TemperatureLight.roomId
 
 #### Defined in
 
-[src/structures/Light.ts:80](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L80)
+[src/structures/Light.ts:80](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L80)
 
 ___
 
@@ -354,7 +354,7 @@ TemperatureLight.temperature
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:14](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/TemperatureLight.ts#L14)
+[src/structures/TemperatureLight.ts:14](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/TemperatureLight.ts#L14)
 
 ___
 
@@ -374,7 +374,7 @@ TemperatureLight.zones
 
 #### Defined in
 
-[src/structures/Light.ts:87](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L87)
+[src/structures/Light.ts:87](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L87)
 
 ## Methods
 
@@ -392,11 +392,11 @@ Clones this Base
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[_clone](../wiki/TemperatureLight#_clone-1)
+[TemperatureLight](../wiki/TemperatureLight).[_clone](../wiki/TemperatureLight#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L34)
 
 ___
 
@@ -421,11 +421,11 @@ Edits this group with raw API data structure
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[_edit](../wiki/TemperatureLight#_edit-1)
+[TemperatureLight](../wiki/TemperatureLight).[_edit](../wiki/TemperatureLight#_edit)
 
 #### Defined in
 
-[src/structures/Light.ts:245](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L245)
+[src/structures/Light.ts:245](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L245)
 
 ___
 
@@ -449,11 +449,11 @@ Patches this Base with new data received from the API
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[_patch](../wiki/TemperatureLight#_patch-1)
+[TemperatureLight](../wiki/TemperatureLight).[_patch](../wiki/TemperatureLight#_patch)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L26)
 
 ___
 
@@ -477,11 +477,11 @@ Clones and patches this Base
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[_update](../wiki/TemperatureLight#_update-1)
+[TemperatureLight](../wiki/TemperatureLight).[_update](../wiki/TemperatureLight#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L43)
 
 ___
 
@@ -503,11 +503,11 @@ Adds this light to a group
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[addToGroup](../wiki/TemperatureLight#addtogroup-1)
+[TemperatureLight](../wiki/TemperatureLight).[addToGroup](../wiki/TemperatureLight#addtogroup)
 
 #### Defined in
 
-[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L148)
+[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L148)
 
 ___
 
@@ -529,11 +529,11 @@ Edits this light with new data e.g. new name
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[edit](../wiki/TemperatureLight#edit-1)
+[TemperatureLight](../wiki/TemperatureLight).[edit](../wiki/TemperatureLight#edit)
 
 #### Defined in
 
-[src/structures/Light.ts:140](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L140)
+[src/structures/Light.ts:140](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L140)
 
 ___
 
@@ -549,11 +549,11 @@ Fetch this light from the bridge
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[fetch](../wiki/TemperatureLight#fetch-1)
+[TemperatureLight](../wiki/TemperatureLight).[fetch](../wiki/TemperatureLight#fetch)
 
 #### Defined in
 
-[src/structures/Light.ts:131](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L131)
+[src/structures/Light.ts:131](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L131)
 
 ___
 
@@ -569,11 +569,11 @@ this is ColorLight \| GradientLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isCapableOfColor](../wiki/TemperatureLight#iscapableofcolor-1)
+[TemperatureLight](../wiki/TemperatureLight).[isCapableOfColor](../wiki/TemperatureLight#iscapableofcolor)
 
 #### Defined in
 
-[src/structures/Light.ts:227](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L227)
+[src/structures/Light.ts:227](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L227)
 
 ___
 
@@ -589,11 +589,11 @@ this is DimmableLight \| TemperatureLight \| ColorLight \| GradientLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isCapableOfDimming](../wiki/TemperatureLight#iscapableofdimming-1)
+[TemperatureLight](../wiki/TemperatureLight).[isCapableOfDimming](../wiki/TemperatureLight#iscapableofdimming)
 
 #### Defined in
 
-[src/structures/Light.ts:204](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L204)
+[src/structures/Light.ts:204](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L204)
 
 ___
 
@@ -609,11 +609,11 @@ this is GradientLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isCapableOfGradient](../wiki/TemperatureLight#iscapableofgradient-1)
+[TemperatureLight](../wiki/TemperatureLight).[isCapableOfGradient](../wiki/TemperatureLight#iscapableofgradient)
 
 #### Defined in
 
-[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L234)
+[src/structures/Light.ts:234](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L234)
 
 ___
 
@@ -629,11 +629,11 @@ this is TemperatureLight \| ColorLight \| GradientLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isCapableOfTemperature](../wiki/TemperatureLight#iscapableoftemperature-1)
+[TemperatureLight](../wiki/TemperatureLight).[isCapableOfTemperature](../wiki/TemperatureLight#iscapableoftemperature)
 
 #### Defined in
 
-[src/structures/Light.ts:218](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L218)
+[src/structures/Light.ts:218](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L218)
 
 ___
 
@@ -649,11 +649,11 @@ this is ColorLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isColor](../wiki/TemperatureLight#iscolor-1)
+[TemperatureLight](../wiki/TemperatureLight).[isColor](../wiki/TemperatureLight#iscolor)
 
 #### Defined in
 
-[src/structures/Light.ts:190](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L190)
+[src/structures/Light.ts:190](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L190)
 
 ___
 
@@ -669,11 +669,11 @@ this is DimmableLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isDimmable](../wiki/TemperatureLight#isdimmable-1)
+[TemperatureLight](../wiki/TemperatureLight).[isDimmable](../wiki/TemperatureLight#isdimmable)
 
 #### Defined in
 
-[src/structures/Light.ts:176](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L176)
+[src/structures/Light.ts:176](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L176)
 
 ___
 
@@ -689,11 +689,11 @@ this is GradientLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isGradient](../wiki/TemperatureLight#isgradient-1)
+[TemperatureLight](../wiki/TemperatureLight).[isGradient](../wiki/TemperatureLight#isgradient)
 
 #### Defined in
 
-[src/structures/Light.ts:197](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L197)
+[src/structures/Light.ts:197](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L197)
 
 ___
 
@@ -709,11 +709,11 @@ Whether the light is on
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isOn](../wiki/TemperatureLight#ison-1)
+[TemperatureLight](../wiki/TemperatureLight).[isOn](../wiki/TemperatureLight#ison)
 
 #### Defined in
 
-[src/structures/Light.ts:169](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L169)
+[src/structures/Light.ts:169](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L169)
 
 ___
 
@@ -729,11 +729,11 @@ this is TemperatureLight
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[isTemperature](../wiki/TemperatureLight#istemperature-1)
+[TemperatureLight](../wiki/TemperatureLight).[isTemperature](../wiki/TemperatureLight#istemperature)
 
 #### Defined in
 
-[src/structures/Light.ts:183](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L183)
+[src/structures/Light.ts:183](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L183)
 
 ___
 
@@ -755,11 +755,11 @@ Edits the on state of all lights to false
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[off](../wiki/TemperatureLight#off-1)
+[TemperatureLight](../wiki/TemperatureLight).[off](../wiki/TemperatureLight#off)
 
 #### Defined in
 
-[src/structures/Light.ts:116](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L116)
+[src/structures/Light.ts:116](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L116)
 
 ___
 
@@ -781,11 +781,11 @@ Edits the on state of all lights to true
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[on](../wiki/TemperatureLight#on-1)
+[TemperatureLight](../wiki/TemperatureLight).[on](../wiki/TemperatureLight#on)
 
 #### Defined in
 
-[src/structures/Light.ts:108](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L108)
+[src/structures/Light.ts:108](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L108)
 
 ___
 
@@ -807,11 +807,11 @@ Removes this light from a group
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[removeFromGroup](../wiki/TemperatureLight#removefromgroup-1)
+[TemperatureLight](../wiki/TemperatureLight).[removeFromGroup](../wiki/TemperatureLight#removefromgroup)
 
 #### Defined in
 
-[src/structures/Light.ts:159](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L159)
+[src/structures/Light.ts:159](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L159)
 
 ___
 
@@ -837,11 +837,11 @@ light.setBrightness(100);
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[setBrightness](../wiki/TemperatureLight#setbrightness-1)
+[TemperatureLight](../wiki/TemperatureLight).[setBrightness](../wiki/TemperatureLight#setbrightness)
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:38](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/DimmableLight.ts#L38)
+[src/structures/DimmableLight.ts:38](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/DimmableLight.ts#L38)
 
 ___
 
@@ -867,7 +867,7 @@ light.setColor('#58ff05');
 
 #### Defined in
 
-[src/structures/ColorLight.ts:50](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/ColorLight.ts#L50)
+[src/structures/ColorLight.ts:50](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/ColorLight.ts#L50)
 
 ___
 
@@ -889,11 +889,11 @@ Edits the name of this resource
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[setName](../wiki/TemperatureLight#setname-1)
+[TemperatureLight](../wiki/TemperatureLight).[setName](../wiki/TemperatureLight#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -919,11 +919,11 @@ light.setTemperature(light.capabilities.maxTemperature);
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[setTemperature](../wiki/TemperatureLight#settemperature-1)
+[TemperatureLight](../wiki/TemperatureLight).[setTemperature](../wiki/TemperatureLight#settemperature)
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:39](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/TemperatureLight.ts#L39)
+[src/structures/TemperatureLight.ts:39](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/TemperatureLight.ts#L39)
 
 ___
 
@@ -949,11 +949,11 @@ light.state({ on: true, color: '#58ff05' });
 
 #### Overrides
 
-[TemperatureLight](../wiki/TemperatureLight).[state](../wiki/TemperatureLight#state-1)
+[TemperatureLight](../wiki/TemperatureLight).[state](../wiki/TemperatureLight#state)
 
 #### Defined in
 
-[src/structures/ColorLight.ts:36](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/ColorLight.ts#L36)
+[src/structures/ColorLight.ts:36](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/ColorLight.ts#L36)
 
 ___
 
@@ -975,11 +975,11 @@ Toggles the on state of all lights
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[toggle](../wiki/TemperatureLight#toggle-1)
+[TemperatureLight](../wiki/TemperatureLight).[toggle](../wiki/TemperatureLight#toggle)
 
 #### Defined in
 
-[src/structures/Light.ts:124](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L124)
+[src/structures/Light.ts:124](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L124)
 
 ___
 
@@ -999,11 +999,11 @@ ___
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[transform](../wiki/TemperatureLight#transform-1)
+[TemperatureLight](../wiki/TemperatureLight).[transform](../wiki/TemperatureLight#transform)
 
 #### Defined in
 
-[src/structures/Light.ts:252](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L252)
+[src/structures/Light.ts:252](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L252)
 
 ___
 
@@ -1016,7 +1016,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable-1) |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
 | `options` | [`LightStateOptions`](../wiki/LightStateOptions) |
 
 #### Returns
@@ -1025,8 +1025,8 @@ ___
 
 #### Inherited from
 
-[TemperatureLight](../wiki/TemperatureLight).[transformState](../wiki/TemperatureLight#transformstate-1)
+[TemperatureLight](../wiki/TemperatureLight).[transformState](../wiki/TemperatureLight#transformstate)
 
 #### Defined in
 
-[src/structures/Light.ts:258](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Light.ts#L258)
+[src/structures/Light.ts:258](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Light.ts#L258)

@@ -22,43 +22,43 @@ Base for a Hue room or zone
 
 ### Constructors
 
-- [constructor](../wiki/Group#constructor-1)
+- [constructor](../wiki/Group#constructor)
 
 ### Properties
 
-- [bridge](../wiki/Group#bridge-1)
-- [data](../wiki/Group#data-1)
-- [lights](../wiki/Group#lights-1)
-- [type](../wiki/Group#type-1)
+- [bridge](../wiki/Group#bridge)
+- [data](../wiki/Group#data)
+- [lights](../wiki/Group#lights)
+- [type](../wiki/Group#type)
 
 ### Accessors
 
-- [groupedLight](../wiki/Group#groupedlight-1)
-- [groupedLightId](../wiki/Group#groupedlightid-1)
-- [id](../wiki/Group#id-1)
-- [name](../wiki/Group#name-1)
-- [scenes](../wiki/Group#scenes-1)
+- [groupedLight](../wiki/Group#groupedlight)
+- [groupedLightId](../wiki/Group#groupedlightid)
+- [id](../wiki/Group#id)
+- [name](../wiki/Group#name)
+- [scenes](../wiki/Group#scenes)
 
 ### Methods
 
-- [\_clone](../wiki/Group#_clone-1)
-- [\_edit](../wiki/Group#_edit-1)
-- [\_patch](../wiki/Group#_patch-1)
-- [\_update](../wiki/Group#_update-1)
-- [addLight](../wiki/Group#addlight-1)
-- [delete](../wiki/Group#delete-1)
-- [edit](../wiki/Group#edit-1)
-- [fetch](../wiki/Group#fetch-1)
-- [isOn](../wiki/Group#ison-1)
-- [isRoom](../wiki/Group#isroom-1)
-- [isZone](../wiki/Group#iszone-1)
-- [off](../wiki/Group#off-1)
-- [on](../wiki/Group#on-1)
-- [removeLight](../wiki/Group#removelight-1)
-- [setName](../wiki/Group#setname-1)
-- [state](../wiki/Group#state-1)
-- [toggle](../wiki/Group#toggle-1)
-- [transform](../wiki/Group#transform-1)
+- [\_clone](../wiki/Group#_clone)
+- [\_edit](../wiki/Group#_edit)
+- [\_patch](../wiki/Group#_patch)
+- [\_update](../wiki/Group#_update)
+- [addLight](../wiki/Group#addlight)
+- [delete](../wiki/Group#delete)
+- [edit](../wiki/Group#edit)
+- [fetch](../wiki/Group#fetch)
+- [isOn](../wiki/Group#ison)
+- [isRoom](../wiki/Group#isroom)
+- [isZone](../wiki/Group#iszone)
+- [off](../wiki/Group#off)
+- [on](../wiki/Group#on)
+- [removeLight](../wiki/Group#removelight)
+- [setName](../wiki/Group#setname)
+- [state](../wiki/Group#state)
+- [toggle](../wiki/Group#toggle)
+- [transform](../wiki/Group#transform)
 
 ## Constructors
 
@@ -80,11 +80,11 @@ Base for a Hue room or zone
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor-1)
+[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -96,11 +96,11 @@ The bridge this Base belongs to
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge-1)
+[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L11)
 
 ___
 
@@ -112,11 +112,11 @@ Raw data received from the API
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data-1)
+[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L15)
 
 ___
 
@@ -128,7 +128,7 @@ Connected lights
 
 #### Defined in
 
-[src/structures/Group.ts:28](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L28)
+[src/structures/Group.ts:28](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L28)
 
 ___
 
@@ -140,11 +140,11 @@ The type of this resource
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type-1)
+[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
 
 #### Defined in
 
-[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L11)
+[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L11)
 
 ## Accessors
 
@@ -160,7 +160,7 @@ Connected grouped light
 
 #### Defined in
 
-[src/structures/Group.ts:33](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L33)
+[src/structures/Group.ts:33](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L33)
 
 ___
 
@@ -176,7 +176,7 @@ Connected grouped light ID
 
 #### Defined in
 
-[src/structures/Group.ts:40](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L40)
+[src/structures/Group.ts:40](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L40)
 
 ___
 
@@ -196,7 +196,7 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L16)
 
 ___
 
@@ -216,7 +216,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L12)
 
 ___
 
@@ -232,7 +232,7 @@ Connected scenes
 
 #### Defined in
 
-[src/structures/Group.ts:47](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L47)
+[src/structures/Group.ts:47](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L47)
 
 ## Methods
 
@@ -250,11 +250,11 @@ Clones this Base
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone-1)
+[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L34)
 
 ___
 
@@ -278,11 +278,11 @@ Edits this group with raw API data structure
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit-1)
+[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit)
 
 #### Defined in
 
-[src/structures/Group.ts:144](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L144)
+[src/structures/Group.ts:144](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L144)
 
 ___
 
@@ -306,11 +306,11 @@ Patches this Base with new data received from the API
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch-1)
+[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L26)
 
 ___
 
@@ -334,11 +334,11 @@ Clones and patches this Base
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update-1)
+[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Base.ts#L43)
 
 ___
 
@@ -352,7 +352,7 @@ Adds a new light to this group
 
 | Name | Type |
 | :------ | :------ |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable-1) |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
 
 #### Returns
 
@@ -360,7 +360,7 @@ Adds a new light to this group
 
 #### Defined in
 
-[src/structures/Group.ts:98](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L98)
+[src/structures/Group.ts:98](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L98)
 
 ___
 
@@ -376,7 +376,7 @@ Deletes this group
 
 #### Defined in
 
-[src/structures/Group.ts:136](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L136)
+[src/structures/Group.ts:136](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L136)
 
 ___
 
@@ -398,11 +398,11 @@ Edits this group with new data e.g. new name
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit-1)
+[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit)
 
 #### Defined in
 
-[src/structures/Group.ts:90](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L90)
+[src/structures/Group.ts:90](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L90)
 
 ___
 
@@ -416,11 +416,11 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch-1)
+[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch)
 
 #### Defined in
 
-[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Resource.ts#L20)
+[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Resource.ts#L20)
 
 ___
 
@@ -436,7 +436,7 @@ Whether a light in the group is on
 
 #### Defined in
 
-[src/structures/Group.ts:115](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L115)
+[src/structures/Group.ts:115](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L115)
 
 ___
 
@@ -452,7 +452,7 @@ this is Room
 
 #### Defined in
 
-[src/structures/Group.ts:122](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L122)
+[src/structures/Group.ts:122](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L122)
 
 ___
 
@@ -468,7 +468,7 @@ this is Zone
 
 #### Defined in
 
-[src/structures/Group.ts:129](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L129)
+[src/structures/Group.ts:129](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L129)
 
 ___
 
@@ -490,7 +490,7 @@ Edits the on state of all lights to false
 
 #### Defined in
 
-[src/structures/Group.ts:63](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L63)
+[src/structures/Group.ts:63](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L63)
 
 ___
 
@@ -512,7 +512,7 @@ Edits the on state of all lights to true
 
 #### Defined in
 
-[src/structures/Group.ts:55](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L55)
+[src/structures/Group.ts:55](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L55)
 
 ___
 
@@ -526,7 +526,7 @@ Removes a light from this group
 
 | Name | Type |
 | :------ | :------ |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable-1) |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
 
 #### Returns
 
@@ -534,7 +534,7 @@ Removes a light from this group
 
 #### Defined in
 
-[src/structures/Group.ts:107](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L107)
+[src/structures/Group.ts:107](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L107)
 
 ___
 
@@ -556,11 +556,11 @@ Edits the name of this resource
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname-1)
+[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -583,7 +583,7 @@ Edits the state of the group
 
 #### Defined in
 
-[src/structures/Group.ts:80](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L80)
+[src/structures/Group.ts:80](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L80)
 
 ___
 
@@ -605,7 +605,7 @@ Toggles the on state of all lights
 
 #### Defined in
 
-[src/structures/Group.ts:71](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L71)
+[src/structures/Group.ts:71](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L71)
 
 ___
 
@@ -627,4 +627,4 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:146](https://github.com/S222em/hue.ts/blob/623ce53/src/structures/Group.ts#L146)
+[src/structures/Group.ts:146](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Group.ts#L146)
