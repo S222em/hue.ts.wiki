@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/structures/Device.ts:9](https://github.com/S222em/hue.ts/blob/2b1bfda/src/structures/Device.ts#L9)
+[src/structures/Device.ts:9](https://github.com/S222em/hue.ts/blob/d87e66c/src/structures/Device.ts#L9)
