@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/color/XyPoint.ts#L5)
+[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/50930e4/src/color/XyPoint.ts#L5)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/color/XyPoint.ts#L2)
+[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/50930e4/src/color/XyPoint.ts#L2)
 
 ___
 
@@ -46,4 +46,4 @@ ___
 
 #### Defined in
 
-[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/color/XyPoint.ts#L3)
+[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/50930e4/src/color/XyPoint.ts#L3)

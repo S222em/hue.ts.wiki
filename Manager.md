@@ -53,7 +53,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L16)
+[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L16)
 
 ## Properties
 
@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L12)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L13)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L14)
 
 ## Methods
 
@@ -137,7 +137,7 @@ Adds or updates a resource in the cache
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L28)
 
 ___
 
@@ -159,4 +159,4 @@ Resolves a resolvable to a resource
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L42)
