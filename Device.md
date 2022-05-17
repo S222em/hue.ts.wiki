@@ -59,7 +59,7 @@ Represents a Hue device
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -75,7 +75,7 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L11)
 
 ___
 
@@ -91,7 +91,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L15)
 
 ___
 
@@ -103,7 +103,7 @@ Device specifications e.g. manufacturer
 
 #### Defined in
 
-[src/structures/Device.ts:20](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L20)
+[src/structures/Device.ts:20](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L20)
 
 ___
 
@@ -119,7 +119,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Device.ts:16](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L16)
+[src/structures/Device.ts:16](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L16)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ Date the device was added to the hue bridge
 
 #### Defined in
 
-[src/structures/Device.ts:39](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L39)
+[src/structures/Device.ts:39](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L39)
 
 ___
 
@@ -155,7 +155,7 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Resource.ts#L16)
 
 ___
 
@@ -171,7 +171,7 @@ Connected light if any
 
 #### Defined in
 
-[src/structures/Device.ts:25](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L25)
+[src/structures/Device.ts:25](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L25)
 
 ___
 
@@ -187,7 +187,7 @@ Connected light ID if any
 
 #### Defined in
 
-[src/structures/Device.ts:32](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L32)
+[src/structures/Device.ts:32](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L32)
 
 ___
 
@@ -207,7 +207,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/903e838/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/NamedResource.ts#L12)
 
 ## Methods
 
@@ -229,7 +229,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L34)
 
 ___
 
@@ -257,7 +257,7 @@ Edits this device with raw API data structure
 
 #### Defined in
 
-[src/structures/Device.ts:72](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L72)
+[src/structures/Device.ts:72](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L72)
 
 ___
 
@@ -285,7 +285,7 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L26)
 
 ___
 
@@ -313,7 +313,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Base.ts#L43)
 
 ___
 
@@ -339,7 +339,7 @@ Edits this device with new data e.g. new name
 
 #### Defined in
 
-[src/structures/Device.ts:47](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L47)
+[src/structures/Device.ts:47](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L47)
 
 ___
 
@@ -359,7 +359,7 @@ Fetch this device from the bridge
 
 #### Defined in
 
-[src/structures/Device.ts:54](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L54)
+[src/structures/Device.ts:54](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L54)
 
 ___
 
@@ -375,7 +375,7 @@ this is Device & Object
 
 #### Defined in
 
-[src/structures/Device.ts:62](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L62)
+[src/structures/Device.ts:62](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L62)
 
 ___
 
@@ -401,7 +401,7 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/903e838/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/NamedResource.ts#L19)
 
 ___
 
@@ -421,4 +421,4 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:76](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Device.ts#L76)
+[src/structures/Device.ts:76](https://github.com/S222em/hue.ts/blob/5ce15a6/src/structures/Device.ts#L76)

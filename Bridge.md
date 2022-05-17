@@ -79,7 +79,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L124)
+[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L124)
 
 ## Properties
 
@@ -93,7 +93,7 @@ Actions to execute when bridge#events receives an event
 
 #### Defined in
 
-[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L108)
+[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L108)
 
 ___
 
@@ -105,7 +105,7 @@ All devices that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L83)
+[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L83)
 
 ___
 
@@ -140,7 +140,7 @@ EventEmitter.emit
 
 #### Defined in
 
-[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L111)
+[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L111)
 
 ___
 
@@ -152,7 +152,7 @@ All grouped lights that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L91)
+[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L91)
 
 ___
 
@@ -164,7 +164,7 @@ All lights that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L87)
+[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L87)
 
 ___
 
@@ -199,7 +199,7 @@ EventEmitter.off
 
 #### Defined in
 
-[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L112)
+[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L112)
 
 ___
 
@@ -234,7 +234,7 @@ EventEmitter.on
 
 #### Defined in
 
-[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L109)
+[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L109)
 
 ___
 
@@ -269,7 +269,7 @@ EventEmitter.once
 
 #### Defined in
 
-[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L110)
+[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L110)
 
 ___
 
@@ -281,7 +281,7 @@ The options this bridge was instantiated with
 
 #### Defined in
 
-[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L69)
+[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L69)
 
 ___
 
@@ -315,7 +315,7 @@ EventEmitter.removeAllListeners
 
 #### Defined in
 
-[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L113)
+[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L113)
 
 ___
 
@@ -329,7 +329,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L74)
+[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L74)
 
 ___
 
@@ -341,7 +341,7 @@ All rooms that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L95)
+[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L95)
 
 ___
 
@@ -353,7 +353,7 @@ All scenes that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L103)
+[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L103)
 
 ___
 
@@ -367,7 +367,7 @@ Event source for updates from the bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L79)
+[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L79)
 
 ___
 
@@ -379,7 +379,7 @@ All zones that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L99)
+[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L99)
 
 ___
 
@@ -490,7 +490,7 @@ Initiates a connection with the bridge and fetches all resources
 
 #### Defined in
 
-[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/903e838/src/bridge/Bridge.ts#L134)
+[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/5ce15a6/src/bridge/Bridge.ts#L134)
 
 ___
 
