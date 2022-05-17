@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:13](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L13)
+[src/bridge/rest/RequestManager.ts:13](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L13)
 
 ## Properties
 
@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:9](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L9)
+[src/bridge/rest/RequestManager.ts:9](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L9)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:11](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L11)
+[src/bridge/rest/RequestManager.ts:11](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L11)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:10](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L10)
+[src/bridge/rest/RequestManager.ts:10](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L10)
 
 ## Methods
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:27](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L27)
+[src/bridge/rest/RequestManager.ts:27](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L27)
 
 ___
 
@@ -103,4 +103,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RequestManager.ts:31](https://github.com/S222em/hue.ts/blob/db2e621/src/bridge/rest/RequestManager.ts#L31)
+[src/bridge/rest/RequestManager.ts:31](https://github.com/S222em/hue.ts/blob/4fb7bb6/src/bridge/rest/RequestManager.ts#L31)
