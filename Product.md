@@ -35,7 +35,7 @@ Represents a product
 
 #### Defined in
 
-[src/structures/Product.ts:13](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L13)
+[src/structures/Product.ts:13](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L13)
 
 ## Properties
 
@@ -47,7 +47,7 @@ The connected device
 
 #### Defined in
 
-[src/structures/Product.ts:11](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L11)
+[src/structures/Product.ts:11](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L11)
 
 ## Accessors
 
@@ -63,7 +63,7 @@ Whether the product is a certified product
 
 #### Defined in
 
-[src/structures/Product.ts:48](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L48)
+[src/structures/Product.ts:48](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L48)
 
 ___
 
@@ -79,7 +79,7 @@ The products id
 
 #### Defined in
 
-[src/structures/Product.ts:20](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L20)
+[src/structures/Product.ts:20](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L20)
 
 ___
 
@@ -95,7 +95,7 @@ The products manufacturer
 
 #### Defined in
 
-[src/structures/Product.ts:41](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L41)
+[src/structures/Product.ts:41](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L41)
 
 ___
 
@@ -111,7 +111,7 @@ The products model ID
 
 #### Defined in
 
-[src/structures/Product.ts:34](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L34)
+[src/structures/Product.ts:34](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L34)
 
 ___
 
@@ -127,7 +127,7 @@ The products name
 
 #### Defined in
 
-[src/structures/Product.ts:27](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L27)
+[src/structures/Product.ts:27](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L27)
 
 ___
 
@@ -143,4 +143,4 @@ The products software version
 
 #### Defined in
 
-[src/structures/Product.ts:55](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Product.ts#L55)
+[src/structures/Product.ts:55](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Product.ts#L55)

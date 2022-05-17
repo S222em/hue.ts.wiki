@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[src/structures/SceneAction.ts:12](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L12)
+[src/structures/SceneAction.ts:12](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L12)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:14](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L14)
+[src/structures/SceneAction.ts:14](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L14)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:15](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L15)
+[src/structures/SceneAction.ts:15](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L15)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:10](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L10)
+[src/structures/SceneAction.ts:10](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L10)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:11](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L11)
+[src/structures/SceneAction.ts:11](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L11)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:13](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/SceneAction.ts#L13)
+[src/structures/SceneAction.ts:13](https://github.com/S222em/hue.ts/blob/903e838/src/structures/SceneAction.ts#L13)

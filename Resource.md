@@ -66,7 +66,7 @@ Base<R\>.constructor
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L17)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -82,7 +82,7 @@ Base.bridge
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L11)
 
 ___
 
@@ -98,7 +98,7 @@ Base.data
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L15)
 
 ___
 
@@ -110,7 +110,7 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Resource.ts#L11)
+[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Resource.ts#L11)
 
 ## Accessors
 
@@ -126,7 +126,7 @@ The ID of this resource
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Resource.ts#L16)
 
 ## Methods
 
@@ -148,7 +148,7 @@ Base.\_clone
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L34)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:21](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Resource.ts#L21)
+[src/structures/Resource.ts:21](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Resource.ts#L21)
 
 ___
 
@@ -196,7 +196,7 @@ Base.\_patch
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L26)
 
 ___
 
@@ -224,7 +224,7 @@ Base.\_update
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Base.ts#L43)
 
 ___
 
@@ -238,4 +238,4 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/8cc2b39/src/structures/Resource.ts#L20)
+[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/903e838/src/structures/Resource.ts#L20)
