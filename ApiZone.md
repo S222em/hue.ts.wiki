@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/types/api/zone.ts:8](https://github.com/S222em/hue.ts/blob/50930e4/src/types/api/zone.ts#L8)
+[src/types/api/zone.ts:8](https://github.com/S222em/hue.ts/blob/8cc2b39/src/types/api/zone.ts#L8)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:5](https://github.com/S222em/hue.ts/blob/50930e4/src/types/api/zone.ts#L5)
+[src/types/api/zone.ts:5](https://github.com/S222em/hue.ts/blob/8cc2b39/src/types/api/zone.ts#L5)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:7](https://github.com/S222em/hue.ts/blob/50930e4/src/types/api/zone.ts#L7)
+[src/types/api/zone.ts:7](https://github.com/S222em/hue.ts/blob/8cc2b39/src/types/api/zone.ts#L7)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:6](https://github.com/S222em/hue.ts/blob/50930e4/src/types/api/zone.ts#L6)
+[src/types/api/zone.ts:6](https://github.com/S222em/hue.ts/blob/8cc2b39/src/types/api/zone.ts#L6)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:4](https://github.com/S222em/hue.ts/blob/50930e4/src/types/api/zone.ts#L4)
+[src/types/api/zone.ts:4](https://github.com/S222em/hue.ts/blob/8cc2b39/src/types/api/zone.ts#L4)

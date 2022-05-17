@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L8)
+[src/managers/Manager.ts:8](https://github.com/S222em/hue.ts/blob/8cc2b39/src/managers/Manager.ts#L8)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:10](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/ResourceManager.ts#L10)
+[src/managers/ResourceManager.ts:10](https://github.com/S222em/hue.ts/blob/8cc2b39/src/managers/ResourceManager.ts#L10)
 
 ## Methods
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L6)
+[src/managers/Manager.ts:6](https://github.com/S222em/hue.ts/blob/8cc2b39/src/managers/Manager.ts#L6)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L5)
+[src/managers/Manager.ts:5](https://github.com/S222em/hue.ts/blob/8cc2b39/src/managers/Manager.ts#L5)
 
 ___
 
@@ -116,4 +116,4 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/50930e4/src/managers/Manager.ts#L7)
+[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/8cc2b39/src/managers/Manager.ts#L7)
