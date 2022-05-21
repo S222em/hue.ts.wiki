@@ -37,7 +37,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:14](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L14)
+[src/bridge/rest/REST.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L14)
 
 ## Properties
 
@@ -47,7 +47,7 @@ Manager for requests to the bridge
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:11](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L11)
+[src/bridge/rest/REST.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L11)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:12](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L12)
+[src/bridge/rest/REST.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L12)
 
 ## Methods
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:31](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L31)
+[src/bridge/rest/REST.ts:31](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L31)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:19](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L19)
+[src/bridge/rest/REST.ts:19](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L19)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:27](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L27)
+[src/bridge/rest/REST.ts:27](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L27)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:23](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L23)
+[src/bridge/rest/REST.ts:23](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L23)
 
 ___
 
@@ -163,4 +163,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/REST.ts:35](https://github.com/S222em/hue.ts/blob/6a21da8/src/bridge/rest/REST.ts#L35)
+[src/bridge/rest/REST.ts:35](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/REST.ts#L35)
