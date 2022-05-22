@@ -26,7 +26,7 @@ DimmableLight.StateOptions.brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/f535975/src/structures/DimmableLight.ts#L46)
+[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/6973d58/src/structures/DimmableLight.ts#L46)
 
 ___
 
@@ -40,7 +40,7 @@ DimmableLight.StateOptions.on
 
 #### Defined in
 
-[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/f535975/src/structures/Light.ts#L282)
+[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/6973d58/src/structures/Light.ts#L282)
 
 ___
 
@@ -50,4 +50,4 @@ ___
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:47](https://github.com/S222em/hue.ts/blob/f535975/src/structures/TemperatureLight.ts#L47)
+[src/structures/TemperatureLight.ts:47](https://github.com/S222em/hue.ts/blob/6973d58/src/structures/TemperatureLight.ts#L47)

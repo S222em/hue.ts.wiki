@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/types/api/scene.ts:22](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L22)
+[src/types/api/scene.ts:22](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L22)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:21](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L21)
+[src/types/api/scene.ts:21](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L21)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:17](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L17)
+[src/types/api/scene.ts:17](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L17)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:18](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L18)
+[src/types/api/scene.ts:18](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L18)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:23](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L23)
+[src/types/api/scene.ts:23](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L23)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:34](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L34)
+[src/types/api/scene.ts:34](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L34)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:33](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L33)
+[src/types/api/scene.ts:33](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L33)
 
 ___
 
@@ -110,4 +110,4 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:16](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene.ts#L16)
+[src/types/api/scene.ts:16](https://github.com/S222em/hue.ts/blob/6973d58/src/types/api/scene.ts#L16)
