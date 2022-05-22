@@ -56,7 +56,7 @@ Base&lt;ApiSceneAction\&gt;.constructor
 
 #### Defined in
 
-[src/structures/SceneAction.ts:18](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L18)
+[src/structures/SceneAction.ts:18](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L18)
 
 ## Properties
 
@@ -72,7 +72,7 @@ Base.bridge
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Base.ts#L11)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/Base.ts#L11)
 
 ___
 
@@ -88,7 +88,7 @@ Base.data
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Base.ts#L15)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/Base.ts#L15)
 
 ___
 
@@ -100,7 +100,7 @@ The connected Scene
 
 #### Defined in
 
-[src/structures/SceneAction.ts:16](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L16)
+[src/structures/SceneAction.ts:16](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L16)
 
 ## Accessors
 
@@ -116,7 +116,7 @@ The brightness for the connected light
 
 #### Defined in
 
-[src/structures/SceneAction.ts:47](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L47)
+[src/structures/SceneAction.ts:47](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L47)
 
 ___
 
@@ -132,7 +132,7 @@ The color for the connected light
 
 #### Defined in
 
-[src/structures/SceneAction.ts:61](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L61)
+[src/structures/SceneAction.ts:61](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L61)
 
 ___
 
@@ -148,7 +148,7 @@ The gradient for the connected light
 
 #### Defined in
 
-[src/structures/SceneAction.ts:76](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L76)
+[src/structures/SceneAction.ts:76](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L76)
 
 ___
 
@@ -164,7 +164,7 @@ The connected Light
 
 #### Defined in
 
-[src/structures/SceneAction.ts:26](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L26)
+[src/structures/SceneAction.ts:26](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L26)
 
 ___
 
@@ -180,7 +180,7 @@ The connected Light ID
 
 #### Defined in
 
-[src/structures/SceneAction.ts:33](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L33)
+[src/structures/SceneAction.ts:33](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L33)
 
 ___
 
@@ -196,7 +196,7 @@ Whether the connected light should be on
 
 #### Defined in
 
-[src/structures/SceneAction.ts:40](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L40)
+[src/structures/SceneAction.ts:40](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L40)
 
 ___
 
@@ -212,7 +212,7 @@ The temperature for the connected light
 
 #### Defined in
 
-[src/structures/SceneAction.ts:54](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L54)
+[src/structures/SceneAction.ts:54](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L54)
 
 ## Methods
 
@@ -234,7 +234,7 @@ Base.\_clone
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Base.ts#L34)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/Base.ts#L34)
 
 ___
 
@@ -262,7 +262,7 @@ Base.\_patch
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Base.ts#L26)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/Base.ts#L26)
 
 ___
 
@@ -290,7 +290,7 @@ Base.\_update
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Base.ts#L43)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/Base.ts#L43)
 
 ___
 
@@ -312,7 +312,7 @@ Edits this action e.g. new color
 
 #### Defined in
 
-[src/structures/SceneAction.ts:95](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L95)
+[src/structures/SceneAction.ts:95](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L95)
 
 ___
 
@@ -333,4 +333,4 @@ ___
 
 #### Defined in
 
-[src/structures/SceneAction.ts:107](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L107)
+[src/structures/SceneAction.ts:107](https://github.com/S222em/hue.ts/blob/8057f63/src/structures/SceneAction.ts#L107)
