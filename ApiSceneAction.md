@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[src/types/api/scene_action.ts:5](https://github.com/S222em/hue.ts/blob/b345426/src/types/api/scene_action.ts#L5)
+[src/types/api/scene_action.ts:5](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene_action.ts#L5)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/types/api/scene_action.ts:4](https://github.com/S222em/hue.ts/blob/b345426/src/types/api/scene_action.ts#L4)
+[src/types/api/scene_action.ts:4](https://github.com/S222em/hue.ts/blob/f535975/src/types/api/scene_action.ts#L4)
