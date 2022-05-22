@@ -1,10 +1,5 @@
 # Class: ColorResolver
 
-MIT License (MIT)
-Copyright (c) 2014 Benjamin Knight
-https://github.com/benknight/hue-python-rgb-converter
-Python code converted to TypeScript and modified for use in this project
-
 ## Table of contents
 
 ### Constructors
@@ -41,7 +36,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L14)
+[src/color/ColorResolver.ts:16](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L16)
 
 ## Properties
 
@@ -51,7 +46,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:12](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L12)
+[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L14)
 
 ## Methods
 
@@ -71,7 +66,7 @@ Python code converted to TypeScript and modified for use in this project
 
 #### Defined in
 
-[src/color/ColorResolver.ts:35](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L35)
+[src/color/ColorResolver.ts:37](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L37)
 
 ___
 
@@ -91,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:66](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L66)
+[src/color/ColorResolver.ts:68](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L68)
 
 ___
 
@@ -113,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:52](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L52)
+[src/color/ColorResolver.ts:54](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L54)
 
 ___
 
@@ -139,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:18](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L18)
+[src/color/ColorResolver.ts:20](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L20)
 
 ___
 
@@ -162,7 +157,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:30](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L30)
+[src/color/ColorResolver.ts:32](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L32)
 
 ___
 
@@ -185,7 +180,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:90](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L90)
+[src/color/ColorResolver.ts:92](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L92)
 
 ___
 
@@ -198,7 +193,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `options` | `Object` |
-| `options.bri` | `number` |
+| `options.brightnessInPercentage` | `number` |
 | `options.x` | `number` |
 | `options.y` | `number` |
 
@@ -214,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:113](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L113)
+[src/color/ColorResolver.ts:115](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L115)
 
 ___
 
@@ -235,7 +230,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:147](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L147)
+[src/color/ColorResolver.ts:155](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L155)
 
 ___
 
@@ -256,4 +251,4 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:151](https://github.com/S222em/hue.ts/blob/8057f63/src/color/ColorResolver.ts#L151)
+[src/color/ColorResolver.ts:159](https://github.com/S222em/hue.ts/blob/b345426/src/color/ColorResolver.ts#L159)
