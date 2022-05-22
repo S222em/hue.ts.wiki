@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[src/util/Colors.ts:6](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L6)
+[src/util/Colors.ts:6](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L6)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:5](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L5)
+[src/util/Colors.ts:5](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L5)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L11)
+[src/util/Colors.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L11)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L14)
+[src/util/Colors.ts:14](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L14)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:16](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L16)
+[src/util/Colors.ts:16](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L16)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:3](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L3)
+[src/util/Colors.ts:3](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L3)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:9](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L9)
+[src/util/Colors.ts:9](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L9)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:7](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L7)
+[src/util/Colors.ts:7](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L7)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:4](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L4)
+[src/util/Colors.ts:4](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L4)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:10](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L10)
+[src/util/Colors.ts:10](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L10)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:13](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L13)
+[src/util/Colors.ts:13](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L13)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:15](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L15)
+[src/util/Colors.ts:15](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L15)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:2](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L2)
+[src/util/Colors.ts:2](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L2)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:8](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L8)
+[src/util/Colors.ts:8](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L8)
 
 ___
 
@@ -168,4 +168,4 @@ ___
 
 #### Defined in
 
-[src/util/Colors.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/util/Colors.ts#L12)
+[src/util/Colors.ts:12](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Colors.ts#L12)

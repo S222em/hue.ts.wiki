@@ -46,7 +46,7 @@ Manager for all Hue zones
 
 #### Defined in
 
-[src/managers/ZoneManager.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/managers/ZoneManager.ts#L11)
+[src/managers/ZoneManager.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/ZoneManager.ts#L11)
 
 ## Properties
 
@@ -62,7 +62,7 @@ The bridge this manager belongs to
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:17](https://github.com/S222em/hue.ts/blob/c856703/src/managers/ResourceManager.ts#L17)
+[src/managers/ResourceManager.ts:17](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/ResourceManager.ts#L17)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/managers/Manager.ts#L12)
+[src/managers/Manager.ts:12](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/Manager.ts#L12)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/c856703/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/Manager.ts#L13)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/managers/Manager.ts#L14)
+[src/managers/Manager.ts:14](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/Manager.ts#L14)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:19](https://github.com/S222em/hue.ts/blob/c856703/src/managers/ResourceManager.ts#L19)
+[src/managers/ResourceManager.ts:19](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/ResourceManager.ts#L19)
 
 ## Methods
 
@@ -176,7 +176,7 @@ Adds or updates a resource in the cache
 
 #### Defined in
 
-[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/c856703/src/managers/Manager.ts#L28)
+[src/managers/Manager.ts:28](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/Manager.ts#L28)
 
 ___
 
@@ -204,7 +204,7 @@ Fetches a specific resource from the bridge
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:32](https://github.com/S222em/hue.ts/blob/c856703/src/managers/ResourceManager.ts#L32)
+[src/managers/ResourceManager.ts:32](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/ResourceManager.ts#L32)
 
 ___
 
@@ -230,4 +230,4 @@ Resolves a resolvable to a resource
 
 #### Defined in
 
-[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/c856703/src/managers/Manager.ts#L42)
+[src/managers/Manager.ts:42](https://github.com/S222em/hue.ts/blob/0d2af14/src/managers/Manager.ts#L42)

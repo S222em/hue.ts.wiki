@@ -19,7 +19,7 @@ Key for authorization
 
 #### Defined in
 
-[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/Bridge.ts#L48)
+[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/Bridge.ts#L48)
 
 ___
 
@@ -31,7 +31,7 @@ Certifacte for SSL validation
 
 #### Defined in
 
-[src/bridge/Bridge.ts:59](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/Bridge.ts#L59)
+[src/bridge/Bridge.ts:59](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/Bridge.ts#L59)
 
 ___
 
@@ -43,7 +43,7 @@ Ip of the bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/Bridge.ts#L43)
+[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/Bridge.ts#L43)
 
 ___
 
@@ -57,4 +57,4 @@ Whether unauthorized requests should be allowed
 
 #### Defined in
 
-[src/bridge/Bridge.ts:54](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/Bridge.ts#L54)
+[src/bridge/Bridge.ts:54](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/Bridge.ts#L54)

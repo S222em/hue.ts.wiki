@@ -2,6 +2,21 @@
 
 ## Table of contents
 
+### Namespaces
+
+- [ColorLight](../wiki/ColorLight)
+- [Device](../wiki/Device)
+- [DimmableLight](../wiki/DimmableLight)
+- [GradientLight](../wiki/GradientLight)
+- [Group](../wiki/Group)
+- [GroupedLight](../wiki/GroupedLight)
+- [Light](../wiki/Light)
+- [Room](../wiki/Room)
+- [Scene](../wiki/Scene)
+- [SceneAction](../wiki/SceneAction)
+- [TemperatureLight](../wiki/TemperatureLight)
+- [Zone](../wiki/Zone)
+
 ### Enumerations
 
 - [ApiResourceType](../wiki/ApiResourceType)
@@ -64,8 +79,11 @@
 - [ApiZone](../wiki/ApiZone)
 - [BridgeEvents](../wiki/BridgeEvents)
 - [BridgeOptions](../wiki/BridgeOptions)
+- [ColorLightStateOptions](../wiki/ColorLightStateOptions)
 - [DeviceOptions](../wiki/DeviceOptions)
+- [DimmableLightStateOptions](../wiki/DimmableLightStateOptions)
 - [GamutOptions](../wiki/GamutOptions)
+- [GradientLightStateOptions](../wiki/GradientLightStateOptions)
 - [GroupOptions](../wiki/GroupOptions)
 - [LightOptions](../wiki/LightOptions)
 - [LightStateOptions](../wiki/LightStateOptions)
@@ -76,6 +94,7 @@
 - [SceneActionOptions](../wiki/SceneActionOptions)
 - [SceneApplyOptions](../wiki/SceneApplyOptions)
 - [SceneOptions](../wiki/SceneOptions)
+- [TemperatureLightStateOptions](../wiki/TemperatureLightStateOptions)
 - [TransitionOptions](../wiki/TransitionOptions)
 
 ### Type aliases
@@ -94,14 +113,24 @@
 - [ApiScenePut](../wiki/Exports#apisceneput)
 - [ApiZoneGet](../wiki/Exports#apizoneget)
 - [ApiZonePut](../wiki/Exports#apizoneput)
+- [ColorLightResolvable](../wiki/Exports#colorlightresolvable)
+- [DeviceResolvable](../wiki/Exports#deviceresolvable)
+- [DimmableLightResolvable](../wiki/Exports#dimmablelightresolvable)
+- [GradientLightResolvable](../wiki/Exports#gradientlightresolvable)
 - [GroupStateOptions](../wiki/Exports#groupstateoptions)
 - [GroupedLightResolvable](../wiki/Exports#groupedlightresolvable)
 - [GroupedLightStateOptions](../wiki/Exports#groupedlightstateoptions)
 - [LightResolvable](../wiki/Exports#lightresolvable)
+- [RoomOptions](../wiki/Exports#roomoptions)
 - [RoomResolvable](../wiki/Exports#roomresolvable)
+- [RoomStateOptions](../wiki/Exports#roomstateoptions)
 - [RouteLike](../wiki/Exports#routelike)
+- [SceneActionResolvable](../wiki/Exports#sceneactionresolvable)
 - [SceneResolvable](../wiki/Exports#sceneresolvable)
+- [TemperatureLightResolvable](../wiki/Exports#temperaturelightresolvable)
+- [ZoneOptions](../wiki/Exports#zoneoptions)
 - [ZoneResolvable](../wiki/Exports#zoneresolvable)
+- [ZoneStateOptions](../wiki/Exports#zonestateoptions)
 
 ### Variables
 
@@ -117,7 +146,7 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/grouped_light.ts#L13)
+[src/types/api/grouped_light.ts:13](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/grouped_light.ts#L13)
 
 ___
 
@@ -127,7 +156,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/grouped_light.ts#L14)
+[src/types/api/grouped_light.ts:14](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/grouped_light.ts#L14)
 
 ___
 
@@ -137,7 +166,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/light.ts#L65)
+[src/types/api/light.ts:65](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/light.ts#L65)
 
 ___
 
@@ -147,7 +176,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/light.ts#L66)
+[src/types/api/light.ts:66](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/light.ts#L66)
 
 ___
 
@@ -163,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/common.ts#L47)
+[src/types/api/common.ts:47](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/common.ts#L47)
 
 ___
 
@@ -179,7 +208,7 @@ ___
 
 #### Defined in
 
-[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/common.ts#L48)
+[src/types/api/common.ts:48](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/common.ts#L48)
 
 ___
 
@@ -189,7 +218,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/room.ts#L11)
+[src/types/api/room.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/room.ts#L11)
 
 ___
 
@@ -199,7 +228,7 @@ ___
 
 #### Defined in
 
-[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/room.ts#L12)
+[src/types/api/room.ts:12](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/room.ts#L12)
 
 ___
 
@@ -209,7 +238,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/scene.ts#L44)
+[src/types/api/scene.ts:44](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/scene.ts#L44)
 
 ___
 
@@ -219,7 +248,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/scene.ts#L42)
+[src/types/api/scene.ts:42](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/scene.ts#L42)
 
 ___
 
@@ -229,7 +258,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/scene.ts#L45)
+[src/types/api/scene.ts:45](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/scene.ts#L45)
 
 ___
 
@@ -239,7 +268,7 @@ ___
 
 #### Defined in
 
-[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/scene.ts#L43)
+[src/types/api/scene.ts:43](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/scene.ts#L43)
 
 ___
 
@@ -249,7 +278,7 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/zone.ts#L11)
+[src/types/api/zone.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/zone.ts#L11)
 
 ___
 
@@ -259,17 +288,57 @@ ___
 
 #### Defined in
 
-[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/types/api/zone.ts#L12)
+[src/types/api/zone.ts:12](https://github.com/S222em/hue.ts/blob/0d2af14/src/types/api/zone.ts#L12)
+
+___
+
+### ColorLightResolvable
+
+Ƭ **ColorLightResolvable**: [`ColorLight`](../wiki/ColorLight) \| `string`
+
+#### Defined in
+
+[src/structures/ColorLight.ts:52](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/ColorLight.ts#L52)
+
+___
+
+### DeviceResolvable
+
+Ƭ **DeviceResolvable**: [`Device`](../wiki/Device) \| `string`
+
+#### Defined in
+
+[src/structures/Device.ts:79](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Device.ts#L79)
+
+___
+
+### DimmableLightResolvable
+
+Ƭ **DimmableLightResolvable**: [`DimmableLight`](../wiki/DimmableLight) \| `string`
+
+#### Defined in
+
+[src/structures/DimmableLight.ts:43](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/DimmableLight.ts#L43)
+
+___
+
+### GradientLightResolvable
+
+Ƭ **GradientLightResolvable**: [`GradientLight`](../wiki/GradientLight) \| `string`
+
+#### Defined in
+
+[src/structures/GradientLight.ts:52](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/GradientLight.ts#L52)
 
 ___
 
 ### GroupStateOptions
 
-Ƭ **GroupStateOptions**: [`LightStateOptions`](../wiki/LightStateOptions)
+Ƭ **GroupStateOptions**: [`StateOptions`](../wiki/Light#stateoptions)
 
 #### Defined in
 
-[src/structures/Group.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/structures/Group.ts#L14)
+[src/structures/Group.ts:166](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Group.ts#L166)
 
 ___
 
@@ -279,17 +348,17 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/c856703/src/structures/GroupedLight.ts#L8)
+[src/structures/GroupedLight.ts:104](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/GroupedLight.ts#L104)
 
 ___
 
 ### GroupedLightStateOptions
 
-Ƭ **GroupedLightStateOptions**: `Pick`<[`LightStateOptions`](../wiki/LightStateOptions), ``"on"``\>
+Ƭ **GroupedLightStateOptions**: [`StateOptions`](../wiki/Light#stateoptions)
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/c856703/src/structures/GroupedLight.ts#L10)
+[src/structures/GroupedLight.ts:106](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/GroupedLight.ts#L106)
 
 ___
 
@@ -299,7 +368,17 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:18](https://github.com/S222em/hue.ts/blob/c856703/src/structures/Light.ts#L18)
+[src/structures/Light.ts:267](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Light.ts#L267)
+
+___
+
+### RoomOptions
+
+Ƭ **RoomOptions**: [`Options`](../wiki/Group#options)
+
+#### Defined in
+
+[src/structures/Room.ts:65](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Room.ts#L65)
 
 ___
 
@@ -309,7 +388,17 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:9](https://github.com/S222em/hue.ts/blob/c856703/src/structures/Room.ts#L9)
+[src/structures/Room.ts:63](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Room.ts#L63)
+
+___
+
+### RoomStateOptions
+
+Ƭ **RoomStateOptions**: [`StateOptions`](../wiki/Group#stateoptions)
+
+#### Defined in
+
+[src/structures/Room.ts:67](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Room.ts#L67)
 
 ___
 
@@ -319,7 +408,17 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/Route.ts#L3)
+[src/bridge/rest/Route.ts:3](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/Route.ts#L3)
+
+___
+
+### SceneActionResolvable
+
+Ƭ **SceneActionResolvable**: [`SceneAction`](../wiki/SceneAction) \| `string`
+
+#### Defined in
+
+[src/structures/SceneAction.ts:119](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/SceneAction.ts#L119)
 
 ___
 
@@ -329,7 +428,27 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:110](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Scene.ts#L110)
+
+___
+
+### TemperatureLightResolvable
+
+Ƭ **TemperatureLightResolvable**: [`TemperatureLight`](../wiki/TemperatureLight) \| `string`
+
+#### Defined in
+
+[src/structures/TemperatureLight.ts:44](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/TemperatureLight.ts#L44)
+
+___
+
+### ZoneOptions
+
+Ƭ **ZoneOptions**: [`Options`](../wiki/Group#options)
+
+#### Defined in
+
+[src/structures/Zone.ts:51](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Zone.ts#L51)
 
 ___
 
@@ -339,7 +458,17 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/c856703/src/structures/Zone.ts#L8)
+[src/structures/Zone.ts:49](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Zone.ts#L49)
+
+___
+
+### ZoneStateOptions
+
+Ƭ **ZoneStateOptions**: [`StateOptions`](../wiki/Group#stateoptions)
+
+#### Defined in
+
+[src/structures/Zone.ts:53](https://github.com/S222em/hue.ts/blob/0d2af14/src/structures/Zone.ts#L53)
 
 ## Variables
 
@@ -349,7 +478,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/Bridge.ts#L23)
+[src/bridge/Bridge.ts:23](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/Bridge.ts#L23)
 
 ___
 
@@ -390,7 +519,7 @@ ___
 
 #### Defined in
 
-[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/c856703/src/util/Events.ts#L32)
+[src/util/Events.ts:32](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Events.ts#L32)
 
 ___
 
@@ -412,4 +541,4 @@ ___
 
 #### Defined in
 
-[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/c856703/src/util/Routes.ts#L6)
+[src/util/Routes.ts:6](https://github.com/S222em/hue.ts/blob/0d2af14/src/util/Routes.ts#L6)

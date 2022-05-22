@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:16](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L16)
+[src/bridge/rest/RouteHandler.ts:16](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L16)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:12](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L12)
+[src/bridge/rest/RouteHandler.ts:12](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L12)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:14](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L14)
+[src/bridge/rest/RouteHandler.ts:14](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L14)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:13](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L13)
+[src/bridge/rest/RouteHandler.ts:13](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L13)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:10](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L10)
+[src/bridge/rest/RouteHandler.ts:10](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L10)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:11](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L11)
+[src/bridge/rest/RouteHandler.ts:11](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L11)
 
 ## Methods
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:54](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L54)
+[src/bridge/rest/RouteHandler.ts:54](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L54)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:22](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L22)
+[src/bridge/rest/RouteHandler.ts:22](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L22)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:59](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L59)
+[src/bridge/rest/RouteHandler.ts:59](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L59)
 
 ___
 
@@ -149,4 +149,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/RouteHandler.ts:63](https://github.com/S222em/hue.ts/blob/c856703/src/bridge/rest/RouteHandler.ts#L63)
+[src/bridge/rest/RouteHandler.ts:63](https://github.com/S222em/hue.ts/blob/0d2af14/src/bridge/rest/RouteHandler.ts#L63)
