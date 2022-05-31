@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-### Enumeration members
+### Enumeration Members
 
 - [DarkBlue](../wiki/Colors#darkblue)
 - [DarkGreen](../wiki/Colors#darkgreen)
@@ -20,152 +20,152 @@
 - [LightYellow](../wiki/Colors#lightyellow)
 - [White](../wiki/Colors#white)
 
-## Enumeration members
+## Enumeration Members
 
 ### DarkBlue
 
-• **DarkBlue** = `"#0400fc"`
+• **DarkBlue**
 
 #### Defined in
 
-[src/util/Colors.ts:6](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L6)
+[src/util/Colors.ts:6](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L6)
 
 ___
 
 ### DarkGreen
 
-• **DarkGreen** = `"#368526"`
+• **DarkGreen**
 
 #### Defined in
 
-[src/util/Colors.ts:5](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L5)
+[src/util/Colors.ts:5](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L5)
 
 ___
 
 ### DarkOrange
 
-• **DarkOrange** = `"#855f26"`
+• **DarkOrange**
 
 #### Defined in
 
-[src/util/Colors.ts:11](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L11)
+[src/util/Colors.ts:11](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L11)
 
 ___
 
 ### DarkPink
 
-• **DarkPink** = `"#852675"`
+• **DarkPink**
 
 #### Defined in
 
-[src/util/Colors.ts:14](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L14)
+[src/util/Colors.ts:14](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L14)
 
 ___
 
 ### DarkPurple
 
-• **DarkPurple** = `"#6f2685"`
+• **DarkPurple**
 
 #### Defined in
 
-[src/util/Colors.ts:16](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L16)
+[src/util/Colors.ts:16](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L16)
 
 ___
 
 ### DarkRed
 
-• **DarkRed** = `"#852626"`
+• **DarkRed**
 
 #### Defined in
 
-[src/util/Colors.ts:3](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L3)
+[src/util/Colors.ts:3](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L3)
 
 ___
 
 ### DarkYellow
 
-• **DarkYellow** = `"#858126"`
+• **DarkYellow**
 
 #### Defined in
 
-[src/util/Colors.ts:9](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L9)
+[src/util/Colors.ts:9](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L9)
 
 ___
 
 ### LightBlue
 
-• **LightBlue** = `"#00cafc"`
+• **LightBlue**
 
 #### Defined in
 
-[src/util/Colors.ts:7](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L7)
+[src/util/Colors.ts:7](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L7)
 
 ___
 
 ### LightGreen
 
-• **LightGreen** = `"#2afc00"`
+• **LightGreen**
 
 #### Defined in
 
-[src/util/Colors.ts:4](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L4)
+[src/util/Colors.ts:4](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L4)
 
 ___
 
 ### LightOrange
 
-• **LightOrange** = `"#ff8400"`
+• **LightOrange**
 
 #### Defined in
 
-[src/util/Colors.ts:10](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L10)
+[src/util/Colors.ts:10](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L10)
 
 ___
 
 ### LightPink
 
-• **LightPink** = `"#f700ff"`
+• **LightPink**
 
 #### Defined in
 
-[src/util/Colors.ts:13](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L13)
+[src/util/Colors.ts:13](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L13)
 
 ___
 
 ### LightPurple
 
-• **LightPurple** = `"#9900ff"`
+• **LightPurple**
 
 #### Defined in
 
-[src/util/Colors.ts:15](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L15)
+[src/util/Colors.ts:15](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L15)
 
 ___
 
 ### LightRed
 
-• **LightRed** = `"#fc0000"`
+• **LightRed**
 
 #### Defined in
 
-[src/util/Colors.ts:2](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L2)
+[src/util/Colors.ts:2](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L2)
 
 ___
 
 ### LightYellow
 
-• **LightYellow** = `"#fff200"`
+• **LightYellow**
 
 #### Defined in
 
-[src/util/Colors.ts:8](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L8)
+[src/util/Colors.ts:8](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L8)
 
 ___
 
 ### White
 
-• **White** = `"#ffffff"`
+• **White**
 
 #### Defined in
 
-[src/util/Colors.ts:12](https://github.com/S222em/hue.ts/blob/b383aa3/src/util/Colors.ts#L12)
+[src/util/Colors.ts:12](https://github.com/S222em/hue.ts/blob/1ee5441/src/util/Colors.ts#L12)

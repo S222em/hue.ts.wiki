@@ -4,7 +4,7 @@
 
 ## Table of contents
 
-### Enumeration members
+### Enumeration Members
 
 - [Color](../wiki/Light.ExtendedType#color)
 - [Dimmable](../wiki/Light.ExtendedType#dimmable)
@@ -12,52 +12,52 @@
 - [Normal](../wiki/Light.ExtendedType#normal)
 - [Temperature](../wiki/Light.ExtendedType#temperature)
 
-## Enumeration members
+## Enumeration Members
 
 ### Color
 
-• **Color** = `"color"`
+• **Color**
 
 #### Defined in
 
-[src/structures/Light.ts:273](https://github.com/S222em/hue.ts/blob/b383aa3/src/structures/Light.ts#L273)
+[src/structures/Light.ts:273](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L273)
 
 ___
 
 ### Dimmable
 
-• **Dimmable** = `"dimmable"`
+• **Dimmable**
 
 #### Defined in
 
-[src/structures/Light.ts:271](https://github.com/S222em/hue.ts/blob/b383aa3/src/structures/Light.ts#L271)
+[src/structures/Light.ts:271](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L271)
 
 ___
 
 ### Gradient
 
-• **Gradient** = `"gradient"`
+• **Gradient**
 
 #### Defined in
 
-[src/structures/Light.ts:274](https://github.com/S222em/hue.ts/blob/b383aa3/src/structures/Light.ts#L274)
+[src/structures/Light.ts:274](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L274)
 
 ___
 
 ### Normal
 
-• **Normal** = `"normal"`
+• **Normal**
 
 #### Defined in
 
-[src/structures/Light.ts:270](https://github.com/S222em/hue.ts/blob/b383aa3/src/structures/Light.ts#L270)
+[src/structures/Light.ts:270](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L270)
 
 ___
 
 ### Temperature
 
-• **Temperature** = `"temperature"`
+• **Temperature**
 
 #### Defined in
 
-[src/structures/Light.ts:272](https://github.com/S222em/hue.ts/blob/b383aa3/src/structures/Light.ts#L272)
+[src/structures/Light.ts:272](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L272)

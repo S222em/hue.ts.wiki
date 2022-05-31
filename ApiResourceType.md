@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-### Enumeration members
+### Enumeration Members
 
 - [BehaviourInstance](../wiki/ApiResourceType#behaviourinstance)
 - [BehaviourScript](../wiki/ApiResourceType#behaviourscript)
@@ -29,242 +29,242 @@
 - [ZigbeeBridgeConnectivity](../wiki/ApiResourceType#zigbeebridgeconnectivity)
 - [Zone](../wiki/ApiResourceType#zone)
 
-## Enumeration members
+## Enumeration Members
 
 ### BehaviourInstance
 
-• **BehaviourInstance** = `"behaviour_instance"`
+• **BehaviourInstance**
 
 #### Defined in
 
-[src/types/api/common.ts:22](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L22)
+[src/types/api/common.ts:22](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L22)
 
 ___
 
 ### BehaviourScript
 
-• **BehaviourScript** = `"behaviour_script"`
+• **BehaviourScript**
 
 #### Defined in
 
-[src/types/api/common.ts:21](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L21)
+[src/types/api/common.ts:21](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L21)
 
 ___
 
 ### Bridge
 
-• **Bridge** = `"bridge"`
+• **Bridge**
 
 #### Defined in
 
-[src/types/api/common.ts:16](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L16)
+[src/types/api/common.ts:16](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L16)
 
 ___
 
 ### BridgeHome
 
-• **BridgeHome** = `"bridge_home"`
+• **BridgeHome**
 
 #### Defined in
 
-[src/types/api/common.ts:3](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L3)
+[src/types/api/common.ts:3](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L3)
 
 ___
 
 ### Button
 
-• **Button** = `"button"`
+• **Button**
 
 #### Defined in
 
-[src/types/api/common.ts:7](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L7)
+[src/types/api/common.ts:7](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L7)
 
 ___
 
 ### Device
 
-• **Device** = `"device"`
+• **Device**
 
 #### Defined in
 
-[src/types/api/common.ts:2](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L2)
+[src/types/api/common.ts:2](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L2)
 
 ___
 
 ### DevicePower
 
-• **DevicePower** = `"device_power"`
+• **DevicePower**
 
 #### Defined in
 
-[src/types/api/common.ts:13](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L13)
+[src/types/api/common.ts:13](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L13)
 
 ___
 
 ### Entertainment
 
-• **Entertainment** = `"entertainment"`
+• **Entertainment**
 
 #### Defined in
 
-[src/types/api/common.ts:11](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L11)
+[src/types/api/common.ts:11](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L11)
 
 ___
 
 ### EntertainmentConfiguration
 
-• **EntertainmentConfiguration** = `"entertainment_configuration"`
+• **EntertainmentConfiguration**
 
 #### Defined in
 
-[src/types/api/common.ts:19](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L19)
+[src/types/api/common.ts:19](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L19)
 
 ___
 
 ### Geofence
 
-• **Geofence** = `"geofence"`
+• **Geofence**
 
 #### Defined in
 
-[src/types/api/common.ts:23](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L23)
+[src/types/api/common.ts:23](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L23)
 
 ___
 
 ### GeofenceClient
 
-• **GeofenceClient** = `"geofence_client"`
+• **GeofenceClient**
 
 #### Defined in
 
-[src/types/api/common.ts:24](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L24)
+[src/types/api/common.ts:24](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L24)
 
 ___
 
 ### Geolocation
 
-• **Geolocation** = `"geolocation"`
+• **Geolocation**
 
 #### Defined in
 
-[src/types/api/common.ts:25](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L25)
+[src/types/api/common.ts:25](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L25)
 
 ___
 
 ### GroupedLight
 
-• **GroupedLight** = `"grouped_light"`
+• **GroupedLight**
 
 #### Defined in
 
-[src/types/api/common.ts:12](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L12)
+[src/types/api/common.ts:12](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L12)
 
 ___
 
 ### Homekit
 
-• **Homekit** = `"homekit"`
+• **Homekit**
 
 #### Defined in
 
-[src/types/api/common.ts:17](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L17)
+[src/types/api/common.ts:17](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L17)
 
 ___
 
 ### Light
 
-• **Light** = `"light"`
+• **Light**
 
 #### Defined in
 
-[src/types/api/common.ts:6](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L6)
+[src/types/api/common.ts:6](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L6)
 
 ___
 
 ### LightLevel
 
-• **LightLevel** = `"light_level"`
+• **LightLevel**
 
 #### Defined in
 
-[src/types/api/common.ts:9](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L9)
+[src/types/api/common.ts:9](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L9)
 
 ___
 
 ### Motion
 
-• **Motion** = `"motion"`
+• **Motion**
 
 #### Defined in
 
-[src/types/api/common.ts:10](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L10)
+[src/types/api/common.ts:10](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L10)
 
 ___
 
 ### PublicImage
 
-• **PublicImage** = `"public_image"`
+• **PublicImage**
 
 #### Defined in
 
-[src/types/api/common.ts:20](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L20)
+[src/types/api/common.ts:20](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L20)
 
 ___
 
 ### Room
 
-• **Room** = `"room"`
+• **Room**
 
 #### Defined in
 
-[src/types/api/common.ts:4](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L4)
+[src/types/api/common.ts:4](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L4)
 
 ___
 
 ### Scene
 
-• **Scene** = `"scene"`
+• **Scene**
 
 #### Defined in
 
-[src/types/api/common.ts:18](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L18)
+[src/types/api/common.ts:18](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L18)
 
 ___
 
 ### Temperature
 
-• **Temperature** = `"temperature"`
+• **Temperature**
 
 #### Defined in
 
-[src/types/api/common.ts:8](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L8)
+[src/types/api/common.ts:8](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L8)
 
 ___
 
 ### ZgpConnectivity
 
-• **ZgpConnectivity** = `"zgp_connectivity"`
+• **ZgpConnectivity**
 
 #### Defined in
 
-[src/types/api/common.ts:15](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L15)
+[src/types/api/common.ts:15](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L15)
 
 ___
 
 ### ZigbeeBridgeConnectivity
 
-• **ZigbeeBridgeConnectivity** = `"zigbee_bridge_connectivity"`
+• **ZigbeeBridgeConnectivity**
 
 #### Defined in
 
-[src/types/api/common.ts:14](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L14)
+[src/types/api/common.ts:14](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L14)
 
 ___
 
 ### Zone
 
-• **Zone** = `"zone"`
+• **Zone**
 
 #### Defined in
 
-[src/types/api/common.ts:5](https://github.com/S222em/hue.ts/blob/b383aa3/src/types/api/common.ts#L5)
+[src/types/api/common.ts:5](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/api/common.ts#L5)
