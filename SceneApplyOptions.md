@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:113](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Scene.ts#L113)
+[src/structures/Scene.ts:113](https://github.com/S222em/hue.ts/blob/83ea64f/src/structures/Scene.ts#L113)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/1ee5441/src/types/common.ts#L2)
+[src/types/common.ts:2](https://github.com/S222em/hue.ts/blob/83ea64f/src/types/common.ts#L2)

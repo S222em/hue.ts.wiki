@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/structures/Light.ts:278](https://github.com/S222em/hue.ts/blob/1ee5441/src/structures/Light.ts#L278)
+[src/structures/Light.ts:278](https://github.com/S222em/hue.ts/blob/83ea64f/src/structures/Light.ts#L278)
