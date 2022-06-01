@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:12](https://github.com/S222em/hue.ts/blob/5cb1003/src/bridge/rest/Route.ts#L12)
+[src/bridge/rest/Route.ts:12](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/bridge/rest/Route.ts#L12)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/bridge/rest/Route.ts:13](https://github.com/S222em/hue.ts/blob/5cb1003/src/bridge/rest/Route.ts#L13)
+[src/bridge/rest/Route.ts:13](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/bridge/rest/Route.ts#L13)
