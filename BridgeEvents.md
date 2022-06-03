@@ -10,7 +10,6 @@
 - [deviceAdd](../wiki/BridgeEvents#deviceadd)
 - [deviceDelete](../wiki/BridgeEvents#devicedelete)
 - [deviceUpdate](../wiki/BridgeEvents#deviceupdate)
-- [disconnect](../wiki/BridgeEvents#disconnect)
 - [error](../wiki/BridgeEvents#error)
 - [groupedLightAdd](../wiki/BridgeEvents#groupedlightadd)
 - [groupedLightDelete](../wiki/BridgeEvents#groupedlightdelete)
@@ -39,7 +38,7 @@
 
 #### Defined in
 
-[src/types/events.ts:18](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L18)
+[src/types/events.ts:18](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L18)
 
 ___
 
@@ -49,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:23](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L23)
+[src/types/events.ts:23](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L23)
 
 ___
 
@@ -59,7 +58,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:15](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L15)
+[src/types/events.ts:15](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L15)
 
 ___
 
@@ -69,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:32](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L32)
+[src/types/events.ts:31](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L31)
 
 ___
 
@@ -79,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:34](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L34)
+[src/types/events.ts:33](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L33)
 
 ___
 
@@ -89,17 +88,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:33](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L33)
-
-___
-
-### disconnect
-
-• **disconnect**: []
-
-#### Defined in
-
-[src/types/events.ts:28](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L28)
+[src/types/events.ts:32](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L32)
 
 ___
 
@@ -109,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:29](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L29)
+[src/types/events.ts:28](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L28)
 
 ___
 
@@ -119,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:42](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L42)
+[src/types/events.ts:41](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L41)
 
 ___
 
@@ -129,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:44](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L44)
+[src/types/events.ts:43](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L43)
 
 ___
 
@@ -139,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:43](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L43)
+[src/types/events.ts:42](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L42)
 
 ___
 
@@ -149,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:37](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L37)
+[src/types/events.ts:36](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L36)
 
 ___
 
@@ -159,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:39](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L39)
+[src/types/events.ts:38](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L38)
 
 ___
 
@@ -169,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:38](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L38)
+[src/types/events.ts:37](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L37)
 
 ___
 
@@ -179,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:24](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L24)
+[src/types/events.ts:24](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L24)
 
 ___
 
@@ -189,7 +178,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:27](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L27)
+[src/types/events.ts:27](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L27)
 
 ___
 
@@ -199,7 +188,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:14](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L14)
+[src/types/events.ts:14](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L14)
 
 ___
 
@@ -209,7 +198,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:47](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L47)
+[src/types/events.ts:46](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L46)
 
 ___
 
@@ -219,7 +208,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:49](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L49)
+[src/types/events.ts:48](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L48)
 
 ___
 
@@ -229,7 +218,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:48](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L48)
+[src/types/events.ts:47](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L47)
 
 ___
 
@@ -239,7 +228,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:57](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L57)
+[src/types/events.ts:56](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L56)
 
 ___
 
@@ -249,7 +238,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:59](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L59)
+[src/types/events.ts:58](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L58)
 
 ___
 
@@ -259,7 +248,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:58](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L58)
+[src/types/events.ts:57](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L57)
 
 ___
 
@@ -269,7 +258,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:52](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L52)
+[src/types/events.ts:51](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L51)
 
 ___
 
@@ -279,7 +268,7 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:54](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L54)
+[src/types/events.ts:53](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L53)
 
 ___
 
@@ -289,4 +278,4 @@ ___
 
 #### Defined in
 
-[src/types/events.ts:53](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/events.ts#L53)
+[src/types/events.ts:52](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/events.ts#L52)

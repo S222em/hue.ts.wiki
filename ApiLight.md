@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[src/types/api/light.ts:54](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L54)
+[src/types/api/light.ts:54](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L54)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:30](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L30)
+[src/types/api/light.ts:30](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L30)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:23](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L23)
+[src/types/api/light.ts:23](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L23)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:20](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L20)
+[src/types/api/light.ts:20](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L20)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:47](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L47)
+[src/types/api/light.ts:47](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L47)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:60](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L60)
+[src/types/api/light.ts:60](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L60)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:16](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L16)
+[src/types/api/light.ts:16](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L16)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:18](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L18)
+[src/types/api/light.ts:18](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L18)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:59](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L59)
+[src/types/api/light.ts:59](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L59)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:19](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L19)
+[src/types/api/light.ts:19](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L19)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:17](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L17)
+[src/types/api/light.ts:17](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L17)
 
 ___
 
@@ -151,4 +151,4 @@ ___
 
 #### Defined in
 
-[src/types/api/light.ts:15](https://github.com/S222em/hue.ts/blob/ce1e6ee/src/types/api/light.ts#L15)
+[src/types/api/light.ts:15](https://github.com/S222em/hue.ts/blob/3b04ac7/src/types/api/light.ts#L15)
