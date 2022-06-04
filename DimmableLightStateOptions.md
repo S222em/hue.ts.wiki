@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/3b04ac7/src/structures/DimmableLight.ts#L46)
+[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/0bd39f8/src/structures/DimmableLight.ts#L46)
 
 ___
 
@@ -35,4 +35,4 @@ Light.StateOptions.on
 
 #### Defined in
 
-[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/3b04ac7/src/structures/Light.ts#L282)
+[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/0bd39f8/src/structures/Light.ts#L282)
