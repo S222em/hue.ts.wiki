@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/types/api/common.ts:63](https://github.com/S222em/hue.ts/blob/5670834/src/types/api/common.ts#L63)
+[src/types/api/common.ts:63](https://github.com/S222em/hue.ts/blob/6fd9593/src/types/api/common.ts#L63)

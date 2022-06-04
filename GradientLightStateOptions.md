@@ -28,7 +28,7 @@ ColorLight.StateOptions.brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/5670834/src/structures/DimmableLight.ts#L46)
+[src/structures/DimmableLight.ts:46](https://github.com/S222em/hue.ts/blob/6fd9593/src/structures/DimmableLight.ts#L46)
 
 ___
 
@@ -42,7 +42,7 @@ ColorLight.StateOptions.color
 
 #### Defined in
 
-[src/structures/ColorLight.ts:55](https://github.com/S222em/hue.ts/blob/5670834/src/structures/ColorLight.ts#L55)
+[src/structures/ColorLight.ts:55](https://github.com/S222em/hue.ts/blob/6fd9593/src/structures/ColorLight.ts#L55)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/structures/GradientLight.ts:55](https://github.com/S222em/hue.ts/blob/5670834/src/structures/GradientLight.ts#L55)
+[src/structures/GradientLight.ts:55](https://github.com/S222em/hue.ts/blob/6fd9593/src/structures/GradientLight.ts#L55)
 
 ___
 
@@ -66,7 +66,7 @@ ColorLight.StateOptions.on
 
 #### Defined in
 
-[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/5670834/src/structures/Light.ts#L282)
+[src/structures/Light.ts:282](https://github.com/S222em/hue.ts/blob/6fd9593/src/structures/Light.ts#L282)
 
 ___
 
@@ -80,4 +80,4 @@ ColorLight.StateOptions.temperature
 
 #### Defined in
 
-[src/structures/TemperatureLight.ts:47](https://github.com/S222em/hue.ts/blob/5670834/src/structures/TemperatureLight.ts#L47)
+[src/structures/TemperatureLight.ts:47](https://github.com/S222em/hue.ts/blob/6fd9593/src/structures/TemperatureLight.ts#L47)
