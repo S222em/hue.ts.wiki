@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:7](https://github.com/S222em/hue.ts/blob/6fd9593/src/types/api/grouped_light.ts#L7)
+[src/types/api/grouped_light.ts:7](https://github.com/S222em/hue.ts/blob/691689a/src/types/api/grouped_light.ts#L7)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:5](https://github.com/S222em/hue.ts/blob/6fd9593/src/types/api/grouped_light.ts#L5)
+[src/types/api/grouped_light.ts:5](https://github.com/S222em/hue.ts/blob/691689a/src/types/api/grouped_light.ts#L5)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:6](https://github.com/S222em/hue.ts/blob/6fd9593/src/types/api/grouped_light.ts#L6)
+[src/types/api/grouped_light.ts:6](https://github.com/S222em/hue.ts/blob/691689a/src/types/api/grouped_light.ts#L6)
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-[src/types/api/grouped_light.ts:4](https://github.com/S222em/hue.ts/blob/6fd9593/src/types/api/grouped_light.ts#L4)
+[src/types/api/grouped_light.ts:4](https://github.com/S222em/hue.ts/blob/691689a/src/types/api/grouped_light.ts#L4)
