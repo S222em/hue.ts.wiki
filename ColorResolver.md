@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/color/ColorResolver.ts:16](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L16)
+[src/color/ColorResolver.ts:16](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L16)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L14)
+[src/color/ColorResolver.ts:14](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L14)
 
 ## Methods
 
@@ -66,7 +66,7 @@
 
 #### Defined in
 
-[src/color/ColorResolver.ts:37](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L37)
+[src/color/ColorResolver.ts:37](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L37)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:68](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L68)
+[src/color/ColorResolver.ts:68](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L68)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:54](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L54)
+[src/color/ColorResolver.ts:54](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L54)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:20](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L20)
+[src/color/ColorResolver.ts:20](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L20)
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:32](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L32)
+[src/color/ColorResolver.ts:32](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L32)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:92](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L92)
+[src/color/ColorResolver.ts:92](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L92)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:115](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L115)
+[src/color/ColorResolver.ts:115](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L115)
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:155](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L155)
+[src/color/ColorResolver.ts:155](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L155)
 
 ___
 
@@ -251,4 +251,4 @@ ___
 
 #### Defined in
 
-[src/color/ColorResolver.ts:159](https://github.com/S222em/hue.ts/blob/0bd39f8/src/color/ColorResolver.ts#L159)
+[src/color/ColorResolver.ts:159](https://github.com/S222em/hue.ts/blob/5670834/src/color/ColorResolver.ts#L159)
