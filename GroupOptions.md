@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/structures/Group.ts:163](https://github.com/S222em/hue.ts/blob/691689a/src/structures/Group.ts#L163)
+[src/structures/Group.ts:163](https://github.com/S222em/hue.ts/blob/8714e76/src/structures/Group.ts#L163)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Group.ts:162](https://github.com/S222em/hue.ts/blob/691689a/src/structures/Group.ts#L162)
+[src/structures/Group.ts:162](https://github.com/S222em/hue.ts/blob/8714e76/src/structures/Group.ts#L162)
