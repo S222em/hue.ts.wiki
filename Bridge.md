@@ -1,5 +1,7 @@
 # Class: Bridge
 
+Represents a Hue bridge
+
 ## Hierarchy
 
 - `EventEmitter`
@@ -14,35 +16,37 @@
 
 ### Properties
 
+- [actions](../wiki/Bridge#actions)
+- [devices](../wiki/Bridge#devices)
+- [emit](../wiki/Bridge#emit)
+- [groupedLights](../wiki/Bridge#groupedlights)
+- [lights](../wiki/Bridge#lights)
+- [off](../wiki/Bridge#off)
+- [on](../wiki/Bridge#on)
+- [once](../wiki/Bridge#once)
 - [options](../wiki/Bridge#options)
-- [resources](../wiki/Bridge#resources)
+- [removeAllListeners](../wiki/Bridge#removealllisteners)
 - [rest](../wiki/Bridge#rest)
-- [sse](../wiki/Bridge#sse)
+- [rooms](../wiki/Bridge#rooms)
+- [scenes](../wiki/Bridge#scenes)
+- [socket](../wiki/Bridge#socket)
+- [zones](../wiki/Bridge#zones)
 - [captureRejectionSymbol](../wiki/Bridge#capturerejectionsymbol)
 - [captureRejections](../wiki/Bridge#capturerejections)
 - [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners)
 - [errorMonitor](../wiki/Bridge#errormonitor)
 
-### Accessors
-
-- [\_url](../wiki/Bridge#_url)
-
 ### Methods
 
 - [addListener](../wiki/Bridge#addlistener)
 - [connect](../wiki/Bridge#connect)
-- [emit](../wiki/Bridge#emit)
 - [eventNames](../wiki/Bridge#eventnames)
 - [getMaxListeners](../wiki/Bridge#getmaxlisteners)
 - [listenerCount](../wiki/Bridge#listenercount)
 - [listeners](../wiki/Bridge#listeners)
-- [off](../wiki/Bridge#off)
-- [on](../wiki/Bridge#on)
-- [once](../wiki/Bridge#once)
 - [prependListener](../wiki/Bridge#prependlistener)
 - [prependOnceListener](../wiki/Bridge#prependoncelistener)
 - [rawListeners](../wiki/Bridge#rawlisteners)
-- [removeAllListeners](../wiki/Bridge#removealllisteners)
 - [removeListener](../wiki/Bridge#removelistener)
 - [setMaxListeners](../wiki/Bridge#setmaxlisteners)
 - [getEventListeners](../wiki/Bridge#geteventlisteners)
@@ -57,61 +61,335 @@
 
 • **new Bridge**(`options`)
 
+**`example`**
+const bridge = new Bridge({
+  ip: 'some-ip',
+  applicationKey: 'some-key'
+});
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `options` | [`BridgeOptions`](../wiki/BridgeOptions) |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `options` | [`BridgeOptions`](../wiki/BridgeOptions) | Options for the bridge |
+
+#### Overrides
+
+EventEmitter.constructor
 
 #### Defined in
 
-[src/bridge/Bridge.ts:53](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L53)
+[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L124)
 
 ## Properties
 
-### options
+### actions
 
-• `Readonly` **options**: [`BridgeOptions`](../wiki/BridgeOptions)
+• **actions**: `ActionManager`
+
+Actions to execute when bridge#events receives an event
+
+**`internal`**
 
 #### Defined in
 
-[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L48)
+[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L108)
 
 ___
 
-### resources
+### devices
 
-• `Readonly` **resources**: [`ResourceManager`](../wiki/ResourceManager)
+• **devices**: [`DeviceManager`](../wiki/DeviceManager)
+
+All devices that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:51](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L51)
+[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L83)
+
+___
+
+### emit
+
+• **emit**: <K\>(`event`: `K`, ...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `boolean`
+
+#### Type declaration
+
+▸ <`K`\>(`event`, ...`args`): `boolean`
+
+##### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `K` |
+| `...args` | [`BridgeEvents`](../wiki/BridgeEvents)[`K`] |
+
+##### Returns
+
+`boolean`
+
+#### Overrides
+
+EventEmitter.emit
+
+#### Defined in
+
+[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L111)
+
+___
+
+### groupedLights
+
+• **groupedLights**: [`GroupedLightManager`](../wiki/GroupedLightManager)
+
+All grouped lights that belong to this bridge
+
+#### Defined in
+
+[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L91)
+
+___
+
+### lights
+
+• **lights**: [`LightManager`](../wiki/LightManager)
+
+All lights that belong to this bridge
+
+#### Defined in
+
+[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L87)
+
+___
+
+### off
+
+• **off**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+
+#### Type declaration
+
+▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+
+##### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `K` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+
+##### Returns
+
+[`Bridge`](../wiki/Bridge)
+
+#### Overrides
+
+EventEmitter.off
+
+#### Defined in
+
+[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L112)
+
+___
+
+### on
+
+• **on**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+
+#### Type declaration
+
+▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+
+##### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `K` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+
+##### Returns
+
+[`Bridge`](../wiki/Bridge)
+
+#### Overrides
+
+EventEmitter.on
+
+#### Defined in
+
+[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L109)
+
+___
+
+### once
+
+• **once**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+
+#### Type declaration
+
+▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+
+##### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `K` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+
+##### Returns
+
+[`Bridge`](../wiki/Bridge)
+
+#### Overrides
+
+EventEmitter.once
+
+#### Defined in
+
+[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L110)
+
+___
+
+### options
+
+• **options**: [`BridgeOptions`](../wiki/BridgeOptions)
+
+The options this bridge was instantiated with
+
+#### Defined in
+
+[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L69)
+
+___
+
+### removeAllListeners
+
+• **removeAllListeners**: <K\>(`event?`: `K`) => [`Bridge`](../wiki/Bridge)
+
+#### Type declaration
+
+▸ <`K`\>(`event?`): [`Bridge`](../wiki/Bridge)
+
+##### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event?` | `K` |
+
+##### Returns
+
+[`Bridge`](../wiki/Bridge)
+
+#### Overrides
+
+EventEmitter.removeAllListeners
+
+#### Defined in
+
+[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L113)
 
 ___
 
 ### rest
 
-• `Readonly` **rest**: [`Rest`](../wiki/Rest)
+• **rest**: [`REST`](../wiki/REST)
+
+Manager for requests to the bridge
+
+**`internal`**
 
 #### Defined in
 
-[src/bridge/Bridge.ts:49](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L49)
+[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L74)
 
 ___
 
-### sse
+### rooms
 
-• `Readonly` **sse**: [`Sse`](../wiki/Sse)
+• **rooms**: [`RoomManager`](../wiki/RoomManager)
+
+All rooms that belong to this bridge
 
 #### Defined in
 
-[src/bridge/Bridge.ts:50](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L50)
+[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L95)
+
+___
+
+### scenes
+
+• **scenes**: [`SceneManager`](../wiki/SceneManager)
+
+All scenes that belong to this bridge
+
+#### Defined in
+
+[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L103)
+
+___
+
+### socket
+
+• **socket**: `SSE`
+
+Event source for updates from the bridge
+
+**`internal`**
+
+#### Defined in
+
+[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L79)
+
+___
+
+### zones
+
+• **zones**: [`ZoneManager`](../wiki/ZoneManager)
+
+All zones that belong to this bridge
+
+#### Defined in
+
+[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L99)
 
 ___
 
 ### captureRejectionSymbol
 
 ▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/Bridge#capturerejectionsymbol)
+
+#### Inherited from
+
+EventEmitter.captureRejectionSymbol
 
 #### Defined in
 
@@ -125,6 +403,10 @@ ___
 
 Sets or gets the default captureRejection value for all emitters.
 
+#### Inherited from
+
+EventEmitter.captureRejections
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:306
@@ -134,6 +416,10 @@ ___
 ### defaultMaxListeners
 
 ▪ `Static` **defaultMaxListeners**: `number`
+
+#### Inherited from
+
+EventEmitter.defaultMaxListeners
 
 #### Defined in
 
@@ -153,23 +439,13 @@ Installing a listener using this symbol does not change the behavior once an
 `'error'` event is emitted, therefore the process will still crash if no
 regular `'error'` listener is installed.
 
+#### Inherited from
+
+EventEmitter.errorMonitor
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:300
-
-## Accessors
-
-### \_url
-
-• `get` **_url**(): `string`
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:58](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L58)
 
 ## Methods
 
@@ -192,6 +468,10 @@ Alias for `emitter.on(eventName, listener)`.
 
 [`Bridge`](../wiki/Bridge)
 
+#### Inherited from
+
+EventEmitter.addListener
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:327
@@ -202,40 +482,15 @@ ___
 
 ▸ **connect**(): `Promise`<`void`\>
 
+Initiates a connection with the bridge and fetches all resources
+
 #### Returns
 
 `Promise`<`void`\>
 
 #### Defined in
 
-[src/bridge/Bridge.ts:63](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L63)
-
-___
-
-### emit
-
-▸ **emit**<`T`\>(`event`, ...`args`): `boolean`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | `T` |
-| `...args` | [`BridgeEvents`](../wiki/BridgeEvents)[`T`] |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:42](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L42)
+[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L134)
 
 ___
 
@@ -265,6 +520,10 @@ console.log(myEE.eventNames());
 
 (`string` \| `symbol`)[]
 
+#### Inherited from
+
+EventEmitter.eventNames
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:642
@@ -283,6 +542,10 @@ set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki
 #### Returns
 
 `number`
+
+#### Inherited from
+
+EventEmitter.getMaxListeners
 
 #### Defined in
 
@@ -307,6 +570,10 @@ Returns the number of listeners listening to the event named `eventName`.
 #### Returns
 
 `number`
+
+#### Inherited from
+
+EventEmitter.listenerCount
 
 #### Defined in
 
@@ -340,90 +607,13 @@ console.log(util.inspect(server.listeners('connection')));
 
 `Function`[]
 
+#### Inherited from
+
+EventEmitter.listeners
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:512
-
-___
-
-### off
-
-▸ **off**<`T`\>(`event`, `listener`): `this`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | `T` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
-
-#### Returns
-
-`this`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L43)
-
-___
-
-### on
-
-▸ **on**<`T`\>(`event`, `listener`): `this`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | `T` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
-
-#### Returns
-
-`this`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:40](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L40)
-
-___
-
-### once
-
-▸ **once**<`T`\>(`event`, `listener`): `this`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | `T` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
-
-#### Returns
-
-`this`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:41](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L41)
 
 ___
 
@@ -456,6 +646,10 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 #### Returns
 
 [`Bridge`](../wiki/Bridge)
+
+#### Inherited from
+
+EventEmitter.prependListener
 
 #### Defined in
 
@@ -490,6 +684,10 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 #### Returns
 
 [`Bridge`](../wiki/Bridge)
+
+#### Inherited from
+
+EventEmitter.prependOnceListener
 
 #### Defined in
 
@@ -540,35 +738,13 @@ emitter.emit('log');
 
 `Function`[]
 
+#### Inherited from
+
+EventEmitter.rawListeners
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:542
-
-___
-
-### removeAllListeners
-
-▸ **removeAllListeners**<`T`\>(`event?`): `this`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event?` | `T` |
-
-#### Returns
-
-`this`
-
-#### Defined in
-
-[src/bridge/Bridge.ts:44](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L44)
 
 ___
 
@@ -666,6 +842,10 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 [`Bridge`](../wiki/Bridge)
 
+#### Inherited from
+
+EventEmitter.removeListener
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:467
@@ -694,6 +874,10 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 #### Returns
 
 [`Bridge`](../wiki/Bridge)
+
+#### Inherited from
+
+EventEmitter.setMaxListeners
 
 #### Defined in
 
@@ -743,6 +927,10 @@ const { getEventListeners, EventEmitter } = require('events');
 
 `Function`[]
 
+#### Inherited from
+
+EventEmitter.getEventListeners
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:270
@@ -778,6 +966,10 @@ console.log(listenerCount(myEmitter, 'event'));
 #### Returns
 
 `number`
+
+#### Inherited from
+
+EventEmitter.listenerCount
 
 #### Defined in
 
@@ -858,6 +1050,10 @@ process.nextTick(() => ac.abort());
 `AsyncIterableIterator`<`any`\>
 
 that iterates `eventName` events emitted by the `emitter`
+
+#### Inherited from
+
+EventEmitter.on
 
 #### Defined in
 
@@ -963,6 +1159,10 @@ ee.emit('foo'); // Prints: Waiting for the event was canceled!
 
 `Promise`<`any`[]\>
 
+#### Inherited from
+
+EventEmitter.once
+
 #### Defined in
 
 node_modules/@types/node/events.d.ts:157
@@ -980,6 +1180,10 @@ node_modules/@types/node/events.d.ts:157
 #### Returns
 
 `Promise`<`any`[]\>
+
+#### Inherited from
+
+EventEmitter.once
 
 #### Defined in
 
@@ -1020,6 +1224,10 @@ EventEmitter.setMaxListeners(20, eventTarget);
 #### Returns
 
 `void`
+
+#### Inherited from
+
+EventEmitter.setMaxListeners
 
 #### Defined in
 

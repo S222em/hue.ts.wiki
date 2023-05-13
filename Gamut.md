@@ -1,6 +1,10 @@
-# Interface: Gamut
+# Class: Gamut
 
 ## Table of contents
+
+### Constructors
+
+- [constructor](../wiki/Gamut#constructor)
 
 ### Properties
 
@@ -8,32 +12,48 @@
 - [green](../wiki/Gamut#green)
 - [red](../wiki/Gamut#red)
 
+## Constructors
+
+### constructor
+
+• **new Gamut**(`options`)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options` | [`GamutOptions`](../wiki/GamutOptions) |
+
+#### Defined in
+
+[src/color/Gamut.ts:14](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/Gamut.ts#L14)
+
 ## Properties
 
 ### blue
 
-• **blue**: [`XyPoint`](../wiki/XyPoint)
+• `Readonly` **blue**: [`XyPoint`](../wiki/XyPoint)
 
 #### Defined in
 
-[src/util/color/gamut.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/gamut.ts#L6)
+[src/color/Gamut.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/Gamut.ts#L12)
 
 ___
 
 ### green
 
-• **green**: [`XyPoint`](../wiki/XyPoint)
+• `Readonly` **green**: [`XyPoint`](../wiki/XyPoint)
 
 #### Defined in
 
-[src/util/color/gamut.ts:5](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/gamut.ts#L5)
+[src/color/Gamut.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/Gamut.ts#L11)
 
 ___
 
 ### red
 
-• **red**: [`XyPoint`](../wiki/XyPoint)
+• `Readonly` **red**: [`XyPoint`](../wiki/XyPoint)
 
 #### Defined in
 
-[src/util/color/gamut.ts:4](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/gamut.ts#L4)
+[src/color/Gamut.ts:10](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/Gamut.ts#L10)

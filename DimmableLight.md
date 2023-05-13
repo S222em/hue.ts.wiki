@@ -1,12 +1,14 @@
 # Class: DimmableLight
 
+Represents a Hue light capable of dimming
+
 ## Hierarchy
 
 - [`Light`](../wiki/Light)
 
   ↳ **`DimmableLight`**
 
-  ↳↳ [`MirekLight`](../wiki/MirekLight)
+  ↳↳ [`TemperatureLight`](../wiki/TemperatureLight)
 
 ## Table of contents
 
@@ -19,51 +21,59 @@
 - [bridge](../wiki/DimmableLight#bridge)
 - [capabilities](../wiki/DimmableLight#capabilities)
 - [data](../wiki/DimmableLight#data)
+- [extendedType](../wiki/DimmableLight#extendedtype-1)
 - [type](../wiki/DimmableLight#type)
 
 ### Accessors
 
 - [brightness](../wiki/DimmableLight#brightness)
+- [device](../wiki/DimmableLight#device)
+- [deviceId](../wiki/DimmableLight#deviceid)
 - [id](../wiki/DimmableLight#id)
-- [identifier](../wiki/DimmableLight#identifier)
-- [minBrightnessLevel](../wiki/DimmableLight#minbrightnesslevel)
-- [mode](../wiki/DimmableLight#mode)
 - [name](../wiki/DimmableLight#name)
+- [room](../wiki/DimmableLight#room)
+- [roomId](../wiki/DimmableLight#roomid)
+- [zones](../wiki/DimmableLight#zones)
 
 ### Methods
 
 - [\_clone](../wiki/DimmableLight#_clone)
+- [\_edit](../wiki/DimmableLight#_edit)
 - [\_patch](../wiki/DimmableLight#_patch)
-- [\_put](../wiki/DimmableLight#_put)
 - [\_update](../wiki/DimmableLight#_update)
+- [addToGroup](../wiki/DimmableLight#addtogroup)
 - [edit](../wiki/DimmableLight#edit)
-- [effect](../wiki/DimmableLight#effect)
-- [isCapableOf](../wiki/DimmableLight#iscapableof)
+- [fetch](../wiki/DimmableLight#fetch)
+- [isCapableOfColor](../wiki/DimmableLight#iscapableofcolor)
 - [isCapableOfDimming](../wiki/DimmableLight#iscapableofdimming)
-- [isCapableOfMirek](../wiki/DimmableLight#iscapableofmirek)
-- [isCapableOfXy](../wiki/DimmableLight#iscapableofxy)
-- [isCapableOfXys](../wiki/DimmableLight#iscapableofxys)
+- [isCapableOfGradient](../wiki/DimmableLight#iscapableofgradient)
+- [isCapableOfTemperature](../wiki/DimmableLight#iscapableoftemperature)
+- [isColor](../wiki/DimmableLight#iscolor)
+- [isDimmable](../wiki/DimmableLight#isdimmable)
+- [isGradient](../wiki/DimmableLight#isgradient)
 - [isOn](../wiki/DimmableLight#ison)
-- [isType](../wiki/DimmableLight#istype)
+- [isTemperature](../wiki/DimmableLight#istemperature)
 - [off](../wiki/DimmableLight#off)
 - [on](../wiki/DimmableLight#on)
+- [removeFromGroup](../wiki/DimmableLight#removefromgroup)
 - [setBrightness](../wiki/DimmableLight#setbrightness)
 - [setName](../wiki/DimmableLight#setname)
-- [timedEffect](../wiki/DimmableLight#timedeffect)
+- [state](../wiki/DimmableLight#state)
 - [toggle](../wiki/DimmableLight#toggle)
+- [transform](../wiki/DimmableLight#transform)
+- [transformState](../wiki/DimmableLight#transformstate)
 
 ## Constructors
 
 ### constructor
 
-• **new DimmableLight**(`bridge`, `data`)
+• **new DimmableLight**(`bridge`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiLightGet`](../wiki/ApiLightGet) & { `metadata`: { `name`: `string`  }  } |
 
 #### Inherited from
 
@@ -71,7 +81,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L8)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -79,33 +89,39 @@
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
 
+The bridge this Base belongs to
+
 #### Inherited from
 
 [Light](../wiki/Light).[bridge](../wiki/Light#bridge)
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L48)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
 
 ___
 
 ### capabilities
 
-• **capabilities**: [`LightCapabilities`](../wiki/LightCapabilities) = `LightCapabilities.Dimming`
+• **capabilities**: [`LightCapabilities`](../wiki/LightCapabilities)
 
-#### Overrides
+Capabilities e.g. color range
+
+#### Inherited from
 
 [Light](../wiki/Light).[capabilities](../wiki/Light#capabilities)
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:9](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L9)
+[src/structures/Light.ts:30](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L30)
 
 ___
 
 ### data
 
-• **data**: [`ApiLightGet`](../wiki/ApiLightGet) & { `metadata`: { `name`: `string`  }  }
+• **data**: [`ApiLight`](../wiki/ApiLight)
+
+Raw data received from the API
 
 #### Inherited from
 
@@ -113,7 +129,23 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L6)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
+
+___
+
+### extendedType
+
+• **extendedType**: [`ExtendedType`](../wiki/Light.ExtendedType) = `Light.ExtendedType.Dimmable`
+
+Extended type of the light e.g. color
+
+#### Overrides
+
+[Light](../wiki/Light).[extendedType](../wiki/Light#extendedtype)
+
+#### Defined in
+
+[src/structures/DimmableLight.ts:8](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/DimmableLight.ts#L8)
 
 ___
 
@@ -121,13 +153,15 @@ ___
 
 • **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Light`
 
+The type of this resource
+
 #### Inherited from
 
 [Light](../wiki/Light).[type](../wiki/Light#type)
 
 #### Defined in
 
-[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L55)
+[src/structures/Light.ts:22](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L22)
 
 ## Accessors
 
@@ -135,19 +169,63 @@ ___
 
 • `get` **brightness**(): `number`
 
+Current brightness
+
 #### Returns
 
 `number`
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:11](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L11)
+[src/structures/DimmableLight.ts:13](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/DimmableLight.ts#L13)
+
+___
+
+### device
+
+• `get` **device**(): [`Device`](../wiki/Device)
+
+Connected device
+
+#### Returns
+
+[`Device`](../wiki/Device)
+
+#### Inherited from
+
+Light.device
+
+#### Defined in
+
+[src/structures/Light.ts:35](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L35)
+
+___
+
+### deviceId
+
+• `get` **deviceId**(): `string`
+
+Connected device id
+
+#### Returns
+
+`string`
+
+#### Inherited from
+
+Light.deviceId
+
+#### Defined in
+
+[src/structures/Light.ts:42](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L42)
 
 ___
 
 ### id
 
 • `get` **id**(): `string`
+
+The ID of this resource
 
 #### Returns
 
@@ -159,63 +237,15 @@ Light.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L52)
-
-___
-
-### identifier
-
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
-
-#### Returns
-
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
-
-#### Inherited from
-
-Light.identifier
-
-#### Defined in
-
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L56)
-
-___
-
-### minBrightnessLevel
-
-• `get` **minBrightnessLevel**(): `undefined` \| `number`
-
-#### Returns
-
-`undefined` \| `number`
-
-#### Defined in
-
-[src/structures/DimmableLight.ts:15](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L15)
-
-___
-
-### mode
-
-• `get` **mode**(): ``"normal"`` \| ``"streaming"``
-
-#### Returns
-
-``"normal"`` \| ``"streaming"``
-
-#### Inherited from
-
-Light.mode
-
-#### Defined in
-
-[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L61)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
 
 ___
 
 ### name
 
 • `get` **name**(): `string`
+
+The name of this resource
 
 #### Returns
 
@@ -227,13 +257,77 @@ Light.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
+
+___
+
+### room
+
+• `get` **room**(): [`Room`](../wiki/Room)
+
+Connected room
+
+#### Returns
+
+[`Room`](../wiki/Room)
+
+#### Inherited from
+
+Light.room
+
+#### Defined in
+
+[src/structures/Light.ts:49](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L49)
+
+___
+
+### roomId
+
+• `get` **roomId**(): `string`
+
+Connected room ID
+
+#### Returns
+
+`string`
+
+#### Inherited from
+
+Light.roomId
+
+#### Defined in
+
+[src/structures/Light.ts:58](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L58)
+
+___
+
+### zones
+
+• `get` **zones**(): `Collection`<`string`, [`Zone`](../wiki/Zone)\>
+
+Connected zones
+
+#### Returns
+
+`Collection`<`string`, [`Zone`](../wiki/Zone)\>
+
+#### Inherited from
+
+Light.zones
+
+#### Defined in
+
+[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L65)
 
 ## Methods
 
 ### \_clone
 
 ▸ **_clone**(): [`DimmableLight`](../wiki/DimmableLight)
+
+Clones this Base
+
+**`internal`**
 
 #### Returns
 
@@ -245,7 +339,36 @@ Light.name
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L73)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
+
+___
+
+### \_edit
+
+▸ `Protected` **_edit**(`data`, `transitionOptions?`): `Promise`<`void`\>
+
+Edits this group with raw API data structure
+
+**`internal`**
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data` | [`ApiLight`](../wiki/ApiLight) |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Light](../wiki/Light).[_edit](../wiki/Light#_edit)
+
+#### Defined in
+
+[src/structures/Light.ts:223](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L223)
 
 ___
 
@@ -253,11 +376,15 @@ ___
 
 ▸ **_patch**(`data`): `void`
 
+Patches this Base with new data received from the API
+
+**`internal`**
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `data` | `Partial`<[`ApiLightGet`](../wiki/ApiLightGet)\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | [`ApiLight`](../wiki/ApiLight) | Data to patch |
 
 #### Returns
 
@@ -269,31 +396,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiLightPut`](../wiki/ApiLightPut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Light](../wiki/Light).[_put](../wiki/Light#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L83)
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
 
 ___
 
@@ -301,11 +404,15 @@ ___
 
 ▸ **_update**(`data`): [`DimmableLight`](../wiki/DimmableLight)
 
+Clones and patches this Base
+
+**`internal`**
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `data` | `Partial`<[`ApiLightGet`](../wiki/ApiLightGet)\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `any` | Data to patch |
 
 #### Returns
 
@@ -317,96 +424,111 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L77)
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+
+___
+
+### addToGroup
+
+▸ **addToGroup**(`resolvable`): `Promise`<`void`\>
+
+Adds this light to a group
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resolvable` | `string` \| [`Room`](../wiki/Room) \| [`Zone`](../wiki/Zone) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Light](../wiki/Light).[addToGroup](../wiki/Light#addtogroup)
+
+#### Defined in
+
+[src/structures/Light.ts:126](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L126)
 
 ___
 
 ### edit
 
-▸ **edit**(`options`, `_inject?`): `Promise`<`void`\>
+▸ **edit**(`options`): `Promise`<`void`\>
+
+Edits this light with new data e.g. new name
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`DimmableLightEditOptions`](../wiki/DimmableLightEditOptions) |
-| `_inject?` | [`ApiLightPut`](../wiki/ApiLightPut) |
+| `options` | [`LightOptions`](../wiki/LightOptions) |
 
 #### Returns
 
 `Promise`<`void`\>
 
-#### Overrides
+#### Inherited from
 
 [Light](../wiki/Light).[edit](../wiki/Light#edit)
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:23](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L23)
+[src/structures/Light.ts:118](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L118)
 
 ___
 
-### effect
+### fetch
 
-▸ **effect**(`effect`): `Promise`<`void`\>
+▸ **fetch**(): `Promise`<[`Light`](../wiki/Light)\>
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `effect` | `undefined` \| ``"fire"`` \| ``"candle"`` \| ``"no_effect"`` |
+Fetch this light from the bridge
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`<[`Light`](../wiki/Light)\>
 
 #### Inherited from
 
-[Light](../wiki/Light).[effect](../wiki/Light#effect)
+[Light](../wiki/Light).[fetch](../wiki/Light#fetch)
 
 #### Defined in
 
-[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L102)
+[src/structures/Light.ts:109](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L109)
 
 ___
 
-### isCapableOf
+### isCapableOfColor
 
-▸ **isCapableOf**<`T`\>(`capability`): this is NarrowLight<T\>
+▸ **isCapableOfColor**(): this is GradientLight \| ColorLight
 
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`LightCapabilities`](../wiki/LightCapabilities) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `capability` | `T` |
+Whether the light can display color
 
 #### Returns
 
-this is NarrowLight<T\>
+this is GradientLight \| ColorLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOf](../wiki/Light#iscapableof)
+[Light](../wiki/Light).[isCapableOfColor](../wiki/Light#iscapableofcolor)
 
 #### Defined in
 
-[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L65)
+[src/structures/Light.ts:205](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L205)
 
 ___
 
 ### isCapableOfDimming
 
-▸ **isCapableOfDimming**(): this is DimmableLight \| MirekLight \| XyLight \| XysLight
+▸ **isCapableOfDimming**(): this is DimmableLight \| TemperatureLight \| GradientLight \| ColorLight
+
+Whether the light can do dimming
 
 #### Returns
 
-this is DimmableLight \| MirekLight \| XyLight \| XysLight
+this is DimmableLight \| TemperatureLight \| GradientLight \| ColorLight
 
 #### Inherited from
 
@@ -414,67 +536,115 @@ this is DimmableLight \| MirekLight \| XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L74)
+[src/structures/Light.ts:182](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L182)
 
 ___
 
-### isCapableOfMirek
+### isCapableOfGradient
 
-▸ **isCapableOfMirek**(): this is MirekLight \| XyLight \| XysLight
+▸ **isCapableOfGradient**(): this is GradientLight
+
+Whether the light is capable of gradient
 
 #### Returns
 
-this is MirekLight \| XyLight \| XysLight
+this is GradientLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfMirek](../wiki/Light#iscapableofmirek)
+[Light](../wiki/Light).[isCapableOfGradient](../wiki/Light#iscapableofgradient)
 
 #### Defined in
 
-[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L78)
+[src/structures/Light.ts:212](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L212)
 
 ___
 
-### isCapableOfXy
+### isCapableOfTemperature
 
-▸ **isCapableOfXy**(): this is XyLight \| XysLight
+▸ **isCapableOfTemperature**(): this is TemperatureLight \| GradientLight \| ColorLight
+
+Whether the light can display temperature
 
 #### Returns
 
-this is XyLight \| XysLight
+this is TemperatureLight \| GradientLight \| ColorLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfXy](../wiki/Light#iscapableofxy)
+[Light](../wiki/Light).[isCapableOfTemperature](../wiki/Light#iscapableoftemperature)
 
 #### Defined in
 
-[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L82)
+[src/structures/Light.ts:196](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L196)
 
 ___
 
-### isCapableOfXys
+### isColor
 
-▸ **isCapableOfXys**(): this is XysLight
+▸ **isColor**(): this is ColorLight
+
+Whether the light is a ColorLight
 
 #### Returns
 
-this is XysLight
+this is ColorLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isCapableOfXys](../wiki/Light#iscapableofxys)
+[Light](../wiki/Light).[isColor](../wiki/Light#iscolor)
 
 #### Defined in
 
-[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L86)
+[src/structures/Light.ts:168](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L168)
+
+___
+
+### isDimmable
+
+▸ **isDimmable**(): this is DimmableLight
+
+Whether the light is a DimmableLight
+
+#### Returns
+
+this is DimmableLight
+
+#### Inherited from
+
+[Light](../wiki/Light).[isDimmable](../wiki/Light#isdimmable)
+
+#### Defined in
+
+[src/structures/Light.ts:154](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L154)
+
+___
+
+### isGradient
+
+▸ **isGradient**(): this is GradientLight
+
+Whether the light is a GradientLight
+
+#### Returns
+
+this is GradientLight
+
+#### Inherited from
+
+[Light](../wiki/Light).[isGradient](../wiki/Light#isgradient)
+
+#### Defined in
+
+[src/structures/Light.ts:175](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L175)
 
 ___
 
 ### isOn
 
 ▸ **isOn**(): `boolean`
+
+Whether the light is on
 
 #### Returns
 
@@ -486,49 +656,41 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L57)
+[src/structures/Light.ts:147](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L147)
 
 ___
 
-### isType
+### isTemperature
 
-▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
+▸ **isTemperature**(): this is TemperatureLight
 
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `type` | `T` |
+Whether the light is a TemperatureLight
 
 #### Returns
 
-this is NarrowResource<T\>
+this is TemperatureLight
 
 #### Inherited from
 
-[Light](../wiki/Light).[isType](../wiki/Light#istype)
+[Light](../wiki/Light).[isTemperature](../wiki/Light#istemperature)
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L65)
+[src/structures/Light.ts:161](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L161)
 
 ___
 
 ### off
 
-▸ **off**(`duration?`): `Promise`<`void`\>
+▸ **off**(`transitionOptions?`): `Promise`<`void`\>
+
+Edits the on state of all lights to false
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `duration?` | `number` |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
 
 #### Returns
 
@@ -540,19 +702,21 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L94)
+[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L94)
 
 ___
 
 ### on
 
-▸ **on**(`duration?`): `Promise`<`void`\>
+▸ **on**(`transitionOptions?`): `Promise`<`void`\>
+
+Edits the on state of all lights to true
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `duration?` | `number` |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
 
 #### Returns
 
@@ -564,20 +728,51 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L90)
+[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L86)
 
 ___
 
-### setBrightness
+### removeFromGroup
 
-▸ **setBrightness**(`brightness`, `duration?`): `Promise`<`void`\>
+▸ **removeFromGroup**(`resolvable`): `Promise`<`void`\>
+
+Removes this light from a group
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `brightness` | `undefined` \| `number` |
-| `duration?` | `number` |
+| `resolvable` | `string` \| [`Room`](../wiki/Room) \| [`Zone`](../wiki/Zone) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Light](../wiki/Light).[removeFromGroup](../wiki/Light#removefromgroup)
+
+#### Defined in
+
+[src/structures/Light.ts:137](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L137)
+
+___
+
+### setBrightness
+
+▸ **setBrightness**(`brightness`, `transitionOptions?`): `Promise`<`void`\>
+
+Edits the state of the light with a new brightness
+
+**`example`**
+light.setBrightness(100);
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `brightness` | `number` | Brightness between 0-100% |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |  |
 
 #### Returns
 
@@ -585,13 +780,15 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:19](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L19)
+[src/structures/DimmableLight.ts:35](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/DimmableLight.ts#L35)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
+
+Edits the name of this resource
 
 #### Parameters
 
@@ -609,43 +806,51 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
 
 ___
 
-### timedEffect
+### state
 
-▸ **timedEffect**(`timedEffects`): `Promise`<`void`\>
+▸ **state**(`state`, `transitionOptions?`): `Promise`<`void`\>
+
+Edits the state of the light
+
+**`example`**
+light.state({ on: true, brightness: 100 });
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `timedEffects` | `undefined` \| { `duration?`: `number` ; `effect?`: ``"no_effect"`` \| ``"sunrise"``  } |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `state` | [`DimmableLightStateOptions`](../wiki/DimmableLightStateOptions) | New state for the light |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |  |
 
 #### Returns
 
 `Promise`<`void`\>
 
-#### Inherited from
+#### Overrides
 
-[Light](../wiki/Light).[timedEffect](../wiki/Light#timedeffect)
+[Light](../wiki/Light).[state](../wiki/Light#state)
 
 #### Defined in
 
-[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L106)
+[src/structures/DimmableLight.ts:24](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/DimmableLight.ts#L24)
 
 ___
 
 ### toggle
 
-▸ **toggle**(`duration?`): `Promise`<`void`\>
+▸ **toggle**(`transitionOptions?`): `Promise`<`void`\>
+
+Toggles the on state of all lights
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `duration?` | `number` |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
 
 #### Returns
 
@@ -657,4 +862,54 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L98)
+[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L102)
+
+___
+
+### transform
+
+▸ `Static` **transform**(`options`): [`ApiLight`](../wiki/ApiLight)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options` | [`LightOptions`](../wiki/LightOptions) |
+
+#### Returns
+
+[`ApiLight`](../wiki/ApiLight)
+
+#### Inherited from
+
+[Light](../wiki/Light).[transform](../wiki/Light#transform)
+
+#### Defined in
+
+[src/structures/Light.ts:230](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L230)
+
+___
+
+### transformState
+
+▸ `Static` **transformState**(`bridge`, `resolvable`, `options`): [`ApiLight`](../wiki/ApiLight)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `bridge` | [`Bridge`](../wiki/Bridge) |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
+| `options` | [`GradientLightStateOptions`](../wiki/GradientLightStateOptions) |
+
+#### Returns
+
+[`ApiLight`](../wiki/ApiLight)
+
+#### Inherited from
+
+[Light](../wiki/Light).[transformState](../wiki/Light#transformstate)
+
+#### Defined in
+
+[src/structures/Light.ts:236](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Light.ts#L236)

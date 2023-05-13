@@ -1,8 +1,10 @@
 # Class: Room
 
+Represents a Hue room
+
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<[`Room`](../wiki/ApiResourceType#room)\>
+- [`Group`](../wiki/Group)<[`ApiRoom`](../wiki/ApiRoom)\>
 
   ↳ **`Room`**
 
@@ -20,45 +22,54 @@
 
 ### Accessors
 
-- [childIdentifiers](../wiki/Room#childidentifiers)
-- [children](../wiki/Room#children)
+- [devices](../wiki/Room#devices)
+- [groupedLight](../wiki/Room#groupedlight)
+- [groupedLightId](../wiki/Room#groupedlightid)
 - [id](../wiki/Room#id)
-- [identifier](../wiki/Room#identifier)
+- [lights](../wiki/Room#lights)
 - [name](../wiki/Room#name)
-- [serviceIdentifiers](../wiki/Room#serviceidentifiers)
-- [services](../wiki/Room#services)
+- [scenes](../wiki/Room#scenes)
 
 ### Methods
 
 - [\_clone](../wiki/Room#_clone)
+- [\_edit](../wiki/Room#_edit)
 - [\_patch](../wiki/Room#_patch)
-- [\_put](../wiki/Room#_put)
 - [\_update](../wiki/Room#_update)
-- [addChildren](../wiki/Room#addchildren)
+- [addLight](../wiki/Room#addlight)
+- [delete](../wiki/Room#delete)
 - [edit](../wiki/Room#edit)
-- [isType](../wiki/Room#istype)
+- [fetch](../wiki/Room#fetch)
+- [isOn](../wiki/Room#ison)
+- [isRoom](../wiki/Room#isroom)
+- [isZone](../wiki/Room#iszone)
+- [off](../wiki/Room#off)
+- [on](../wiki/Room#on)
+- [removeLight](../wiki/Room#removelight)
 - [setName](../wiki/Room#setname)
+- [state](../wiki/Room#state)
+- [toggle](../wiki/Room#toggle)
+- [transform](../wiki/Room#transform)
 
 ## Constructors
 
 ### constructor
 
-• **new Room**(`bridge`, `data`)
+• **new Room**(`bridge`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiRoomGet`](../wiki/ApiRoomGet) & { `metadata`: { `name`: `string`  }  } |
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor)
+[Group](../wiki/Group).[constructor](../wiki/Group#constructor)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L8)
+[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
 
 ## Properties
 
@@ -66,27 +77,31 @@
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
 
+The bridge this Base belongs to
+
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
+[Group](../wiki/Group).[bridge](../wiki/Group#bridge)
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L48)
+[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
 
 ___
 
 ### data
 
-• **data**: [`ApiRoomGet`](../wiki/ApiRoomGet) & { `metadata`: { `name`: `string`  }  }
+• **data**: [`ApiRoom`](../wiki/ApiRoom)
+
+Raw data received from the API
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data)
+[Group](../wiki/Group).[data](../wiki/Group#data)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L6)
+[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
 
 ___
 
@@ -94,41 +109,71 @@ ___
 
 • **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Room`
 
+The type of this resource
+
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
+[Group](../wiki/Group).[type](../wiki/Group#type)
 
 #### Defined in
 
-[src/structures/Room.ts:12](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L12)
+[src/structures/Room.ts:13](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L13)
 
 ## Accessors
 
-### childIdentifiers
+### devices
 
-• `get` **childIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+• `get` **devices**(): `Collection`<`string`, [`Device`](../wiki/Device)\>
+
+The connected devices
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+`Collection`<`string`, [`Device`](../wiki/Device)\>
 
 #### Defined in
 
-[src/structures/Room.ts:18](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L18)
+[src/structures/Room.ts:18](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L18)
 
 ___
 
-### children
+### groupedLight
 
-• `get` **children**(): [`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+• `get` **groupedLight**(): [`GroupedLight`](../wiki/GroupedLight)
+
+Connected grouped light
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+[`GroupedLight`](../wiki/GroupedLight)
+
+#### Inherited from
+
+Group.groupedLight
 
 #### Defined in
 
-[src/structures/Room.ts:14](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L14)
+[src/structures/Group.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L26)
+
+___
+
+### groupedLightId
+
+• `get` **groupedLightId**(): `string`
+
+Connected grouped light ID
+
+#### Returns
+
+`string`
+
+#### Inherited from
+
+Group.groupedLightId
+
+#### Defined in
+
+[src/structures/Group.ts:33](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L33)
 
 ___
 
@@ -136,35 +181,39 @@ ___
 
 • `get` **id**(): `string`
 
+The ID of this resource
+
 #### Returns
 
 `string`
 
 #### Inherited from
 
-NamedResource.id
+Group.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
 
 ___
 
-### identifier
+### lights
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **lights**(): `Collection`<`string`, [`Light`](../wiki/Light)\>
+
+The connected lights
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+`Collection`<`string`, [`Light`](../wiki/Light)\>
 
-#### Inherited from
+#### Overrides
 
-NamedResource.identifier
+Group.lights
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L56)
+[src/structures/Room.ts:27](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L27)
 
 ___
 
@@ -172,45 +221,39 @@ ___
 
 • `get` **name**(): `string`
 
+The name of this resource
+
 #### Returns
 
 `string`
 
 #### Inherited from
 
-NamedResource.name
+Group.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
 
 ___
 
-### serviceIdentifiers
+### scenes
 
-• `get` **serviceIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+• `get` **scenes**(): `Collection`<`string`, [`Scene`](../wiki/Scene)\>
 
-#### Returns
-
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
-
-#### Defined in
-
-[src/structures/Room.ts:26](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L26)
-
-___
-
-### services
-
-• `get` **services**(): [`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+Connected scenes
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+`Collection`<`string`, [`Scene`](../wiki/Scene)\>
+
+#### Inherited from
+
+Group.scenes
 
 #### Defined in
 
-[src/structures/Room.ts:22](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L22)
+[src/structures/Group.ts:40](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L40)
 
 ## Methods
 
@@ -218,77 +261,9 @@ ___
 
 ▸ **_clone**(): [`Room`](../wiki/Room)
 
-#### Returns
+Clones this Base
 
-[`Room`](../wiki/Room)
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone)
-
-#### Defined in
-
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L73)
-
-___
-
-### \_patch
-
-▸ **_patch**(`data`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `Partial`<[`ApiRoomGet`](../wiki/ApiRoomGet)\> |
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
-
-#### Defined in
-
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiRoomPut`](../wiki/ApiRoomPut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L83)
-
-___
-
-### \_update
-
-▸ **_update**(`data`): [`Room`](../wiki/Room)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `Partial`<[`ApiRoomGet`](../wiki/ApiRoomGet)\> |
+**`internal`**
 
 #### Returns
 
@@ -296,43 +271,27 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update)
+[Group](../wiki/Group).[_clone](../wiki/Group#_clone)
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L77)
+[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
 
 ___
 
-### addChildren
+### \_edit
 
-▸ **addChildren**(...`children`): `Promise`<`void`\>
+▸ `Protected` **_edit**(`data`): `Promise`<`void`\>
+
+Edits this room with raw API data structure
+
+**`internal`**
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `...children` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[] |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/Room.ts:30](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L30)
-
-___
-
-### edit
-
-▸ **edit**(`options`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`RoomEditOptions`](../wiki/RoomEditOptions) |
+| `data` | [`ApiRoom`](../wiki/ApiRoom) |
 
 #### Returns
 
@@ -340,47 +299,305 @@ ___
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit)
+[Group](../wiki/Group).[_edit](../wiki/Group#_edit)
 
 #### Defined in
 
-[src/structures/Room.ts:36](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Room.ts#L36)
+[src/structures/Room.ts:58](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L58)
 
 ___
 
-### isType
+### \_patch
 
-▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
+▸ **_patch**(`data`): `void`
 
-#### Type parameters
+Patches this Base with new data received from the API
 
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+**`internal`**
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | [`ApiRoom`](../wiki/ApiRoom) | Data to patch |
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[Group](../wiki/Group).[_patch](../wiki/Group#_patch)
+
+#### Defined in
+
+[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
+
+___
+
+### \_update
+
+▸ **_update**(`data`): [`Room`](../wiki/Room)
+
+Clones and patches this Base
+
+**`internal`**
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `any` | Data to patch |
+
+#### Returns
+
+[`Room`](../wiki/Room)
+
+#### Inherited from
+
+[Group](../wiki/Group).[_update](../wiki/Group#_update)
+
+#### Defined in
+
+[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+
+___
+
+### addLight
+
+▸ **addLight**(`resolvable`): `Promise`<`void`\>
+
+Adds a new light to this group
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `type` | `T` |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
 
 #### Returns
 
-this is NarrowResource<T\>
+`Promise`<`void`\>
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[isType](../wiki/NamedResource#istype)
+[Group](../wiki/Group).[addLight](../wiki/Group#addlight)
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L65)
+[src/structures/Group.ts:91](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L91)
+
+___
+
+### delete
+
+▸ **delete**(): `Promise`<`void`\>
+
+Deletes this room
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Overrides
+
+[Group](../wiki/Group).[delete](../wiki/Group#delete)
+
+#### Defined in
+
+[src/structures/Room.ts:40](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L40)
+
+___
+
+### edit
+
+▸ **edit**(`options`): `Promise`<`void`\>
+
+Edits this group with new data e.g. new name
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options` | [`GroupOptions`](../wiki/GroupOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[edit](../wiki/Group#edit)
+
+#### Defined in
+
+[src/structures/Group.ts:83](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L83)
+
+___
+
+### fetch
+
+▸ **fetch**(): `Promise`<[`Room`](../wiki/Room)\>
+
+Fetch this room from the bridge
+
+#### Returns
+
+`Promise`<[`Room`](../wiki/Room)\>
+
+#### Overrides
+
+[Group](../wiki/Group).[fetch](../wiki/Group#fetch)
+
+#### Defined in
+
+[src/structures/Room.ts:47](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Room.ts#L47)
+
+___
+
+### isOn
+
+▸ **isOn**(): `boolean`
+
+Whether a light in the group is on
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+[Group](../wiki/Group).[isOn](../wiki/Group#ison)
+
+#### Defined in
+
+[src/structures/Group.ts:108](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L108)
+
+___
+
+### isRoom
+
+▸ **isRoom**(): this is Room
+
+Whether this group is a room
+
+#### Returns
+
+this is Room
+
+#### Inherited from
+
+[Group](../wiki/Group).[isRoom](../wiki/Group#isroom)
+
+#### Defined in
+
+[src/structures/Group.ts:115](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L115)
+
+___
+
+### isZone
+
+▸ **isZone**(): this is Zone
+
+Whether this group is a zone
+
+#### Returns
+
+this is Zone
+
+#### Inherited from
+
+[Group](../wiki/Group).[isZone](../wiki/Group#iszone)
+
+#### Defined in
+
+[src/structures/Group.ts:122](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L122)
+
+___
+
+### off
+
+▸ **off**(`transitionOptions?`): `Promise`<`void`\>
+
+Edits the on state of all lights to false
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[off](../wiki/Group#off)
+
+#### Defined in
+
+[src/structures/Group.ts:56](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L56)
+
+___
+
+### on
+
+▸ **on**(`transitionOptions?`): `Promise`<`void`\>
+
+Edits the on state of all lights to true
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[on](../wiki/Group#on)
+
+#### Defined in
+
+[src/structures/Group.ts:48](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L48)
+
+___
+
+### removeLight
+
+▸ **removeLight**(`resolvable`): `Promise`<`void`\>
+
+Removes a light from this group
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[removeLight](../wiki/Group#removelight)
+
+#### Defined in
+
+[src/structures/Group.ts:100](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L100)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
+
+Edits the name of this resource
 
 #### Parameters
 
@@ -394,8 +611,87 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname)
+[Group](../wiki/Group).[setName](../wiki/Group#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
+
+___
+
+### state
+
+▸ **state**(`state`, `transitionOptions?`): `Promise`<`void`\>
+
+Edits the state of the group
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `state` | [`LightStateOptions`](../wiki/LightStateOptions) |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[state](../wiki/Group#state)
+
+#### Defined in
+
+[src/structures/Group.ts:73](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L73)
+
+___
+
+### toggle
+
+▸ **toggle**(`transitionOptions?`): `Promise`<`void`\>
+
+Toggles the on state of all lights
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Group](../wiki/Group).[toggle](../wiki/Group#toggle)
+
+#### Defined in
+
+[src/structures/Group.ts:64](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L64)
+
+___
+
+### transform
+
+▸ `Static` **transform**(`bridge`, `resolvable`, `options`): [`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `bridge` | [`Bridge`](../wiki/Bridge) |
+| `resolvable` | `string` \| [`Room`](../wiki/Room) \| [`Zone`](../wiki/Zone) |
+| `options` | [`GroupOptions`](../wiki/GroupOptions) |
+
+#### Returns
+
+[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
+
+#### Inherited from
+
+[Group](../wiki/Group).[transform](../wiki/Group#transform)
+
+#### Defined in
+
+[src/structures/Group.ts:139](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L139)

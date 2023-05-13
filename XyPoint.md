@@ -1,39 +1,49 @@
-# Interface: XyPoint
+# Class: XyPoint
 
 ## Table of contents
+
+### Constructors
+
+- [constructor](../wiki/XyPoint#constructor)
 
 ### Properties
 
 - [x](../wiki/XyPoint#x)
 - [y](../wiki/XyPoint#y)
-- [z](../wiki/XyPoint#z)
+
+## Constructors
+
+### constructor
+
+• **new XyPoint**(`x`, `y`)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `x` | `number` |
+| `y` | `number` |
+
+#### Defined in
+
+[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L5)
 
 ## Properties
 
 ### x
 
-• **x**: `number`
+• `Readonly` **x**: `number`
 
 #### Defined in
 
-[src/util/color/xy.ts:4](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/xy.ts#L4)
+[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L2)
 
 ___
 
 ### y
 
-• **y**: `number`
+• `Readonly` **y**: `number`
 
 #### Defined in
 
-[src/util/color/xy.ts:5](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/xy.ts#L5)
-
-___
-
-### z
-
-• `Optional` **z**: `number`
-
-#### Defined in
-
-[src/util/color/xy.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/util/color/xy.ts#L6)
+[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L3)

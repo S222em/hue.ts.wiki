@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [add](../wiki/BridgeEvents#add)
+- [apiRequest](../wiki/BridgeEvents#apirequest)
+- [apiResponse](../wiki/BridgeEvents#apiresponse)
 - [debug](../wiki/BridgeEvents#debug)
-- [delete](../wiki/BridgeEvents#delete)
 - [deviceAdd](../wiki/BridgeEvents#deviceadd)
 - [deviceDelete](../wiki/BridgeEvents#devicedelete)
 - [deviceUpdate](../wiki/BridgeEvents#deviceupdate)
@@ -17,30 +17,38 @@
 - [lightAdd](../wiki/BridgeEvents#lightadd)
 - [lightDelete](../wiki/BridgeEvents#lightdelete)
 - [lightUpdate](../wiki/BridgeEvents#lightupdate)
+- [ratelimit](../wiki/BridgeEvents#ratelimit)
 - [raw](../wiki/BridgeEvents#raw)
 - [ready](../wiki/BridgeEvents#ready)
-- [request](../wiki/BridgeEvents#request)
-- [response](../wiki/BridgeEvents#response)
 - [roomAdd](../wiki/BridgeEvents#roomadd)
 - [roomDelete](../wiki/BridgeEvents#roomdelete)
 - [roomUpdate](../wiki/BridgeEvents#roomupdate)
 - [sceneAdd](../wiki/BridgeEvents#sceneadd)
 - [sceneDelete](../wiki/BridgeEvents#scenedelete)
 - [sceneUpdate](../wiki/BridgeEvents#sceneupdate)
-- [update](../wiki/BridgeEvents#update)
 - [zoneAdd](../wiki/BridgeEvents#zoneadd)
 - [zoneDelete](../wiki/BridgeEvents#zonedelete)
 - [zoneUpdate](../wiki/BridgeEvents#zoneupdate)
 
 ## Properties
 
-### add
+### apiRequest
 
-• **add**: [resource: any]
+• **apiRequest**: [request: Object & Omit<RequestOptions, "origin" \| "path" \| "method"\> & Partial<Pick<RequestOptions, "method"\>\>, route: Route]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:48](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L48)
+[src/types/events.ts:18](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L18)
+
+___
+
+### apiResponse
+
+• **apiResponse**: [response: ResponseData, route: Route]
+
+#### Defined in
+
+[src/types/events.ts:23](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L23)
 
 ___
 
@@ -50,17 +58,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:45](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L45)
-
-___
-
-### delete
-
-• **delete**: [`any`]
-
-#### Defined in
-
-[src/bridge/BridgeEvents.ts:50](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L50)
+[src/types/events.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L15)
 
 ___
 
@@ -70,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:51](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L51)
+[src/types/events.ts:31](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L31)
 
 ___
 
@@ -80,27 +78,27 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:53](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L53)
+[src/types/events.ts:33](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L33)
 
 ___
 
 ### deviceUpdate
 
-• **deviceUpdate**: [newDevice: Device, oldDevice: Device]
+• **deviceUpdate**: [oldDevice: Device, newDevice: Device]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:52](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L52)
+[src/types/events.ts:32](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L32)
 
 ___
 
 ### error
 
-• **error**: [error: Error]
+• **error**: [message: string]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:43](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L43)
+[src/types/events.ts:28](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L28)
 
 ___
 
@@ -110,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:54](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L54)
+[src/types/events.ts:41](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L41)
 
 ___
 
@@ -120,17 +118,17 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:56](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L56)
+[src/types/events.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L43)
 
 ___
 
 ### groupedLightUpdate
 
-• **groupedLightUpdate**: [newGroupedLight: GroupedLight, oldGroupedLight: GroupedLight]
+• **groupedLightUpdate**: [oldGroupedLight: GroupedLight, newGroupedLight: GroupedLight]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:55](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L55)
+[src/types/events.ts:42](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L42)
 
 ___
 
@@ -140,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:57](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L57)
+[src/types/events.ts:36](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L36)
 
 ___
 
@@ -150,27 +148,37 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:59](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L59)
+[src/types/events.ts:38](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L38)
 
 ___
 
 ### lightUpdate
 
-• **lightUpdate**: [newLight: Light, oldLight: Light]
+• **lightUpdate**: [oldLight: Light, newLight: Light]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:58](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L58)
+[src/types/events.ts:37](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L37)
+
+___
+
+### ratelimit
+
+• **ratelimit**: [until: Date, route: Route]
+
+#### Defined in
+
+[src/types/events.ts:24](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L24)
 
 ___
 
 ### raw
 
-• **raw**: [data: Record<string, any\>]
+• **raw**: [raw: Record<string, any\>[]]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:44](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L44)
+[src/types/events.ts:27](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L27)
 
 ___
 
@@ -180,27 +188,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:42](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L42)
-
-___
-
-### request
-
-• **request**: [request: Request]
-
-#### Defined in
-
-[src/bridge/BridgeEvents.ts:46](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L46)
-
-___
-
-### response
-
-• **response**: [response: Response]
-
-#### Defined in
-
-[src/bridge/BridgeEvents.ts:47](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L47)
+[src/types/events.ts:14](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L14)
 
 ___
 
@@ -210,7 +198,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:60](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L60)
+[src/types/events.ts:46](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L46)
 
 ___
 
@@ -220,17 +208,17 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:62](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L62)
+[src/types/events.ts:48](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L48)
 
 ___
 
 ### roomUpdate
 
-• **roomUpdate**: [newRoom: Room, oldRoom: Room]
+• **roomUpdate**: [oldRoom: Room, newRoom: Room]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:61](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L61)
+[src/types/events.ts:47](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L47)
 
 ___
 
@@ -240,7 +228,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:63](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L63)
+[src/types/events.ts:56](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L56)
 
 ___
 
@@ -250,27 +238,17 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L65)
+[src/types/events.ts:58](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L58)
 
 ___
 
 ### sceneUpdate
 
-• **sceneUpdate**: [newScene: Scene, oldScene: Scene]
+• **sceneUpdate**: [oldScene: Scene, newScene: Scene]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:64](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L64)
-
-___
-
-### update
-
-• **update**: [newResource: any, oldResource: any]
-
-#### Defined in
-
-[src/bridge/BridgeEvents.ts:49](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L49)
+[src/types/events.ts:57](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L57)
 
 ___
 
@@ -280,7 +258,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:66](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L66)
+[src/types/events.ts:51](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L51)
 
 ___
 
@@ -290,14 +268,14 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:68](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L68)
+[src/types/events.ts:53](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L53)
 
 ___
 
 ### zoneUpdate
 
-• **zoneUpdate**: [newZone: Room, oldZone: Zone]
+• **zoneUpdate**: [oldZone: Zone, newZone: Zone]
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:67](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/BridgeEvents.ts#L67)
+[src/types/events.ts:52](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/events.ts#L52)

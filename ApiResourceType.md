@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:38](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L38)
+[src/types/api/common.ts:22](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L22)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:37](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L37)
+[src/types/api/common.ts:21](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L21)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:32](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L32)
+[src/types/api/common.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L16)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:19](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L19)
+[src/types/api/common.ts:3](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L3)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:23](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L23)
+[src/types/api/common.ts:7](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L7)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:18](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L18)
+[src/types/api/common.ts:2](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L2)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:29](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L29)
+[src/types/api/common.ts:13](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L13)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:27](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L27)
+[src/types/api/common.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L11)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:35](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L35)
+[src/types/api/common.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L19)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:39](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L39)
+[src/types/api/common.ts:23](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L23)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:40](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L40)
+[src/types/api/common.ts:24](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L24)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:41](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L41)
+[src/types/api/common.ts:25](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L25)
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:28](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L28)
+[src/types/api/common.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L12)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:33](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L33)
+[src/types/api/common.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L17)
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:22](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L22)
+[src/types/api/common.ts:6](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L6)
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:25](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L25)
+[src/types/api/common.ts:9](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L9)
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:26](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L26)
+[src/types/api/common.ts:10](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L10)
 
 ___
 
@@ -207,7 +207,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:36](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L36)
+[src/types/api/common.ts:20](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L20)
 
 ___
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:20](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L20)
+[src/types/api/common.ts:4](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L4)
 
 ___
 
@@ -227,7 +227,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:34](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L34)
+[src/types/api/common.ts:18](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L18)
 
 ___
 
@@ -237,7 +237,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:24](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L24)
+[src/types/api/common.ts:8](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L8)
 
 ___
 
@@ -247,7 +247,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:31](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L31)
+[src/types/api/common.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L15)
 
 ___
 
@@ -257,7 +257,7 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:30](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L30)
+[src/types/api/common.ts:14](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L14)
 
 ___
 
@@ -267,4 +267,4 @@ ___
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:21](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/ApiResourceType.ts#L21)
+[src/types/api/common.ts:5](https://github.com/S222em/hue.ts/blob/cfd6554/src/types/api/common.ts#L5)
