@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:5](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/DimmableLight.ts#L5)
+[src/structures/DimmableLight.ts:5](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L5)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:29](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L29)
+[src/structures/Light.ts:29](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L29)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:33](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L33)
+[src/structures/Light.ts:33](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L33)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/structures/MirekLight.ts:6](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/MirekLight.ts#L6)
+[src/structures/MirekLight.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/MirekLight.ts#L6)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:27](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L27)
+[src/structures/Light.ts:27](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L27)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:28](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L28)
+[src/structures/Light.ts:28](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L28)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:34](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L34)
+[src/structures/Light.ts:34](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L34)
 
 ___
 
@@ -141,4 +141,4 @@ ___
 
 #### Defined in
 
-[src/structures/XyLight.ts:8](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L8)
+[src/structures/XyLight.ts:8](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L8)

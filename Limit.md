@@ -44,7 +44,7 @@ AsyncQueue.constructor
 
 #### Defined in
 
-[src/connections/Limit.ts:16](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Limit.ts#L16)
+[src/connections/Limit.ts:16](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Limit.ts#L16)
 
 ## Properties
 
@@ -54,7 +54,7 @@ AsyncQueue.constructor
 
 #### Defined in
 
-[src/connections/Limit.ts:14](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Limit.ts#L14)
+[src/connections/Limit.ts:14](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Limit.ts#L14)
 
 ## Accessors
 
@@ -92,7 +92,7 @@ AsyncQueue.shift
 
 #### Defined in
 
-[src/connections/Limit.ts:21](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Limit.ts#L21)
+[src/connections/Limit.ts:21](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Limit.ts#L21)
 
 ___
 

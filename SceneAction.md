@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:10](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L10)
+[src/structures/Scene.ts:10](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L10)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L15)
+[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L15)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L14)
+[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L14)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L11)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:9](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L9)
+[src/structures/Scene.ts:9](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L9)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:8](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L8)
+[src/structures/Scene.ts:8](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L8)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:12](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L12)
+[src/structures/Scene.ts:12](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L12)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:13](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Scene.ts#L13)
+[src/structures/Scene.ts:13](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Scene.ts#L13)

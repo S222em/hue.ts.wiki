@@ -83,7 +83,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -97,7 +97,7 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L48)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L48)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[src/structures/XysLight.ts:11](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XysLight.ts#L11)
+[src/structures/XysLight.ts:11](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XysLight.ts#L11)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L55)
+[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L55)
 
 ## Accessors
 
@@ -157,7 +157,7 @@ XyLight.brightness
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:11](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/DimmableLight.ts#L11)
+[src/structures/DimmableLight.ts:11](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L11)
 
 ___
 
@@ -175,7 +175,7 @@ XyLight.gamut
 
 #### Defined in
 
-[src/structures/XyLight.ts:30](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L30)
+[src/structures/XyLight.ts:30](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L30)
 
 ___
 
@@ -193,7 +193,7 @@ XyLight.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L52)
 
 ___
 
@@ -211,7 +211,7 @@ XyLight.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L56)
 
 ___
 
@@ -229,7 +229,7 @@ XyLight.maxGamutBlue
 
 #### Defined in
 
-[src/structures/XyLight.ts:26](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L26)
+[src/structures/XyLight.ts:26](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L26)
 
 ___
 
@@ -247,7 +247,7 @@ XyLight.maxGamutGreen
 
 #### Defined in
 
-[src/structures/XyLight.ts:22](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L22)
+[src/structures/XyLight.ts:22](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L22)
 
 ___
 
@@ -265,7 +265,7 @@ XyLight.maxGamutRed
 
 #### Defined in
 
-[src/structures/XyLight.ts:18](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L18)
+[src/structures/XyLight.ts:18](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L18)
 
 ___
 
@@ -283,7 +283,7 @@ XyLight.maxMirek
 
 #### Defined in
 
-[src/structures/MirekLight.ts:20](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/MirekLight.ts#L20)
+[src/structures/MirekLight.ts:20](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/MirekLight.ts#L20)
 
 ___
 
@@ -301,7 +301,7 @@ XyLight.minBrightnessLevel
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:15](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/DimmableLight.ts#L15)
+[src/structures/DimmableLight.ts:15](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L15)
 
 ___
 
@@ -319,7 +319,7 @@ XyLight.minMirek
 
 #### Defined in
 
-[src/structures/MirekLight.ts:16](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/MirekLight.ts#L16)
+[src/structures/MirekLight.ts:16](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/MirekLight.ts#L16)
 
 ___
 
@@ -337,7 +337,7 @@ XyLight.mirek
 
 #### Defined in
 
-[src/structures/MirekLight.ts:12](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/MirekLight.ts#L12)
+[src/structures/MirekLight.ts:12](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/MirekLight.ts#L12)
 
 ___
 
@@ -355,7 +355,7 @@ XyLight.mode
 
 #### Defined in
 
-[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L61)
+[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L61)
 
 ___
 
@@ -373,7 +373,7 @@ XyLight.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L13)
 
 ___
 
@@ -391,7 +391,7 @@ XyLight.xy
 
 #### Defined in
 
-[src/structures/XyLight.ts:14](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L14)
+[src/structures/XyLight.ts:14](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L14)
 
 ___
 
@@ -405,7 +405,7 @@ ___
 
 #### Defined in
 
-[src/structures/XysLight.ts:13](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XysLight.ts#L13)
+[src/structures/XysLight.ts:13](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XysLight.ts#L13)
 
 ## Methods
 
@@ -423,7 +423,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L73)
 
 ___
 
@@ -447,7 +447,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L69)
 
 ___
 
@@ -471,7 +471,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L83)
 
 ___
 
@@ -495,7 +495,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L77)
 
 ___
 
@@ -520,7 +520,7 @@ ___
 
 #### Defined in
 
-[src/structures/XysLight.ts:21](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XysLight.ts#L21)
+[src/structures/XysLight.ts:21](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XysLight.ts#L21)
 
 ___
 
@@ -544,7 +544,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L102)
+[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L102)
 
 ___
 
@@ -574,7 +574,7 @@ this is NarrowLight<T\>
 
 #### Defined in
 
-[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L65)
+[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L65)
 
 ___
 
@@ -592,7 +592,7 @@ this is DimmableLight \| MirekLight \| XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L74)
+[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L74)
 
 ___
 
@@ -610,7 +610,7 @@ this is MirekLight \| XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L78)
+[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L78)
 
 ___
 
@@ -628,7 +628,7 @@ this is XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L82)
+[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L82)
 
 ___
 
@@ -646,7 +646,7 @@ this is XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L86)
+[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L86)
 
 ___
 
@@ -664,7 +664,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L57)
+[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L57)
 
 ___
 
@@ -694,7 +694,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Resource.ts#L65)
 
 ___
 
@@ -718,7 +718,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L94)
+[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L94)
 
 ___
 
@@ -742,7 +742,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L90)
+[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L90)
 
 ___
 
@@ -767,7 +767,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:19](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/DimmableLight.ts#L19)
+[src/structures/DimmableLight.ts:19](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/DimmableLight.ts#L19)
 
 ___
 
@@ -792,7 +792,7 @@ ___
 
 #### Defined in
 
-[src/structures/MirekLight.ts:24](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/MirekLight.ts#L24)
+[src/structures/MirekLight.ts:24](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/MirekLight.ts#L24)
 
 ___
 
@@ -816,7 +816,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/NamedResource.ts#L17)
 
 ___
 
@@ -841,7 +841,7 @@ ___
 
 #### Defined in
 
-[src/structures/XyLight.ts:42](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L42)
+[src/structures/XyLight.ts:42](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L42)
 
 ___
 
@@ -862,7 +862,7 @@ ___
 
 #### Defined in
 
-[src/structures/XysLight.ts:17](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XysLight.ts#L17)
+[src/structures/XysLight.ts:17](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XysLight.ts#L17)
 
 ___
 
@@ -886,7 +886,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L106)
+[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L106)
 
 ___
 
@@ -910,7 +910,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/Light.ts#L98)
+[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/Light.ts#L98)
 
 ___
 
@@ -934,7 +934,7 @@ ___
 
 #### Defined in
 
-[src/structures/XyLight.ts:34](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L34)
+[src/structures/XyLight.ts:34](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L34)
 
 ___
 
@@ -958,4 +958,4 @@ ___
 
 #### Defined in
 
-[src/structures/XyLight.ts:38](https://github.com/S222em/hue.ts/blob/326aedd/src/structures/XyLight.ts#L38)
+[src/structures/XyLight.ts:38](https://github.com/S222em/hue.ts/blob/aaadaef/src/structures/XyLight.ts#L38)

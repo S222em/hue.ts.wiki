@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/connections/Rest.ts:30](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L30)
+[src/connections/Rest.ts:30](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L30)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/connections/Rest.ts:26](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L26)
+[src/connections/Rest.ts:26](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L26)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:27](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L27)
+[src/connections/Rest.ts:27](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L27)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:28](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L28)
+[src/connections/Rest.ts:28](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L28)
 
 ## Methods
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:105](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L105)
+[src/connections/Rest.ts:105](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L105)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:61](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L61)
+[src/connections/Rest.ts:61](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L61)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:109](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L109)
+[src/connections/Rest.ts:109](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L109)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:57](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L57)
+[src/connections/Rest.ts:57](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L57)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:45](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L45)
+[src/connections/Rest.ts:45](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L45)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:53](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L53)
+[src/connections/Rest.ts:53](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L53)
 
 ___
 
@@ -210,4 +210,4 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:49](https://github.com/S222em/hue.ts/blob/326aedd/src/connections/Rest.ts#L49)
+[src/connections/Rest.ts:49](https://github.com/S222em/hue.ts/blob/aaadaef/src/connections/Rest.ts#L49)

@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[src/api/room/put.ts:6](https://github.com/S222em/hue.ts/blob/326aedd/src/api/room/put.ts#L6)
+[src/api/room/put.ts:6](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/room/put.ts#L6)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[src/api/room/put.ts:7](https://github.com/S222em/hue.ts/blob/326aedd/src/api/room/put.ts#L7)
+[src/api/room/put.ts:7](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/room/put.ts#L7)
 
 ___
 
@@ -43,4 +43,4 @@ ___
 
 #### Defined in
 
-[src/api/room/put.ts:5](https://github.com/S222em/hue.ts/blob/326aedd/src/api/room/put.ts#L5)
+[src/api/room/put.ts:5](https://github.com/S222em/hue.ts/blob/aaadaef/src/api/room/put.ts#L5)

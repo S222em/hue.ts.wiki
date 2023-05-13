@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/bridge/Bridge.ts:36](https://github.com/S222em/hue.ts/blob/326aedd/src/bridge/Bridge.ts#L36)
+[src/bridge/Bridge.ts:36](https://github.com/S222em/hue.ts/blob/aaadaef/src/bridge/Bridge.ts#L36)
