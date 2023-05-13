@@ -1,10 +1,8 @@
 # Class: Device
 
-Represents a Hue device
-
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<`ApiDevice`\>
+- [`NamedResource`](../wiki/NamedResource)<[`Device`](../wiki/ApiResourceType#device)\>
 
   ↳ **`Device`**
 
@@ -18,40 +16,45 @@ Represents a Hue device
 
 - [bridge](../wiki/Device#bridge)
 - [data](../wiki/Device#data)
-- [product](../wiki/Device#product)
 - [type](../wiki/Device#type)
 
 ### Accessors
 
-- [addedAt](../wiki/Device#addedat)
+- [certified](../wiki/Device#certified)
+- [hardwarePlatformType](../wiki/Device#hardwareplatformtype)
 - [id](../wiki/Device#id)
-- [light](../wiki/Device#light)
-- [lightId](../wiki/Device#lightid)
+- [identifier](../wiki/Device#identifier)
+- [manufacturerName](../wiki/Device#manufacturername)
+- [modelId](../wiki/Device#modelid)
 - [name](../wiki/Device#name)
+- [productName](../wiki/Device#productname)
+- [serviceIdentifiers](../wiki/Device#serviceidentifiers)
+- [services](../wiki/Device#services)
+- [softwareVersion](../wiki/Device#softwareversion)
 
 ### Methods
 
 - [\_clone](../wiki/Device#_clone)
-- [\_edit](../wiki/Device#_edit)
 - [\_patch](../wiki/Device#_patch)
+- [\_put](../wiki/Device#_put)
 - [\_update](../wiki/Device#_update)
 - [edit](../wiki/Device#edit)
-- [fetch](../wiki/Device#fetch)
-- [isLight](../wiki/Device#islight)
+- [identify](../wiki/Device#identify)
+- [isType](../wiki/Device#istype)
 - [setName](../wiki/Device#setname)
-- [transform](../wiki/Device#transform)
 
 ## Constructors
 
 ### constructor
 
-• **new Device**(`bridge`)
+• **new Device**(`bridge`, `data`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
+| `data` | [`ApiDeviceGet`](../wiki/ApiDeviceGet) & { `metadata`: { `name`: `string`  }  } |
 
 #### Inherited from
 
@@ -59,7 +62,7 @@ Represents a Hue device
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -67,23 +70,19 @@ Represents a Hue device
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
 
-The bridge this Base belongs to
-
 #### Inherited from
 
 [NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L48)
 
 ___
 
 ### data
 
-• **data**: `ApiDevice`
-
-Raw data received from the API
+• **data**: [`ApiDeviceGet`](../wiki/ApiDeviceGet) & { `metadata`: { `name`: `string`  }  }
 
 #### Inherited from
 
@@ -91,19 +90,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
-
-___
-
-### product
-
-• `Readonly` **product**: [`Product`](../wiki/Product)
-
-Device specifications e.g. manufacturer
-
-#### Defined in
-
-[src/structures/Device.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L16)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -111,39 +98,47 @@ ___
 
 • **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Device`
 
-The type of this resource
-
 #### Overrides
 
 [NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
 
 #### Defined in
 
-[src/structures/Device.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L12)
+[src/structures/Device.ts:11](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L11)
 
 ## Accessors
 
-### addedAt
+### certified
 
-• `get` **addedAt**(): `Date`
-
-Date the device was added to the hue bridge
+• `get` **certified**(): `boolean`
 
 #### Returns
 
-`Date`
+`boolean`
 
 #### Defined in
 
-[src/structures/Device.ts:35](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L35)
+[src/structures/Device.ts:25](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L25)
+
+___
+
+### hardwarePlatformType
+
+• `get` **hardwarePlatformType**(): `undefined` \| `string`
+
+#### Returns
+
+`undefined` \| `string`
+
+#### Defined in
+
+[src/structures/Device.ts:33](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L33)
 
 ___
 
 ### id
 
 • `get` **id**(): `string`
-
-The ID of this resource
 
 #### Returns
 
@@ -155,31 +150,31 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L52)
 
 ___
 
-### light
+### identifier
 
-• `get` **light**(): [`Light`](../wiki/Light)
-
-Connected light if any
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
 #### Returns
 
-[`Light`](../wiki/Light)
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Inherited from
+
+NamedResource.identifier
 
 #### Defined in
 
-[src/structures/Device.ts:21](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L21)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L56)
 
 ___
 
-### lightId
+### manufacturerName
 
-• `get` **lightId**(): `string`
-
-Connected light ID if any
+• `get` **manufacturerName**(): `string`
 
 #### Returns
 
@@ -187,15 +182,27 @@ Connected light ID if any
 
 #### Defined in
 
-[src/structures/Device.ts:28](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L28)
+[src/structures/Device.ts:17](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L17)
+
+___
+
+### modelId
+
+• `get` **modelId**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[src/structures/Device.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L13)
 
 ___
 
 ### name
 
 • `get` **name**(): `string`
-
-The name of this resource
 
 #### Returns
 
@@ -207,17 +214,69 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L13)
+
+___
+
+### productName
+
+• `get` **productName**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[src/structures/Device.ts:21](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L21)
+
+___
+
+### serviceIdentifiers
+
+• `get` **serviceIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+
+#### Returns
+
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+
+#### Defined in
+
+[src/structures/Device.ts:41](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L41)
+
+___
+
+### services
+
+• `get` **services**(): [`NarrowResource`](../wiki/Exports#narrowresource)[]
+
+#### Returns
+
+[`NarrowResource`](../wiki/Exports#narrowresource)[]
+
+#### Defined in
+
+[src/structures/Device.ts:37](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L37)
+
+___
+
+### softwareVersion
+
+• `get` **softwareVersion**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[src/structures/Device.ts:29](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L29)
 
 ## Methods
 
 ### \_clone
 
 ▸ **_clone**(): [`Device`](../wiki/Device)
-
-Clones this Base
-
-**`internal`**
 
 #### Returns
 
@@ -229,35 +288,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
-
-___
-
-### \_edit
-
-▸ `Protected` **_edit**(`data`): `Promise`<`void`\>
-
-Edits this device with raw API data structure
-
-**`internal`**
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `ApiDevice` |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Overrides
-
-[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit)
-
-#### Defined in
-
-[src/structures/Device.ts:68](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L68)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L73)
 
 ___
 
@@ -265,15 +296,11 @@ ___
 
 ▸ **_patch**(`data`): `void`
 
-Patches this Base with new data received from the API
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `ApiDevice` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiDeviceGet`](../wiki/ApiDeviceGet)\> |
 
 #### Returns
 
@@ -285,7 +312,31 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L69)
+
+___
+
+### \_put
+
+▸ `Protected` **_put**(`data`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data` | [`ApiDevicePut`](../wiki/ApiDevicePut) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
+
+#### Defined in
+
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L83)
 
 ___
 
@@ -293,15 +344,11 @@ ___
 
 ▸ **_update**(`data`): [`Device`](../wiki/Device)
 
-Clones and patches this Base
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `any` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiDeviceGet`](../wiki/ApiDeviceGet)\> |
 
 #### Returns
 
@@ -313,7 +360,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L77)
 
 ___
 
@@ -321,13 +368,11 @@ ___
 
 ▸ **edit**(`options`): `Promise`<`void`\>
 
-Edits this device with new data e.g. new name
-
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`DeviceOptions`](../wiki/DeviceOptions) |
+| `options` | [`DeviceEditOptions`](../wiki/DeviceEditOptions) |
 
 #### Returns
 
@@ -339,51 +384,57 @@ Edits this device with new data e.g. new name
 
 #### Defined in
 
-[src/structures/Device.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L43)
+[src/structures/Device.ts:49](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L49)
 
 ___
 
-### fetch
+### identify
 
-▸ **fetch**(): `Promise`<[`Device`](../wiki/Device)\>
-
-Fetch this device from the bridge
+▸ **identify**(): `Promise`<`void`\>
 
 #### Returns
 
-`Promise`<[`Device`](../wiki/Device)\>
-
-#### Overrides
-
-[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch)
+`Promise`<`void`\>
 
 #### Defined in
 
-[src/structures/Device.ts:50](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L50)
+[src/structures/Device.ts:45](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Device.ts#L45)
 
 ___
 
-### isLight
+### isType
 
-▸ **isLight**(): this is Device & Object
+▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
 
-Whether this device is connected to a light
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `T` |
 
 #### Returns
 
-this is Device & Object
+this is NarrowResource<T\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[isType](../wiki/NamedResource#istype)
 
 #### Defined in
 
-[src/structures/Device.ts:58](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L58)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L65)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
-
-Edits the name of this resource
 
 #### Parameters
 
@@ -401,24 +452,4 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
-
-___
-
-### transform
-
-▸ `Static` **transform**(`options`): `ApiDevice`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`DeviceOptions`](../wiki/DeviceOptions) |
-
-#### Returns
-
-`ApiDevice`
-
-#### Defined in
-
-[src/structures/Device.ts:72](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Device.ts#L72)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L17)

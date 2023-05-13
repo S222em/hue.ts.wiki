@@ -1,7 +1,5 @@
 # Class: Bridge
 
-Represents a Hue bridge
-
 ## Hierarchy
 
 - `EventEmitter`
@@ -16,25 +14,23 @@ Represents a Hue bridge
 
 ### Properties
 
-- [actions](../wiki/Bridge#actions)
-- [devices](../wiki/Bridge#devices)
 - [emit](../wiki/Bridge#emit)
-- [groupedLights](../wiki/Bridge#groupedlights)
-- [lights](../wiki/Bridge#lights)
 - [off](../wiki/Bridge#off)
 - [on](../wiki/Bridge#on)
 - [once](../wiki/Bridge#once)
 - [options](../wiki/Bridge#options)
 - [removeAllListeners](../wiki/Bridge#removealllisteners)
+- [resources](../wiki/Bridge#resources)
 - [rest](../wiki/Bridge#rest)
-- [rooms](../wiki/Bridge#rooms)
-- [scenes](../wiki/Bridge#scenes)
-- [socket](../wiki/Bridge#socket)
-- [zones](../wiki/Bridge#zones)
+- [sse](../wiki/Bridge#sse)
 - [captureRejectionSymbol](../wiki/Bridge#capturerejectionsymbol)
 - [captureRejections](../wiki/Bridge#capturerejections)
 - [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners)
 - [errorMonitor](../wiki/Bridge#errormonitor)
+
+### Accessors
+
+- [\_url](../wiki/Bridge#_url)
 
 ### Methods
 
@@ -61,325 +57,209 @@ Represents a Hue bridge
 
 • **new Bridge**(`options`)
 
-**`example`**
-const bridge = new Bridge({
-  ip: 'some-ip',
-  applicationKey: 'some-key'
-});
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options` | [`BridgeOptions`](../wiki/BridgeOptions) | Options for the bridge |
-
-#### Overrides
-
-EventEmitter.constructor
+| Name | Type |
+| :------ | :------ |
+| `options` | [`BridgeOptions`](../wiki/BridgeOptions) |
 
 #### Defined in
 
-[src/bridge/Bridge.ts:124](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L124)
+[src/bridge/Bridge.ts:53](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L53)
 
 ## Properties
 
-### actions
-
-• **actions**: `ActionManager`
-
-Actions to execute when bridge#events receives an event
-
-**`internal`**
-
-#### Defined in
-
-[src/bridge/Bridge.ts:108](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L108)
-
-___
-
-### devices
-
-• **devices**: [`DeviceManager`](../wiki/DeviceManager)
-
-All devices that belong to this bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:83](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L83)
-
-___
-
 ### emit
 
-• **emit**: <K\>(`event`: `K`, ...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `boolean`
+• **emit**: <T\>(`event`: `T`, ...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `boolean`
 
 #### Type declaration
 
-▸ <`K`\>(`event`, ...`args`): `boolean`
+▸ <`T`\>(`event`, `...args`): `boolean`
 
 ##### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | `K` |
-| `...args` | [`BridgeEvents`](../wiki/BridgeEvents)[`K`] |
+| `event` | `T` |
+| `...args` | [`BridgeEvents`](../wiki/BridgeEvents)[`T`] |
 
 ##### Returns
 
 `boolean`
 
-#### Overrides
-
-EventEmitter.emit
-
 #### Defined in
 
-[src/bridge/Bridge.ts:111](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L111)
-
-___
-
-### groupedLights
-
-• **groupedLights**: [`GroupedLightManager`](../wiki/GroupedLightManager)
-
-All grouped lights that belong to this bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:91](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L91)
-
-___
-
-### lights
-
-• **lights**: [`LightManager`](../wiki/LightManager)
-
-All lights that belong to this bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:87](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L87)
+[src/bridge/Bridge.ts:42](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L42)
 
 ___
 
 ### off
 
-• **off**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+• **off**: <T\>(`event`: `T`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any`) => [`Bridge`](../wiki/Bridge)
 
 #### Type declaration
 
-▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+▸ <`T`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
 
 ##### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | `K` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+| `event` | `T` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
 
 ##### Returns
 
 [`Bridge`](../wiki/Bridge)
 
-#### Overrides
-
-EventEmitter.off
-
 #### Defined in
 
-[src/bridge/Bridge.ts:112](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L112)
+[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L43)
 
 ___
 
 ### on
 
-• **on**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+• **on**: <T\>(`event`: `T`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any`) => [`Bridge`](../wiki/Bridge)
 
 #### Type declaration
 
-▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+▸ <`T`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
 
 ##### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | `K` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+| `event` | `T` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
 
 ##### Returns
 
 [`Bridge`](../wiki/Bridge)
 
-#### Overrides
-
-EventEmitter.on
-
 #### Defined in
 
-[src/bridge/Bridge.ts:109](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L109)
+[src/bridge/Bridge.ts:40](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L40)
 
 ___
 
 ### once
 
-• **once**: <K\>(`event`: `K`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any`) => [`Bridge`](../wiki/Bridge)
+• **once**: <T\>(`event`: `T`, `listener`: (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any`) => [`Bridge`](../wiki/Bridge)
 
 #### Type declaration
 
-▸ <`K`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
+▸ <`T`\>(`event`, `listener`): [`Bridge`](../wiki/Bridge)
 
 ##### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | `K` |
-| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`K`]) => `any` |
+| `event` | `T` |
+| `listener` | (...`args`: [`BridgeEvents`](../wiki/BridgeEvents)[`T`]) => `any` |
 
 ##### Returns
 
 [`Bridge`](../wiki/Bridge)
 
-#### Overrides
-
-EventEmitter.once
-
 #### Defined in
 
-[src/bridge/Bridge.ts:110](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L110)
+[src/bridge/Bridge.ts:41](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L41)
 
 ___
 
 ### options
 
-• **options**: [`BridgeOptions`](../wiki/BridgeOptions)
-
-The options this bridge was instantiated with
+• `Readonly` **options**: [`BridgeOptions`](../wiki/BridgeOptions)
 
 #### Defined in
 
-[src/bridge/Bridge.ts:69](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L69)
+[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L48)
 
 ___
 
 ### removeAllListeners
 
-• **removeAllListeners**: <K\>(`event?`: `K`) => [`Bridge`](../wiki/Bridge)
+• **removeAllListeners**: <T\>(`event?`: `T`) => [`Bridge`](../wiki/Bridge)
 
 #### Type declaration
 
-▸ <`K`\>(`event?`): [`Bridge`](../wiki/Bridge)
+▸ <`T`\>(`event?`): [`Bridge`](../wiki/Bridge)
 
 ##### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `K` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
+| `T` | extends keyof [`BridgeEvents`](../wiki/BridgeEvents) |
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event?` | `K` |
+| `event?` | `T` |
 
 ##### Returns
 
 [`Bridge`](../wiki/Bridge)
 
-#### Overrides
+#### Defined in
 
-EventEmitter.removeAllListeners
+[src/bridge/Bridge.ts:44](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L44)
+
+___
+
+### resources
+
+• `Readonly` **resources**: [`ResourceManager`](../wiki/ResourceManager)
 
 #### Defined in
 
-[src/bridge/Bridge.ts:113](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L113)
+[src/bridge/Bridge.ts:51](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L51)
 
 ___
 
 ### rest
 
-• **rest**: [`REST`](../wiki/REST)
-
-Manager for requests to the bridge
-
-**`internal`**
+• `Readonly` **rest**: [`Rest`](../wiki/Rest)
 
 #### Defined in
 
-[src/bridge/Bridge.ts:74](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L74)
+[src/bridge/Bridge.ts:49](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L49)
 
 ___
 
-### rooms
+### sse
 
-• **rooms**: [`RoomManager`](../wiki/RoomManager)
-
-All rooms that belong to this bridge
+• `Readonly` **sse**: [`Sse`](../wiki/Sse)
 
 #### Defined in
 
-[src/bridge/Bridge.ts:95](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L95)
-
-___
-
-### scenes
-
-• **scenes**: [`SceneManager`](../wiki/SceneManager)
-
-All scenes that belong to this bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:103](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L103)
-
-___
-
-### socket
-
-• **socket**: `SSE`
-
-Event source for updates from the bridge
-
-**`internal`**
-
-#### Defined in
-
-[src/bridge/Bridge.ts:79](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L79)
-
-___
-
-### zones
-
-• **zones**: [`ZoneManager`](../wiki/ZoneManager)
-
-All zones that belong to this bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:99](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L99)
+[src/bridge/Bridge.ts:50](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L50)
 
 ___
 
@@ -387,13 +267,17 @@ ___
 
 ▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/Bridge#capturerejectionsymbol)
 
-#### Inherited from
+Value: `Symbol.for('nodejs.rejection')`
 
-EventEmitter.captureRejectionSymbol
+See how to write a custom `rejection handler`.
+
+**`Since`**
+
+v13.4.0, v12.16.0
 
 #### Defined in
 
-node_modules/@types/node/events.d.ts:301
+node_modules/@types/node/events.d.ts:326
 
 ___
 
@@ -401,15 +285,17 @@ ___
 
 ▪ `Static` **captureRejections**: `boolean`
 
-Sets or gets the default captureRejection value for all emitters.
+Value: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Boolean_type)
 
-#### Inherited from
+Change the default `captureRejections` option on all new `EventEmitter` objects.
 
-EventEmitter.captureRejections
+**`Since`**
+
+v13.4.0, v12.16.0
 
 #### Defined in
 
-node_modules/@types/node/events.d.ts:306
+node_modules/@types/node/events.d.ts:333
 
 ___
 
@@ -417,13 +303,47 @@ ___
 
 ▪ `Static` **defaultMaxListeners**: `number`
 
-#### Inherited from
+By default, a maximum of `10` listeners can be registered for any single
+event. This limit can be changed for individual `EventEmitter` instances
+using the `emitter.setMaxListeners(n)` method. To change the default
+for _all_`EventEmitter` instances, the `events.defaultMaxListeners`property can be used. If this value is not a positive number, a `RangeError`is thrown.
 
-EventEmitter.defaultMaxListeners
+Take caution when setting the `events.defaultMaxListeners` because the
+change affects _all_`EventEmitter` instances, including those created before
+the change is made. However, calling `emitter.setMaxListeners(n)` still has
+precedence over `events.defaultMaxListeners`.
+
+This is not a hard limit. The `EventEmitter` instance will allow
+more listeners to be added but will output a trace warning to stderr indicating
+that a "possible EventEmitter memory leak" has been detected. For any single`EventEmitter`, the `emitter.getMaxListeners()` and `emitter.setMaxListeners()`methods can be used to
+temporarily avoid this warning:
+
+```js
+import { EventEmitter } from 'node:events';
+const emitter = new EventEmitter();
+emitter.setMaxListeners(emitter.getMaxListeners() + 1);
+emitter.once('event', () => {
+  // do stuff
+  emitter.setMaxListeners(Math.max(emitter.getMaxListeners() - 1, 0));
+});
+```
+
+The `--trace-warnings` command-line flag can be used to display the
+stack trace for such warnings.
+
+The emitted warning can be inspected with `process.on('warning')` and will
+have the additional `emitter`, `type`, and `count` properties, referring to
+the event emitter instance, the event's name and the number of attached
+listeners, respectively.
+Its `name` property is set to `'MaxListenersExceededWarning'`.
+
+**`Since`**
+
+v0.11.2
 
 #### Defined in
 
-node_modules/@types/node/events.d.ts:307
+node_modules/@types/node/events.d.ts:370
 
 ___
 
@@ -431,21 +351,32 @@ ___
 
 ▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/Bridge#errormonitor)
 
-This symbol shall be used to install a listener for only monitoring `'error'`
-events. Listeners installed using this symbol are called before the regular
-`'error'` listeners are called.
+This symbol shall be used to install a listener for only monitoring `'error'`events. Listeners installed using this symbol are called before the regular`'error'` listeners are called.
 
-Installing a listener using this symbol does not change the behavior once an
-`'error'` event is emitted, therefore the process will still crash if no
+Installing a listener using this symbol does not change the behavior once an`'error'` event is emitted. Therefore, the process will still crash if no
 regular `'error'` listener is installed.
 
-#### Inherited from
+**`Since`**
 
-EventEmitter.errorMonitor
+v13.6.0, v12.17.0
 
 #### Defined in
 
-node_modules/@types/node/events.d.ts:300
+node_modules/@types/node/events.d.ts:319
+
+## Accessors
+
+### \_url
+
+• `get` **_url**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[src/bridge/Bridge.ts:58](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L58)
 
 ## Methods
 
@@ -455,7 +386,9 @@ node_modules/@types/node/events.d.ts:300
 
 Alias for `emitter.on(eventName, listener)`.
 
-**`since`** v0.1.26
+**`Since`**
+
+v0.1.26
 
 #### Parameters
 
@@ -468,13 +401,9 @@ Alias for `emitter.on(eventName, listener)`.
 
 [`Bridge`](../wiki/Bridge)
 
-#### Inherited from
-
-EventEmitter.addListener
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:327
+node_modules/@types/node/events.d.ts:390
 
 ___
 
@@ -482,15 +411,13 @@ ___
 
 ▸ **connect**(): `Promise`<`void`\>
 
-Initiates a connection with the bridge and fetches all resources
-
 #### Returns
 
 `Promise`<`void`\>
 
 #### Defined in
 
-[src/bridge/Bridge.ts:134](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L134)
+[src/bridge/Bridge.ts:63](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L63)
 
 ___
 
@@ -502,7 +429,8 @@ Returns an array listing the events for which the emitter has registered
 listeners. The values in the array are strings or `Symbol`s.
 
 ```js
-const EventEmitter = require('events');
+import { EventEmitter } from 'node:events';
+
 const myEE = new EventEmitter();
 myEE.on('foo', () => {});
 myEE.on('bar', () => {});
@@ -514,19 +442,17 @@ console.log(myEE.eventNames());
 // Prints: [ 'foo', 'bar', Symbol(symbol) ]
 ```
 
-**`since`** v6.0.0
+**`Since`**
+
+v6.0.0
 
 #### Returns
 
 (`string` \| `symbol`)[]
 
-#### Inherited from
-
-EventEmitter.eventNames
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:642
+node_modules/@types/node/events.d.ts:715
 
 ___
 
@@ -537,47 +463,46 @@ ___
 Returns the current max listener value for the `EventEmitter` which is either
 set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/Bridge#defaultmaxlisteners).
 
-**`since`** v1.0.0
+**`Since`**
+
+v1.0.0
 
 #### Returns
 
 `number`
 
-#### Inherited from
-
-EventEmitter.getMaxListeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:499
+node_modules/@types/node/events.d.ts:567
 
 ___
 
 ### listenerCount
 
-▸ **listenerCount**(`eventName`): `number`
+▸ **listenerCount**(`eventName`, `listener?`): `number`
 
-Returns the number of listeners listening to the event named `eventName`.
+Returns the number of listeners listening for the event named `eventName`.
+If `listener` is provided, it will return how many times the listener is found
+in the list of the listeners of the event.
 
-**`since`** v3.2.0
+**`Since`**
+
+v3.2.0
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `eventName` | `string` \| `symbol` | The name of the event being listened for |
+| `listener?` | `Function` | The event handler function |
 
 #### Returns
 
 `number`
 
-#### Inherited from
-
-EventEmitter.listenerCount
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:589
+node_modules/@types/node/events.d.ts:661
 
 ___
 
@@ -595,7 +520,9 @@ console.log(util.inspect(server.listeners('connection')));
 // Prints: [ [Function] ]
 ```
 
-**`since`** v0.1.26
+**`Since`**
+
+v0.1.26
 
 #### Parameters
 
@@ -607,13 +534,9 @@ console.log(util.inspect(server.listeners('connection')));
 
 `Function`[]
 
-#### Inherited from
-
-EventEmitter.listeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:512
+node_modules/@types/node/events.d.ts:580
 
 ___
 
@@ -634,7 +557,9 @@ server.prependListener('connection', (stream) => {
 
 Returns a reference to the `EventEmitter`, so that calls can be chained.
 
-**`since`** v6.0.0
+**`Since`**
+
+v6.0.0
 
 #### Parameters
 
@@ -647,13 +572,9 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 [`Bridge`](../wiki/Bridge)
 
-#### Inherited from
-
-EventEmitter.prependListener
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:607
+node_modules/@types/node/events.d.ts:679
 
 ___
 
@@ -661,7 +582,7 @@ ___
 
 ▸ **prependOnceListener**(`eventName`, `listener`): [`Bridge`](../wiki/Bridge)
 
-Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
+Adds a **one-time**`listener` function for the event named `eventName` to the _beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
 
 ```js
@@ -672,7 +593,9 @@ server.prependOnceListener('connection', (stream) => {
 
 Returns a reference to the `EventEmitter`, so that calls can be chained.
 
-**`since`** v6.0.0
+**`Since`**
+
+v6.0.0
 
 #### Parameters
 
@@ -685,13 +608,9 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 [`Bridge`](../wiki/Bridge)
 
-#### Inherited from
-
-EventEmitter.prependOnceListener
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:623
+node_modules/@types/node/events.d.ts:695
 
 ___
 
@@ -703,6 +622,7 @@ Returns a copy of the array of listeners for the event named `eventName`,
 including any wrappers (such as those created by `.once()`).
 
 ```js
+import { EventEmitter } from 'node:events';
 const emitter = new EventEmitter();
 emitter.once('log', () => console.log('log once'));
 
@@ -726,7 +646,9 @@ newListeners[0]();
 emitter.emit('log');
 ```
 
-**`since`** v9.4.0
+**`Since`**
+
+v9.4.0
 
 #### Parameters
 
@@ -738,13 +660,9 @@ emitter.emit('log');
 
 `Function`[]
 
-#### Inherited from
-
-EventEmitter.rawListeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:542
+node_modules/@types/node/events.d.ts:611
 
 ___
 
@@ -769,10 +687,12 @@ listener array for the specified `eventName`, then `removeListener()` must be
 called multiple times to remove each instance.
 
 Once an event is emitted, all listeners attached to it at the
-time of emitting are called in order. This implies that any`removeListener()` or `removeAllListeners()` calls _after_ emitting and_before_ the last listener finishes execution will
-not remove them from`emit()` in progress. Subsequent events behave as expected.
+time of emitting are called in order. This implies that any`removeListener()` or `removeAllListeners()` calls _after_ emitting and _before_ the last listener finishes execution
+will not remove them from`emit()` in progress. Subsequent events behave as expected.
 
 ```js
+import { EventEmitter } from 'node:events';
+class MyEmitter extends EventEmitter {}
 const myEmitter = new MyEmitter();
 
 const callbackA = () => {
@@ -813,6 +733,7 @@ event (as in the example below), `removeListener()` will remove the most
 recently added instance. In the example the `once('ping')`listener is removed:
 
 ```js
+import { EventEmitter } from 'node:events';
 const ee = new EventEmitter();
 
 function pong() {
@@ -829,7 +750,9 @@ ee.emit('ping');
 
 Returns a reference to the `EventEmitter`, so that calls can be chained.
 
-**`since`** v0.1.26
+**`Since`**
+
+v0.1.26
 
 #### Parameters
 
@@ -842,13 +765,9 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 [`Bridge`](../wiki/Bridge)
 
-#### Inherited from
-
-EventEmitter.removeListener
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:467
+node_modules/@types/node/events.d.ts:535
 
 ___
 
@@ -863,7 +782,9 @@ modified for this specific `EventEmitter` instance. The value can be set to`Infi
 
 Returns a reference to the `EventEmitter`, so that calls can be chained.
 
-**`since`** v0.3.5
+**`Since`**
+
+v0.3.5
 
 #### Parameters
 
@@ -875,13 +796,9 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 [`Bridge`](../wiki/Bridge)
 
-#### Inherited from
-
-EventEmitter.setMaxListeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:493
+node_modules/@types/node/events.d.ts:561
 
 ___
 
@@ -898,42 +815,40 @@ For `EventTarget`s this is the only way to get the event listeners for the
 event target. This is useful for debugging and diagnostic purposes.
 
 ```js
-const { getEventListeners, EventEmitter } = require('events');
+import { getEventListeners, EventEmitter } from 'node:events';
 
 {
   const ee = new EventEmitter();
   const listener = () => console.log('Events are fun');
   ee.on('foo', listener);
-  getEventListeners(ee, 'foo'); // [listener]
+  console.log(getEventListeners(ee, 'foo')); // [ [Function: listener] ]
 }
 {
   const et = new EventTarget();
   const listener = () => console.log('Events are fun');
   et.addEventListener('foo', listener);
-  getEventListeners(et, 'foo'); // [listener]
+  console.log(getEventListeners(et, 'foo')); // [ [Function: listener] ]
 }
 ```
 
-**`since`** v15.2.0, v14.17.0
+**`Since`**
+
+v15.2.0, v14.17.0
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `emitter` | `EventEmitter` \| `DOMEventTarget` |
+| `emitter` | `EventEmitter` \| `_DOMEventTarget` |
 | `name` | `string` \| `symbol` |
 
 #### Returns
 
 `Function`[]
 
-#### Inherited from
-
-EventEmitter.getEventListeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:270
+node_modules/@types/node/events.d.ts:296
 
 ___
 
@@ -944,7 +859,8 @@ ___
 A class method that returns the number of listeners for the given `eventName`registered on the given `emitter`.
 
 ```js
-const { EventEmitter, listenerCount } = require('events');
+import { EventEmitter, listenerCount } from 'node:events';
+
 const myEmitter = new EventEmitter();
 myEmitter.on('event', () => {});
 myEmitter.on('event', () => {});
@@ -952,9 +868,13 @@ console.log(listenerCount(myEmitter, 'event'));
 // Prints: 2
 ```
 
-**`since`** v0.9.12
+**`Since`**
 
-**`deprecated`** Since v3.2.0 - Use `listenerCount` instead.
+v0.9.12
+
+**`Deprecated`**
+
+Since v3.2.0 - Use `listenerCount` instead.
 
 #### Parameters
 
@@ -967,13 +887,9 @@ console.log(listenerCount(myEmitter, 'event'));
 
 `number`
 
-#### Inherited from
-
-EventEmitter.listenerCount
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:242
+node_modules/@types/node/events.d.ts:268
 
 ___
 
@@ -982,25 +898,24 @@ ___
 ▸ `Static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterableIterator`<`any`\>
 
 ```js
-const { on, EventEmitter } = require('events');
+import { on, EventEmitter } from 'node:events';
+import process from 'node:process';
 
-(async () => {
-  const ee = new EventEmitter();
+const ee = new EventEmitter();
 
-  // Emit later on
-  process.nextTick(() => {
-    ee.emit('foo', 'bar');
-    ee.emit('foo', 42);
-  });
+// Emit later on
+process.nextTick(() => {
+  ee.emit('foo', 'bar');
+  ee.emit('foo', 42);
+});
 
-  for await (const event of on(ee, 'foo')) {
-    // The execution of this inner block is synchronous and it
-    // processes one event at a time (even with await). Do not use
-    // if concurrent execution is required.
-    console.log(event); // prints ['bar'] [42]
-  }
-  // Unreachable here
-})();
+for await (const event of on(ee, 'foo')) {
+  // The execution of this inner block is synchronous and it
+  // processes one event at a time (even with await). Do not use
+  // if concurrent execution is required.
+  console.log(event); // prints ['bar'] [42]
+}
+// Unreachable here
 ```
 
 Returns an `AsyncIterator` that iterates `eventName` events. It will throw
@@ -1011,7 +926,9 @@ composed of the emitted event arguments.
 An `AbortSignal` can be used to cancel waiting on events:
 
 ```js
-const { on, EventEmitter } = require('events');
+import { on, EventEmitter } from 'node:events';
+import process from 'node:process';
+
 const ac = new AbortController();
 
 (async () => {
@@ -1035,7 +952,9 @@ const ac = new AbortController();
 process.nextTick(() => ac.abort());
 ```
 
-**`since`** v13.6.0, v12.16.0
+**`Since`**
+
+v13.6.0, v12.16.0
 
 #### Parameters
 
@@ -1051,13 +970,9 @@ process.nextTick(() => ac.abort());
 
 that iterates `eventName` events emitted by the `emitter`
 
-#### Inherited from
-
-EventEmitter.on
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:221
+node_modules/@types/node/events.d.ts:250
 
 ___
 
@@ -1074,31 +989,28 @@ This method is intentionally generic and works with the web platform [EventTarge
 semantics and does not listen to the `'error'` event.
 
 ```js
-const { once, EventEmitter } = require('events');
+import { once, EventEmitter } from 'node:events';
+import process from 'node:process';
 
-async function run() {
-  const ee = new EventEmitter();
+const ee = new EventEmitter();
 
-  process.nextTick(() => {
-    ee.emit('myevent', 42);
-  });
+process.nextTick(() => {
+  ee.emit('myevent', 42);
+});
 
-  const [value] = await once(ee, 'myevent');
-  console.log(value);
+const [value] = await once(ee, 'myevent');
+console.log(value);
 
-  const err = new Error('kaboom');
-  process.nextTick(() => {
-    ee.emit('error', err);
-  });
+const err = new Error('kaboom');
+process.nextTick(() => {
+  ee.emit('error', err);
+});
 
-  try {
-    await once(ee, 'myevent');
-  } catch (err) {
-    console.log('error happened', err);
-  }
+try {
+  await once(ee, 'myevent');
+} catch (err) {
+  console.error('error happened', err);
 }
-
-run();
 ```
 
 The special handling of the `'error'` event is only used when `events.once()`is used to wait for another event. If `events.once()` is used to wait for the
@@ -1106,13 +1018,13 @@ The special handling of the `'error'` event is only used when `events.once()`is 
 special handling:
 
 ```js
-const { EventEmitter, once } = require('events');
+import { EventEmitter, once } from 'node:events';
 
 const ee = new EventEmitter();
 
 once(ee, 'error')
   .then(([err]) => console.log('ok', err.message))
-  .catch((err) => console.log('error', err.message));
+  .catch((err) => console.error('error', err.message));
 
 ee.emit('error', new Error('boom'));
 
@@ -1122,7 +1034,7 @@ ee.emit('error', new Error('boom'));
 An `AbortSignal` can be used to cancel waiting for the event:
 
 ```js
-const { EventEmitter, once } = require('events');
+import { EventEmitter, once } from 'node:events';
 
 const ee = new EventEmitter();
 const ac = new AbortController();
@@ -1145,13 +1057,15 @@ ac.abort(); // Abort waiting for the event
 ee.emit('foo'); // Prints: Waiting for the event was canceled!
 ```
 
-**`since`** v11.13.0, v10.16.0
+**`Since`**
+
+v11.13.0, v10.16.0
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `emitter` | `NodeEventTarget` |
+| `emitter` | `_NodeEventTarget` |
 | `eventName` | `string` \| `symbol` |
 | `options?` | `StaticEventEmitterOptions` |
 
@@ -1159,13 +1073,9 @@ ee.emit('foo'); // Prints: Waiting for the event was canceled!
 
 `Promise`<`any`[]\>
 
-#### Inherited from
-
-EventEmitter.once
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:157
+node_modules/@types/node/events.d.ts:189
 
 ▸ `Static` **once**(`emitter`, `eventName`, `options?`): `Promise`<`any`[]\>
 
@@ -1173,7 +1083,7 @@ node_modules/@types/node/events.d.ts:157
 
 | Name | Type |
 | :------ | :------ |
-| `emitter` | `DOMEventTarget` |
+| `emitter` | `_DOMEventTarget` |
 | `eventName` | `string` |
 | `options?` | `StaticEventEmitterOptions` |
 
@@ -1181,54 +1091,40 @@ node_modules/@types/node/events.d.ts:157
 
 `Promise`<`any`[]\>
 
-#### Inherited from
-
-EventEmitter.once
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:162
+node_modules/@types/node/events.d.ts:190
 
 ___
 
 ### setMaxListeners
 
-▸ `Static` **setMaxListeners**(`n?`, ...`eventTargets`): `void`
-
-By default `EventEmitter`s will print a warning if more than `10` listeners are
-added for a particular event. This is a useful default that helps finding
-memory leaks. The `EventEmitter.setMaxListeners()` method allows the default limit to be
-modified (if eventTargets is empty) or modify the limit specified in every `EventTarget` | `EventEmitter` passed as arguments.
-The value can be set to`Infinity` (or `0`) to indicate an unlimited number of listeners.
+▸ `Static` **setMaxListeners**(`n?`, `...eventTargets`): `void`
 
 ```js
-EventEmitter.setMaxListeners(20);
-// Equivalent to
-EventEmitter.defaultMaxListeners = 20;
+import { setMaxListeners, EventEmitter } from 'node:events';
 
-const eventTarget = new EventTarget();
-// Only way to increase limit for `EventTarget` instances
-// as these doesn't expose its own `setMaxListeners` method
-EventEmitter.setMaxListeners(20, eventTarget);
+const target = new EventTarget();
+const emitter = new EventEmitter();
+
+setMaxListeners(5, target, emitter);
 ```
 
-**`since`** v15.3.0, v14.17.0
+**`Since`**
+
+v15.4.0
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `n?` | `number` |
-| `...eventTargets` | (`EventEmitter` \| `DOMEventTarget`)[] |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `n?` | `number` | A non-negative number. The maximum number of listeners per `EventTarget` event. |
+| `...eventTargets` | (`EventEmitter` \| `_DOMEventTarget`)[] | - |
 
 #### Returns
 
 `void`
 
-#### Inherited from
-
-EventEmitter.setMaxListeners
-
 #### Defined in
 
-node_modules/@types/node/events.d.ts:290
+node_modules/@types/node/events.d.ts:311

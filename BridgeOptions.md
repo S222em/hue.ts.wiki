@@ -4,57 +4,14 @@
 
 ### Properties
 
-- [applicationKey](../wiki/BridgeOptions#applicationkey)
-- [ca](../wiki/BridgeOptions#ca)
-- [ip](../wiki/BridgeOptions#ip)
-- [rejectUnauthorized](../wiki/BridgeOptions#rejectunauthorized)
+- [connection](../wiki/BridgeOptions#connection)
 
 ## Properties
 
-### applicationKey
+### connection
 
-• **applicationKey**: `string`
-
-Key for authorization
+• **connection**: [`LocalBridgeConnectionsOptions`](../wiki/LocalBridgeConnectionsOptions) \| [`ExternalBridgeConnectionOptions`](../wiki/ExternalBridgeConnectionOptions)
 
 #### Defined in
 
-[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L48)
-
-___
-
-### ca
-
-• `Optional` **ca**: `string`
-
-Certifacte for SSL validation
-
-#### Defined in
-
-[src/bridge/Bridge.ts:59](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L59)
-
-___
-
-### ip
-
-• **ip**: `string`
-
-Ip of the bridge
-
-#### Defined in
-
-[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L43)
-
-___
-
-### rejectUnauthorized
-
-• `Optional` **rejectUnauthorized**: `boolean`
-
-Whether unauthorized requests should be allowed
-
-**`default`** true
-
-#### Defined in
-
-[src/bridge/Bridge.ts:54](https://github.com/S222em/hue.ts/blob/cfd6554/src/bridge/Bridge.ts#L54)
+[src/bridge/Bridge.ts:36](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/Bridge.ts#L36)

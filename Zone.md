@@ -1,10 +1,8 @@
 # Class: Zone
 
-Represents a Hue zone
-
 ## Hierarchy
 
-- [`Group`](../wiki/Group)<[`ApiZone`](../wiki/ApiZone)\>
+- [`NamedResource`](../wiki/NamedResource)<[`Zone`](../wiki/ApiResourceType#zone)\>
 
   ↳ **`Zone`**
 
@@ -22,53 +20,46 @@ Represents a Hue zone
 
 ### Accessors
 
-- [groupedLight](../wiki/Zone#groupedlight)
-- [groupedLightId](../wiki/Zone#groupedlightid)
+- [childIdentifiers](../wiki/Zone#childidentifiers)
+- [children](../wiki/Zone#children)
 - [id](../wiki/Zone#id)
-- [lights](../wiki/Zone#lights)
+- [identifier](../wiki/Zone#identifier)
 - [name](../wiki/Zone#name)
-- [scenes](../wiki/Zone#scenes)
+- [serviceIdentifiers](../wiki/Zone#serviceidentifiers)
+- [services](../wiki/Zone#services)
 
 ### Methods
 
 - [\_clone](../wiki/Zone#_clone)
-- [\_edit](../wiki/Zone#_edit)
 - [\_patch](../wiki/Zone#_patch)
+- [\_put](../wiki/Zone#_put)
 - [\_update](../wiki/Zone#_update)
-- [addLight](../wiki/Zone#addlight)
-- [delete](../wiki/Zone#delete)
+- [addChildren](../wiki/Zone#addchildren)
 - [edit](../wiki/Zone#edit)
-- [fetch](../wiki/Zone#fetch)
-- [isOn](../wiki/Zone#ison)
-- [isRoom](../wiki/Zone#isroom)
-- [isZone](../wiki/Zone#iszone)
-- [off](../wiki/Zone#off)
-- [on](../wiki/Zone#on)
-- [removeLight](../wiki/Zone#removelight)
+- [isType](../wiki/Zone#istype)
+- [removeChildren](../wiki/Zone#removechildren)
 - [setName](../wiki/Zone#setname)
-- [state](../wiki/Zone#state)
-- [toggle](../wiki/Zone#toggle)
-- [transform](../wiki/Zone#transform)
 
 ## Constructors
 
 ### constructor
 
-• **new Zone**(`bridge`)
+• **new Zone**(`bridge`, `data`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
+| `data` | [`ApiZoneGet`](../wiki/ApiZoneGet) & { `metadata`: { `name`: `string`  }  } |
 
 #### Inherited from
 
-[Group](../wiki/Group).[constructor](../wiki/Group#constructor)
+[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -76,31 +67,27 @@ Represents a Hue zone
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
 
-The bridge this Base belongs to
-
 #### Inherited from
 
-[Group](../wiki/Group).[bridge](../wiki/Group#bridge)
+[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L48)
 
 ___
 
 ### data
 
-• **data**: [`ApiZone`](../wiki/ApiZone)
-
-Raw data received from the API
+• **data**: [`ApiZoneGet`](../wiki/ApiZoneGet) & { `metadata`: { `name`: `string`  }  }
 
 #### Inherited from
 
-[Group](../wiki/Group).[data](../wiki/Group#data)
+[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -108,55 +95,41 @@ ___
 
 • **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Zone`
 
-The type of this resource
-
 #### Overrides
 
-[Group](../wiki/Group).[type](../wiki/Group#type)
+[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
 
 #### Defined in
 
-[src/structures/Zone.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Zone.ts#L12)
+[src/structures/Zone.ts:12](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L12)
 
 ## Accessors
 
-### groupedLight
+### childIdentifiers
 
-• `get` **groupedLight**(): [`GroupedLight`](../wiki/GroupedLight)
-
-Connected grouped light
+• `get` **childIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
 
 #### Returns
 
-[`GroupedLight`](../wiki/GroupedLight)
-
-#### Inherited from
-
-Group.groupedLight
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
 
 #### Defined in
 
-[src/structures/Group.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L26)
+[src/structures/Zone.ts:18](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L18)
 
 ___
 
-### groupedLightId
+### children
 
-• `get` **groupedLightId**(): `string`
-
-Connected grouped light ID
+• `get` **children**(): [`NarrowResource`](../wiki/Exports#narrowresource)[]
 
 #### Returns
 
-`string`
-
-#### Inherited from
-
-Group.groupedLightId
+[`NarrowResource`](../wiki/Exports#narrowresource)[]
 
 #### Defined in
 
-[src/structures/Group.ts:33](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L33)
+[src/structures/Zone.ts:14](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L14)
 
 ___
 
@@ -164,39 +137,35 @@ ___
 
 • `get` **id**(): `string`
 
-The ID of this resource
-
 #### Returns
 
 `string`
 
 #### Inherited from
 
-Group.id
+NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L52)
 
 ___
 
-### lights
+### identifier
 
-• `get` **lights**(): `Collection`<`string`, [`Light`](../wiki/Light)\>
-
-The connected lights
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
 #### Returns
 
-`Collection`<`string`, [`Light`](../wiki/Light)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
-#### Overrides
+#### Inherited from
 
-Group.lights
+NamedResource.identifier
 
 #### Defined in
 
-[src/structures/Zone.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Zone.ts#L17)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L56)
 
 ___
 
@@ -204,39 +173,45 @@ ___
 
 • `get` **name**(): `string`
 
-The name of this resource
-
 #### Returns
 
 `string`
 
 #### Inherited from
 
-Group.name
+NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L13)
 
 ___
 
-### scenes
+### serviceIdentifiers
 
-• `get` **scenes**(): `Collection`<`string`, [`Scene`](../wiki/Scene)\>
-
-Connected scenes
+• `get` **serviceIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
 
 #### Returns
 
-`Collection`<`string`, [`Scene`](../wiki/Scene)\>
-
-#### Inherited from
-
-Group.scenes
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
 
 #### Defined in
 
-[src/structures/Group.ts:40](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L40)
+[src/structures/Zone.ts:26](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L26)
+
+___
+
+### services
+
+• `get` **services**(): [`NarrowResource`](../wiki/Exports#narrowresource)[]
+
+#### Returns
+
+[`NarrowResource`](../wiki/Exports#narrowresource)[]
+
+#### Defined in
+
+[src/structures/Zone.ts:22](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L22)
 
 ## Methods
 
@@ -244,49 +219,17 @@ Group.scenes
 
 ▸ **_clone**(): [`Zone`](../wiki/Zone)
 
-Clones this Base
-
-**`internal`**
-
 #### Returns
 
 [`Zone`](../wiki/Zone)
 
 #### Inherited from
 
-[Group](../wiki/Group).[_clone](../wiki/Group#_clone)
+[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone)
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
-
-___
-
-### \_edit
-
-▸ `Protected` **_edit**(`data`): `Promise`<`void`\>
-
-Edits this zone with raw API data structure
-
-**`internal`**
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiZone`](../wiki/ApiZone) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Overrides
-
-[Group](../wiki/Group).[_edit](../wiki/Group#_edit)
-
-#### Defined in
-
-[src/structures/Zone.ts:44](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Zone.ts#L44)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L73)
 
 ___
 
@@ -294,15 +237,11 @@ ___
 
 ▸ **_patch**(`data`): `void`
 
-Patches this Base with new data received from the API
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | [`ApiZone`](../wiki/ApiZone) | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiZoneGet`](../wiki/ApiZoneGet)\> |
 
 #### Returns
 
@@ -310,11 +249,35 @@ Patches this Base with new data received from the API
 
 #### Inherited from
 
-[Group](../wiki/Group).[_patch](../wiki/Group#_patch)
+[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L69)
+
+___
+
+### \_put
+
+▸ `Protected` **_put**(`data`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data` | [`ApiZonePut`](../wiki/ApiZonePut) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
+
+#### Defined in
+
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L83)
 
 ___
 
@@ -322,15 +285,11 @@ ___
 
 ▸ **_update**(`data`): [`Zone`](../wiki/Zone)
 
-Clones and patches this Base
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `any` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiZoneGet`](../wiki/ApiZoneGet)\> |
 
 #### Returns
 
@@ -338,57 +297,31 @@ Clones and patches this Base
 
 #### Inherited from
 
-[Group](../wiki/Group).[_update](../wiki/Group#_update)
+[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update)
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L77)
 
 ___
 
-### addLight
+### addChildren
 
-▸ **addLight**(`resolvable`): `Promise`<`void`\>
-
-Adds a new light to this group
+▸ **addChildren**(`...children`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
+| `...children` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[] |
 
 #### Returns
 
 `Promise`<`void`\>
 
-#### Inherited from
-
-[Group](../wiki/Group).[addLight](../wiki/Group#addlight)
-
 #### Defined in
 
-[src/structures/Group.ts:91](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L91)
-
-___
-
-### delete
-
-▸ **delete**(): `Promise`<`void`\>
-
-Deletes this zone
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Overrides
-
-[Group](../wiki/Group).[delete](../wiki/Group#delete)
-
-#### Defined in
-
-[src/structures/Zone.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Zone.ts#L26)
+[src/structures/Zone.ts:36](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L36)
 
 ___
 
@@ -396,191 +329,79 @@ ___
 
 ▸ **edit**(`options`): `Promise`<`void`\>
 
-Edits this group with new data e.g. new name
-
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`GroupOptions`](../wiki/GroupOptions) |
+| `options` | [`ZoneEditOptions`](../wiki/ZoneEditOptions) |
 
 #### Returns
 
 `Promise`<`void`\>
-
-#### Inherited from
-
-[Group](../wiki/Group).[edit](../wiki/Group#edit)
-
-#### Defined in
-
-[src/structures/Group.ts:83](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L83)
-
-___
-
-### fetch
-
-▸ **fetch**(): `Promise`<[`Zone`](../wiki/Zone)\>
-
-Fetches this Zone from the Bridge
-
-#### Returns
-
-`Promise`<[`Zone`](../wiki/Zone)\>
 
 #### Overrides
 
-[Group](../wiki/Group).[fetch](../wiki/Group#fetch)
+[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit)
 
 #### Defined in
 
-[src/structures/Zone.ts:33](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Zone.ts#L33)
+[src/structures/Zone.ts:42](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L42)
 
 ___
 
-### isOn
+### isType
 
-▸ **isOn**(): `boolean`
+▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
 
-Whether a light in the group is on
+#### Type parameters
 
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Group](../wiki/Group).[isOn](../wiki/Group#ison)
-
-#### Defined in
-
-[src/structures/Group.ts:108](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L108)
-
-___
-
-### isRoom
-
-▸ **isRoom**(): this is Room
-
-Whether this group is a room
-
-#### Returns
-
-this is Room
-
-#### Inherited from
-
-[Group](../wiki/Group).[isRoom](../wiki/Group#isroom)
-
-#### Defined in
-
-[src/structures/Group.ts:115](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L115)
-
-___
-
-### isZone
-
-▸ **isZone**(): this is Zone
-
-Whether this group is a zone
-
-#### Returns
-
-this is Zone
-
-#### Inherited from
-
-[Group](../wiki/Group).[isZone](../wiki/Group#iszone)
-
-#### Defined in
-
-[src/structures/Group.ts:122](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L122)
-
-___
-
-### off
-
-▸ **off**(`transitionOptions?`): `Promise`<`void`\>
-
-Edits the on state of all lights to false
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+| `type` | `T` |
 
 #### Returns
 
-`Promise`<`void`\>
+this is NarrowResource<T\>
 
 #### Inherited from
 
-[Group](../wiki/Group).[off](../wiki/Group#off)
+[NamedResource](../wiki/NamedResource).[isType](../wiki/NamedResource#istype)
 
 #### Defined in
 
-[src/structures/Group.ts:56](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L56)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L65)
 
 ___
 
-### on
+### removeChildren
 
-▸ **on**(`transitionOptions?`): `Promise`<`void`\>
-
-Edits the on state of all lights to true
+▸ **removeChildren**(`...children`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
+| `...children` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[] |
 
 #### Returns
 
 `Promise`<`void`\>
 
-#### Inherited from
-
-[Group](../wiki/Group).[on](../wiki/Group#on)
-
 #### Defined in
 
-[src/structures/Group.ts:48](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L48)
-
-___
-
-### removeLight
-
-▸ **removeLight**(`resolvable`): `Promise`<`void`\>
-
-Removes a light from this group
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `resolvable` | [`LightResolvable`](../wiki/Exports#lightresolvable) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Group](../wiki/Group).[removeLight](../wiki/Group#removelight)
-
-#### Defined in
-
-[src/structures/Group.ts:100](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L100)
+[src/structures/Zone.ts:30](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Zone.ts#L30)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
-
-Edits the name of this resource
 
 #### Parameters
 
@@ -594,87 +415,8 @@ Edits the name of this resource
 
 #### Inherited from
 
-[Group](../wiki/Group).[setName](../wiki/Group#setname)
+[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname)
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
-
-___
-
-### state
-
-▸ **state**(`state`, `transitionOptions?`): `Promise`<`void`\>
-
-Edits the state of the group
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | [`LightStateOptions`](../wiki/LightStateOptions) |
-| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Group](../wiki/Group).[state](../wiki/Group#state)
-
-#### Defined in
-
-[src/structures/Group.ts:73](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L73)
-
-___
-
-### toggle
-
-▸ **toggle**(`transitionOptions?`): `Promise`<`void`\>
-
-Toggles the on state of all lights
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `transitionOptions?` | [`TransitionOptions`](../wiki/TransitionOptions) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Group](../wiki/Group).[toggle](../wiki/Group#toggle)
-
-#### Defined in
-
-[src/structures/Group.ts:64](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L64)
-
-___
-
-### transform
-
-▸ `Static` **transform**(`bridge`, `resolvable`, `options`): [`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `resolvable` | `string` \| [`Room`](../wiki/Room) \| [`Zone`](../wiki/Zone) |
-| `options` | [`GroupOptions`](../wiki/GroupOptions) |
-
-#### Returns
-
-[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)
-
-#### Inherited from
-
-[Group](../wiki/Group).[transform](../wiki/Group#transform)
-
-#### Defined in
-
-[src/structures/Group.ts:139](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Group.ts#L139)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L17)

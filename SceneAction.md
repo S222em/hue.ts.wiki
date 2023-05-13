@@ -1,336 +1,100 @@
-# Class: SceneAction
-
-Represents a Scene action
-
-## Hierarchy
-
-- `Base`<[`ApiSceneAction`](../wiki/ApiSceneAction)\>
-
-  ↳ **`SceneAction`**
+# Interface: SceneAction
 
 ## Table of contents
 
-### Constructors
-
-- [constructor](../wiki/SceneAction#constructor)
-
 ### Properties
 
-- [bridge](../wiki/SceneAction#bridge)
-- [data](../wiki/SceneAction#data)
-- [scene](../wiki/SceneAction#scene)
-
-### Accessors
-
 - [brightness](../wiki/SceneAction#brightness)
-- [color](../wiki/SceneAction#color)
-- [gradient](../wiki/SceneAction#gradient)
-- [light](../wiki/SceneAction#light)
-- [lightId](../wiki/SceneAction#lightid)
+- [dynamics](../wiki/SceneAction#dynamics)
+- [effects](../wiki/SceneAction#effects)
+- [mirek](../wiki/SceneAction#mirek)
 - [on](../wiki/SceneAction#on)
-- [temperature](../wiki/SceneAction#temperature)
-
-### Methods
-
-- [\_clone](../wiki/SceneAction#_clone)
-- [\_patch](../wiki/SceneAction#_patch)
-- [\_update](../wiki/SceneAction#_update)
-- [edit](../wiki/SceneAction#edit)
-- [transform](../wiki/SceneAction#transform)
-
-## Constructors
-
-### constructor
-
-• **new SceneAction**(`scene`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `scene` | [`Scene`](../wiki/Scene) |
-
-#### Overrides
-
-Base&lt;ApiSceneAction\&gt;.constructor
-
-#### Defined in
-
-[src/structures/SceneAction.ts:18](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L18)
+- [target](../wiki/SceneAction#target)
+- [xy](../wiki/SceneAction#xy)
+- [xys](../wiki/SceneAction#xys)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-The bridge this Base belongs to
-
-#### Inherited from
-
-Base.bridge
-
-#### Defined in
-
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
-
-___
-
-### data
-
-• **data**: [`ApiSceneAction`](../wiki/ApiSceneAction)
-
-Raw data received from the API
-
-#### Inherited from
-
-Base.data
-
-#### Defined in
-
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
-
-___
-
-### scene
-
-• `Readonly` **scene**: [`Scene`](../wiki/Scene)
-
-The connected Scene
-
-#### Defined in
-
-[src/structures/SceneAction.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L16)
-
-## Accessors
-
 ### brightness
 
-• `get` **brightness**(): `number`
-
-The brightness for the connected light
-
-#### Returns
-
-`number`
+• `Optional` **brightness**: `number`
 
 #### Defined in
 
-[src/structures/SceneAction.ts:47](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L47)
+[src/structures/Scene.ts:10](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L10)
 
 ___
 
-### color
+### dynamics
 
-• `get` **color**(): `string`
+• `Optional` **dynamics**: `Object`
 
-The color for the connected light
+#### Type declaration
 
-#### Returns
-
-`string`
+| Name | Type |
+| :------ | :------ |
+| `duration?` | `number` |
 
 #### Defined in
 
-[src/structures/SceneAction.ts:61](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L61)
+[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L15)
 
 ___
 
-### gradient
+### effects
 
-• `get` **gradient**(): `string`[]
-
-The gradient for the connected light
-
-#### Returns
-
-`string`[]
+• `Optional` **effects**: ``"fire"`` \| ``"candle"`` \| ``"no_effect"``
 
 #### Defined in
 
-[src/structures/SceneAction.ts:76](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L76)
+[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L14)
 
 ___
 
-### light
+### mirek
 
-• `get` **light**(): [`Light`](../wiki/Light)
-
-The connected Light
-
-#### Returns
-
-[`Light`](../wiki/Light)
+• `Optional` **mirek**: `number`
 
 #### Defined in
 
-[src/structures/SceneAction.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L26)
-
-___
-
-### lightId
-
-• `get` **lightId**(): `string`
-
-The connected Light ID
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-[src/structures/SceneAction.ts:33](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L33)
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L11)
 
 ___
 
 ### on
 
-• `get` **on**(): `boolean`
-
-Whether the connected light should be on
-
-#### Returns
-
-`boolean`
+• `Optional` **on**: `boolean`
 
 #### Defined in
 
-[src/structures/SceneAction.ts:40](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L40)
+[src/structures/Scene.ts:9](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L9)
 
 ___
 
-### temperature
+### target
 
-• `get` **temperature**(): `number`
-
-The temperature for the connected light
-
-#### Returns
-
-`number`
+• **target**: [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
 #### Defined in
 
-[src/structures/SceneAction.ts:54](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L54)
-
-## Methods
-
-### \_clone
-
-▸ **_clone**(): [`SceneAction`](../wiki/SceneAction)
-
-Clones this Base
-
-**`internal`**
-
-#### Returns
-
-[`SceneAction`](../wiki/SceneAction)
-
-#### Inherited from
-
-Base.\_clone
-
-#### Defined in
-
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
+[src/structures/Scene.ts:8](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L8)
 
 ___
 
-### \_patch
+### xy
 
-▸ **_patch**(`data`): `void`
-
-Patches this Base with new data received from the API
-
-**`internal`**
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | [`ApiSceneAction`](../wiki/ApiSceneAction) | Data to patch |
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-Base.\_patch
+• `Optional` **xy**: [`XyPoint`](../wiki/XyPoint)
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
+[src/structures/Scene.ts:12](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L12)
 
 ___
 
-### \_update
+### xys
 
-▸ **_update**(`data`): [`SceneAction`](../wiki/SceneAction)
-
-Clones and patches this Base
-
-**`internal`**
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `any` | Data to patch |
-
-#### Returns
-
-[`SceneAction`](../wiki/SceneAction)
-
-#### Inherited from
-
-Base.\_update
+• `Optional` **xys**: [`XyPoint`](../wiki/XyPoint)[]
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
-
-___
-
-### edit
-
-▸ **edit**(`options`): `Promise`<`void`\>
-
-Edits this action e.g. new color
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | `Omit`<[`SceneActionOptions`](../wiki/SceneActionOptions), ``"light"``\> |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/SceneAction.ts:95](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L95)
-
-___
-
-### transform
-
-▸ `Static` **transform**(`bridge`, `options`): [`ApiSceneAction`](../wiki/ApiSceneAction)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `options` | [`SceneActionOptions`](../wiki/SceneActionOptions) |
-
-#### Returns
-
-[`ApiSceneAction`](../wiki/ApiSceneAction)
-
-#### Defined in
-
-[src/structures/SceneAction.ts:107](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/SceneAction.ts#L107)
+[src/structures/Scene.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Scene.ts#L13)

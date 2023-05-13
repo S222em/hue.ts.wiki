@@ -1,163 +1,61 @@
-# Class: LightCapabilities
-
-Represents the capabilities of a light
+# Enumeration: LightCapabilities
 
 ## Table of contents
 
-### Constructors
+### Enumeration Members
 
-- [constructor](../wiki/LightCapabilities#constructor)
+- [Dimming](../wiki/LightCapabilities#dimming)
+- [Mirek](../wiki/LightCapabilities#mirek)
+- [None](../wiki/LightCapabilities#none)
+- [Xy](../wiki/LightCapabilities#xy)
+- [Xys](../wiki/LightCapabilities#xys)
 
-### Properties
+## Enumeration Members
 
-- [light](../wiki/LightCapabilities#light)
+### Dimming
 
-### Accessors
-
-- [blue](../wiki/LightCapabilities#blue)
-- [green](../wiki/LightCapabilities#green)
-- [maxGradientPoints](../wiki/LightCapabilities#maxgradientpoints)
-- [maxTemperature](../wiki/LightCapabilities#maxtemperature)
-- [minBrightnessLevel](../wiki/LightCapabilities#minbrightnesslevel)
-- [minTemperature](../wiki/LightCapabilities#mintemperature)
-- [red](../wiki/LightCapabilities#red)
-
-## Constructors
-
-### constructor
-
-• **new LightCapabilities**(`light`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `light` | [`Light`](../wiki/Light) |
+• **Dimming** = ``"dimming"``
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:37](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L37)
-
-## Properties
-
-### light
-
-• `Private` `Readonly` **light**: [`Light`](../wiki/Light)
-
-The connected light
-
-#### Defined in
-
-[src/structures/LightCapabilities.ts:35](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L35)
-
-## Accessors
-
-### blue
-
-• `get` **blue**(): [`XyPoint`](../wiki/XyPoint)
-
-The maximum blue color of the light
-
-#### Returns
-
-[`XyPoint`](../wiki/XyPoint)
-
-#### Defined in
-
-[src/structures/LightCapabilities.ts:73](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L73)
+[src/structures/Light.ts:10](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Light.ts#L10)
 
 ___
 
-### green
+### Mirek
 
-• `get` **green**(): [`XyPoint`](../wiki/XyPoint)
-
-The maximum green color of the light
-
-#### Returns
-
-[`XyPoint`](../wiki/XyPoint)
+• **Mirek** = ``"mirek"``
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:62](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L62)
+[src/structures/Light.ts:11](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Light.ts#L11)
 
 ___
 
-### maxGradientPoints
+### None
 
-• `get` **maxGradientPoints**(): `number`
-
-The maximum gradient points of the light
-
-#### Returns
-
-`number`
+• **None** = ``"none"``
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:44](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L44)
+[src/structures/Light.ts:9](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Light.ts#L9)
 
 ___
 
-### maxTemperature
+### Xy
 
-• `get` **maxTemperature**(): `number`
-
-The maximum temperature color of the light
-
-#### Returns
-
-`number`
+• **Xy** = ``"xy"``
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:84](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L84)
+[src/structures/Light.ts:12](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Light.ts#L12)
 
 ___
 
-### minBrightnessLevel
+### Xys
 
-• `get` **minBrightnessLevel**(): `number`
-
-The minimum brightness of the light
-
-#### Returns
-
-`number`
+• **Xys** = ``"xys"``
 
 #### Defined in
 
-[src/structures/LightCapabilities.ts:98](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L98)
-
-___
-
-### minTemperature
-
-• `get` **minTemperature**(): `number`
-
-The minimum temperature color of the light
-
-#### Returns
-
-`number`
-
-#### Defined in
-
-[src/structures/LightCapabilities.ts:91](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L91)
-
-___
-
-### red
-
-• `get` **red**(): [`XyPoint`](../wiki/XyPoint)
-
-The maximum red color of the light
-
-#### Returns
-
-[`XyPoint`](../wiki/XyPoint)
-
-#### Defined in
-
-[src/structures/LightCapabilities.ts:51](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/LightCapabilities.ts#L51)
+[src/structures/Light.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Light.ts#L13)

@@ -1,16 +1,14 @@
-# Class: NamedResource<R\>
-
-Base for all named resources
+# Class: NamedResource<T\>
 
 ## Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `R` | extends `object` & { `id?`: `string` ; `metadata?`: { `name?`: `string`  }  } |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
 
 ## Hierarchy
 
-- [`Resource`](../wiki/Resource)<`R`\>
+- [`Resource`](../wiki/Resource)<`T`\>
 
   ↳ **`NamedResource`**
 
@@ -18,9 +16,11 @@ Base for all named resources
 
   ↳↳ [`Light`](../wiki/Light)
 
-  ↳↳ [`Group`](../wiki/Group)
+  ↳↳ [`Room`](../wiki/Room)
 
   ↳↳ [`Scene`](../wiki/Scene)
+
+  ↳↳ [`Zone`](../wiki/Zone)
 
 ## Table of contents
 
@@ -37,43 +37,45 @@ Base for all named resources
 ### Accessors
 
 - [id](../wiki/NamedResource#id)
+- [identifier](../wiki/NamedResource#identifier)
 - [name](../wiki/NamedResource#name)
 
 ### Methods
 
 - [\_clone](../wiki/NamedResource#_clone)
-- [\_edit](../wiki/NamedResource#_edit)
 - [\_patch](../wiki/NamedResource#_patch)
+- [\_put](../wiki/NamedResource#_put)
 - [\_update](../wiki/NamedResource#_update)
 - [edit](../wiki/NamedResource#edit)
-- [fetch](../wiki/NamedResource#fetch)
+- [isType](../wiki/NamedResource#istype)
 - [setName](../wiki/NamedResource#setname)
 
 ## Constructors
 
 ### constructor
 
-• **new NamedResource**<`R`\>(`bridge`)
+• **new NamedResource**<`T`\>(`bridge`, `data`)
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `R` | extends `object` & { `id?`: `string` ; `metadata?`: { `name?`: `string`  }  } |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
+| `data` | [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\> & { `metadata`: { `name`: `string`  }  } |
 
-#### Inherited from
+#### Overrides
 
 [Resource](../wiki/Resource).[constructor](../wiki/Resource#constructor)
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -81,39 +83,33 @@ Base for all named resources
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
 
-The bridge this Base belongs to
-
 #### Inherited from
 
 [Resource](../wiki/Resource).[bridge](../wiki/Resource#bridge)
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L48)
 
 ___
 
 ### data
 
-• **data**: `R`
+• **data**: [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\> & { `metadata`: { `name`: `string`  }  }
 
-Raw data received from the API
-
-#### Inherited from
+#### Overrides
 
 [Resource](../wiki/Resource).[data](../wiki/Resource#data)
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L6)
 
 ___
 
 ### type
 
-• `Abstract` **type**: [`ApiResourceType`](../wiki/ApiResourceType)
-
-The type of this resource
+• `Readonly` `Abstract` **type**: [`ApiResourceType`](../wiki/ApiResourceType)
 
 #### Inherited from
 
@@ -121,15 +117,13 @@ The type of this resource
 
 #### Defined in
 
-[src/structures/Resource.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L11)
+[src/structures/Resource.ts:49](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L49)
 
 ## Accessors
 
 ### id
 
 • `get` **id**(): `string`
-
-The ID of this resource
 
 #### Returns
 
@@ -141,7 +135,25 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L52)
+
+___
+
+### identifier
+
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Returns
+
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Inherited from
+
+Resource.identifier
+
+#### Defined in
+
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L56)
 
 ___
 
@@ -149,29 +161,23 @@ ___
 
 • `get` **name**(): `string`
 
-The name of this resource
-
 #### Returns
 
 `string`
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L13)
 
 ## Methods
 
 ### \_clone
 
-▸ **_clone**(): [`NamedResource`](../wiki/NamedResource)<`R`\>
-
-Clones this Base
-
-**`internal`**
+▸ **_clone**(): [`NamedResource`](../wiki/NamedResource)<`T`\>
 
 #### Returns
 
-[`NamedResource`](../wiki/NamedResource)<`R`\>
+[`NamedResource`](../wiki/NamedResource)<`T`\>
 
 #### Inherited from
 
@@ -179,31 +185,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
-
-___
-
-### \_edit
-
-▸ `Protected` `Abstract` **_edit**(`options`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | `R` |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Resource](../wiki/Resource).[_edit](../wiki/Resource#_edit)
-
-#### Defined in
-
-[src/structures/Resource.ts:21](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L21)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L73)
 
 ___
 
@@ -211,15 +193,11 @@ ___
 
 ▸ **_patch**(`data`): `void`
 
-Patches this Base with new data received from the API
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `R` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
 
 #### Returns
 
@@ -231,27 +209,47 @@ Patches this Base with new data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:26](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L26)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L69)
+
+___
+
+### \_put
+
+▸ `Protected` **_put**(`data`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data` | [`ApiResourceTypePut`](../wiki/Exports#apiresourcetypeput)<`T`\> |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[Resource](../wiki/Resource).[_put](../wiki/Resource#_put)
+
+#### Defined in
+
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L83)
 
 ___
 
 ### \_update
 
-▸ **_update**(`data`): [`NamedResource`](../wiki/NamedResource)<`R`\>
-
-Clones and patches this Base
-
-**`internal`**
+▸ **_update**(`data`): [`NamedResource`](../wiki/NamedResource)<`T`\>
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `any` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
 
 #### Returns
 
-[`NamedResource`](../wiki/NamedResource)<`R`\>
+[`NamedResource`](../wiki/NamedResource)<`T`\>
 
 #### Inherited from
 
@@ -259,7 +257,7 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L77)
 
 ___
 
@@ -271,41 +269,56 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `Record`<`string`, `any`\> & { `name?`: `string`  } |
+| `options` | `Object` |
+| `options.name?` | `string` |
 
 #### Returns
 
 `Promise`<`void`\>
 
+#### Overrides
+
+[Resource](../wiki/Resource).[edit](../wiki/Resource#edit)
+
 #### Defined in
 
-[src/structures/NamedResource.ts:23](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L23)
+[src/structures/NamedResource.ts:21](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L21)
 
 ___
 
-### fetch
+### isType
 
-▸ `Abstract` **fetch**(): `Promise`<[`Resource`](../wiki/Resource)<`any`\>\>
+▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `T` |
 
 #### Returns
 
-`Promise`<[`Resource`](../wiki/Resource)<`any`\>\>
+this is NarrowResource<T\>
 
 #### Inherited from
 
-[Resource](../wiki/Resource).[fetch](../wiki/Resource#fetch)
+[Resource](../wiki/Resource).[isType](../wiki/Resource#istype)
 
 #### Defined in
 
-[src/structures/Resource.ts:20](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L20)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/Resource.ts#L65)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
-
-Edits the name of this resource
 
 #### Parameters
 
@@ -319,4 +332,4 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/f5055a9/src/structures/NamedResource.ts#L17)
