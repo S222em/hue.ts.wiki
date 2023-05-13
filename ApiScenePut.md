@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[src/api/scene/put.ts:7](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L7)
+[src/api/scene/put.ts:7](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L7)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[src/api/scene/put.ts:6](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L6)
+[src/api/scene/put.ts:6](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L6)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[src/api/scene/put.ts:33](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L33)
+[src/api/scene/put.ts:33](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L33)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/api/scene/put.ts:25](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L25)
+[src/api/scene/put.ts:25](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L25)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/api/scene/put.ts:41](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L41)
+[src/api/scene/put.ts:41](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L41)
 
 ___
 
@@ -98,4 +98,4 @@ ___
 
 #### Defined in
 
-[src/api/scene/put.ts:5](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/scene/put.ts#L5)
+[src/api/scene/put.ts:5](https://github.com/S222em/hue.ts/blob/326aedd/src/api/scene/put.ts#L5)

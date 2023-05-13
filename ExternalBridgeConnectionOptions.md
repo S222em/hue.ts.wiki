@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/bridge/Bridge.ts:32](https://github.com/S222em/hue.ts/blob/b7f9f48/src/bridge/Bridge.ts#L32)
+[src/bridge/Bridge.ts:32](https://github.com/S222em/hue.ts/blob/326aedd/src/bridge/Bridge.ts#L32)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:24](https://github.com/S222em/hue.ts/blob/b7f9f48/src/bridge/Bridge.ts#L24)
+[src/bridge/Bridge.ts:24](https://github.com/S222em/hue.ts/blob/326aedd/src/bridge/Bridge.ts#L24)
