@@ -1,49 +1,39 @@
-# Class: XyPoint
+# Interface: XyPoint
 
 ## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/XyPoint#constructor)
 
 ### Properties
 
 - [x](../wiki/XyPoint#x)
 - [y](../wiki/XyPoint#y)
-
-## Constructors
-
-### constructor
-
-• **new XyPoint**(`x`, `y`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `x` | `number` |
-| `y` | `number` |
-
-#### Defined in
-
-[src/color/XyPoint.ts:5](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L5)
+- [z](../wiki/XyPoint#z)
 
 ## Properties
 
 ### x
 
-• `Readonly` **x**: `number`
+• **x**: `number`
 
 #### Defined in
 
-[src/color/XyPoint.ts:2](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L2)
+[src/util/color/xy.ts:4](https://github.com/S222em/hue.ts/blob/b1c3250/src/util/color/xy.ts#L4)
 
 ___
 
 ### y
 
-• `Readonly` **y**: `number`
+• **y**: `number`
 
 #### Defined in
 
-[src/color/XyPoint.ts:3](https://github.com/S222em/hue.ts/blob/cfd6554/src/color/XyPoint.ts#L3)
+[src/util/color/xy.ts:5](https://github.com/S222em/hue.ts/blob/b1c3250/src/util/color/xy.ts#L5)
+
+___
+
+### z
+
+• `Optional` **z**: `number`
+
+#### Defined in
+
+[src/util/color/xy.ts:6](https://github.com/S222em/hue.ts/blob/b1c3250/src/util/color/xy.ts#L6)

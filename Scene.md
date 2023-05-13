@@ -1,10 +1,8 @@
 # Class: Scene
 
-Represents a Hue scene
-
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<[`ApiScene`](../wiki/ApiScene)\>
+- [`NamedResource`](../wiki/NamedResource)<[`Scene`](../wiki/ApiResourceType#scene)\>
 
   ↳ **`Scene`**
 
@@ -16,43 +14,44 @@ Represents a Hue scene
 
 ### Properties
 
-- [actions](../wiki/Scene#actions)
 - [bridge](../wiki/Scene#bridge)
 - [data](../wiki/Scene#data)
 - [type](../wiki/Scene#type)
 
 ### Accessors
 
+- [actions](../wiki/Scene#actions)
 - [group](../wiki/Scene#group)
-- [groupId](../wiki/Scene#groupid)
+- [groupIdentifier](../wiki/Scene#groupidentifier)
 - [id](../wiki/Scene#id)
+- [identifier](../wiki/Scene#identifier)
 - [name](../wiki/Scene#name)
+- [speed](../wiki/Scene#speed)
 
 ### Methods
 
 - [\_clone](../wiki/Scene#_clone)
-- [\_edit](../wiki/Scene#_edit)
 - [\_patch](../wiki/Scene#_patch)
+- [\_put](../wiki/Scene#_put)
 - [\_update](../wiki/Scene#_update)
-- [apply](../wiki/Scene#apply)
-- [delete](../wiki/Scene#delete)
+- [actionFor](../wiki/Scene#actionfor)
 - [edit](../wiki/Scene#edit)
-- [fetch](../wiki/Scene#fetch)
-- [setActions](../wiki/Scene#setactions)
+- [isType](../wiki/Scene#istype)
+- [recall](../wiki/Scene#recall)
 - [setName](../wiki/Scene#setname)
-- [transform](../wiki/Scene#transform)
 
 ## Constructors
 
 ### constructor
 
-• **new Scene**(`bridge`)
+• **new Scene**(`bridge`, `data`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `bridge` | [`Bridge`](../wiki/Bridge) |
+| `data` | [`ApiSceneGet`](../wiki/ApiSceneGet) & { `metadata`: { `name`: `string`  }  } |
 
 #### Inherited from
 
@@ -60,27 +59,13 @@ Represents a Hue scene
 
 #### Defined in
 
-[src/structures/Base.ts:17](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L17)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L8)
 
 ## Properties
-
-### actions
-
-• `Readonly` **actions**: [`SceneActionManager`](../wiki/SceneActionManager)
-
-The actions to perform when the scene is activated
-
-#### Defined in
-
-[src/structures/Scene.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L19)
-
-___
 
 ### bridge
 
 • `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-The bridge this Base belongs to
 
 #### Inherited from
 
@@ -88,15 +73,13 @@ The bridge this Base belongs to
 
 #### Defined in
 
-[src/structures/Base.ts:11](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L11)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L48)
 
 ___
 
 ### data
 
-• **data**: [`ApiScene`](../wiki/ApiScene)
-
-Raw data received from the API
+• **data**: [`ApiSceneGet`](../wiki/ApiSceneGet) & { `metadata`: { `name`: `string`  }  }
 
 #### Inherited from
 
@@ -104,7 +87,7 @@ Raw data received from the API
 
 #### Defined in
 
-[src/structures/Base.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L15)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -112,55 +95,61 @@ ___
 
 • **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Scene`
 
-The type of this resource
-
 #### Overrides
 
 [NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
 
 #### Defined in
 
-[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L15)
+[src/structures/Scene.ts:44](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L44)
 
 ## Accessors
 
-### group
+### actions
 
-• `get` **group**(): [`Group`](../wiki/Group)<[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)\>
-
-The connected group
+• `get` **actions**(): [`SceneAction`](../wiki/SceneAction)[]
 
 #### Returns
 
-[`Group`](../wiki/Group)<[`ApiRoom`](../wiki/ApiRoom) \| [`ApiZone`](../wiki/ApiZone)\>
+[`SceneAction`](../wiki/SceneAction)[]
 
 #### Defined in
 
-[src/structures/Scene.ts:24](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L24)
+[src/structures/Scene.ts:54](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L54)
 
 ___
 
-### groupId
+### group
 
-• `get` **groupId**(): `string`
-
-The connected group ID
+• `get` **group**(): [`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
 #### Returns
 
-`string`
+[`NarrowResource`](../wiki/Exports#narrowresource)<[`ApiResourceType`](../wiki/ApiResourceType)\>
 
 #### Defined in
 
-[src/structures/Scene.ts:31](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L31)
+[src/structures/Scene.ts:46](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L46)
+
+___
+
+### groupIdentifier
+
+• `get` **groupIdentifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Returns
+
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Defined in
+
+[src/structures/Scene.ts:50](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L50)
 
 ___
 
 ### id
 
 • `get` **id**(): `string`
-
-The ID of this resource
 
 #### Returns
 
@@ -172,15 +161,31 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:16](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Resource.ts#L16)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L52)
+
+___
+
+### identifier
+
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Returns
+
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+
+#### Inherited from
+
+NamedResource.identifier
+
+#### Defined in
+
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L56)
 
 ___
 
 ### name
 
 • `get` **name**(): `string`
-
-The name of this resource
 
 #### Returns
 
@@ -192,17 +197,27 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:12](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L12)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L13)
+
+___
+
+### speed
+
+• `get` **speed**(): `number`
+
+#### Returns
+
+`number`
+
+#### Defined in
+
+[src/structures/Scene.ts:73](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L73)
 
 ## Methods
 
 ### \_clone
 
 ▸ **_clone**(): [`Scene`](../wiki/Scene)
-
-Clones this Base
-
-**`internal`**
 
 #### Returns
 
@@ -214,35 +229,7 @@ Clones this Base
 
 #### Defined in
 
-[src/structures/Base.ts:34](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L34)
-
-___
-
-### \_edit
-
-▸ `Protected` **_edit**(`data`): `Promise`<`void`\>
-
-Edits this scene with raw API data structure
-
-**`internal`**
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiScene`](../wiki/ApiScene) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Overrides
-
-[NamedResource](../wiki/NamedResource).[_edit](../wiki/NamedResource#_edit)
-
-#### Defined in
-
-[src/structures/Scene.ts:98](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L98)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L73)
 
 ___
 
@@ -250,27 +237,47 @@ ___
 
 ▸ **_patch**(`data`): `void`
 
-Patches this Scene with new data received from the API
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | [`ApiScene`](../wiki/ApiScene) | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiSceneGet`](../wiki/ApiSceneGet)\> |
 
 #### Returns
 
 `void`
 
-#### Overrides
+#### Inherited from
 
 [NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
 
 #### Defined in
 
-[src/structures/Scene.ts:40](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L40)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L69)
+
+___
+
+### \_put
+
+▸ `Protected` **_put**(`data`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data` | [`ApiScenePut`](../wiki/ApiScenePut) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
+
+#### Defined in
+
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L83)
 
 ___
 
@@ -278,15 +285,11 @@ ___
 
 ▸ **_update**(`data`): [`Scene`](../wiki/Scene)
 
-Clones and patches this Base
-
-**`internal`**
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `data` | `any` | Data to patch |
+| Name | Type |
+| :------ | :------ |
+| `data` | `Partial`<[`ApiSceneGet`](../wiki/ApiSceneGet)\> |
 
 #### Returns
 
@@ -298,45 +301,27 @@ Clones and patches this Base
 
 #### Defined in
 
-[src/structures/Base.ts:43](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Base.ts#L43)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L77)
 
 ___
 
-### apply
+### actionFor
 
-▸ **apply**(`options?`): `Promise`<`void`\>
-
-Applies this scene to the connected group
+▸ **actionFor**(`identifier`): `undefined` \| [`SceneAction`](../wiki/SceneAction)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | [`SceneApplyOptions`](../wiki/SceneApplyOptions) |
+| `identifier` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`Light`](../wiki/ApiResourceType#light)\> |
 
 #### Returns
 
-`Promise`<`void`\>
+`undefined` \| [`SceneAction`](../wiki/SceneAction)
 
 #### Defined in
 
-[src/structures/Scene.ts:51](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L51)
-
-___
-
-### delete
-
-▸ **delete**(): `Promise`<`void`\>
-
-Deletes this scene
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/Scene.ts:80](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L80)
+[src/structures/Scene.ts:69](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L69)
 
 ___
 
@@ -344,13 +329,11 @@ ___
 
 ▸ **edit**(`options`): `Promise`<`void`\>
 
-Edits this scene e.g. new name
-
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`SceneOptions`](../wiki/SceneOptions) |
+| `options` | [`SceneEditOptions`](../wiki/SceneEditOptions) |
 
 #### Returns
 
@@ -362,41 +345,52 @@ Edits this scene e.g. new name
 
 #### Defined in
 
-[src/structures/Scene.ts:65](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L65)
+[src/structures/Scene.ts:81](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L81)
 
 ___
 
-### fetch
+### isType
 
-▸ **fetch**(): `Promise`<[`Scene`](../wiki/Scene)\>
+▸ **isType**<`T`\>(`type`): this is NarrowResource<T\>
 
-Fetches this Scene from the Bridge
+#### Type parameters
 
-#### Returns
-
-`Promise`<[`Scene`](../wiki/Scene)\>
-
-#### Overrides
-
-[NamedResource](../wiki/NamedResource).[fetch](../wiki/NamedResource#fetch)
-
-#### Defined in
-
-[src/structures/Scene.ts:87](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L87)
-
-___
-
-### setActions
-
-▸ **setActions**(`actions`): `Promise`<`void`\>
-
-Edits the actions for this scenes activation
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `actions` | [`SceneActionOptions`](../wiki/SceneActionOptions)[] |
+| `type` | `T` |
+
+#### Returns
+
+this is NarrowResource<T\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[isType](../wiki/NamedResource#istype)
+
+#### Defined in
+
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L65)
+
+___
+
+### recall
+
+▸ **recall**(`options?`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options?` | `Object` |
+| `options.action?` | ``"active"`` \| ``"dynamic_palette"`` |
+| `options.brightness?` | `number` |
+| `options.duration?` | `number` |
 
 #### Returns
 
@@ -404,15 +398,13 @@ Edits the actions for this scenes activation
 
 #### Defined in
 
-[src/structures/Scene.ts:73](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L73)
+[src/structures/Scene.ts:77](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Scene.ts#L77)
 
 ___
 
 ### setName
 
 ▸ **setName**(`name`): `Promise`<`void`\>
-
-Edits the name of this resource
 
 #### Parameters
 
@@ -430,25 +422,4 @@ Edits the name of this resource
 
 #### Defined in
 
-[src/structures/NamedResource.ts:19](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/NamedResource.ts#L19)
-
-___
-
-### transform
-
-▸ `Static` **transform**(`bridge`, `options`): [`ApiScene`](../wiki/ApiScene)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `options` | [`SceneOptions`](../wiki/SceneOptions) |
-
-#### Returns
-
-[`ApiScene`](../wiki/ApiScene)
-
-#### Defined in
-
-[src/structures/Scene.ts:102](https://github.com/S222em/hue.ts/blob/cfd6554/src/structures/Scene.ts#L102)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L17)
