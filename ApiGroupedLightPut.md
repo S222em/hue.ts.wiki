@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:32](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L32)
+[src/api/grouped_light/put.ts:32](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L32)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:26](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L26)
+[src/api/grouped_light/put.ts:26](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L26)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:19](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L19)
+[src/api/grouped_light/put.ts:19](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L19)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:22](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L22)
+[src/api/grouped_light/put.ts:22](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L22)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:12](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L12)
+[src/api/grouped_light/put.ts:12](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L12)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:15](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L15)
+[src/api/grouped_light/put.ts:15](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L15)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:35](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L35)
+[src/api/grouped_light/put.ts:35](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L35)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:5](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L5)
+[src/api/grouped_light/put.ts:5](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L5)
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:9](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L9)
+[src/api/grouped_light/put.ts:9](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L9)
 
 ___
 
@@ -173,4 +173,4 @@ ___
 
 #### Defined in
 
-[src/api/grouped_light/put.ts:4](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/grouped_light/put.ts#L4)
+[src/api/grouped_light/put.ts:4](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/grouped_light/put.ts#L4)

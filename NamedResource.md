@@ -75,7 +75,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -89,7 +89,7 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L48)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L48)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:49](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L49)
+[src/structures/Resource.ts:49](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L49)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L52)
 
 ___
 
@@ -153,7 +153,7 @@ Resource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L56)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/NamedResource.ts#L13)
 
 ## Methods
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L73)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L69)
 
 ___
 
@@ -233,7 +233,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L83)
 
 ___
 
@@ -257,7 +257,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L77)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:21](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L21)
+[src/structures/NamedResource.ts:21](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/NamedResource.ts#L21)
 
 ___
 
@@ -312,7 +312,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Resource.ts#L65)
 
 ___
 
@@ -332,4 +332,4 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/NamedResource.ts#L17)

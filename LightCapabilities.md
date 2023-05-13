@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/structures/Light.ts:10](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Light.ts#L10)
+[src/structures/Light.ts:10](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Light.ts#L10)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:11](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Light.ts#L11)
+[src/structures/Light.ts:11](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Light.ts#L11)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:9](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Light.ts#L9)
+[src/structures/Light.ts:9](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Light.ts#L9)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:12](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Light.ts#L12)
+[src/structures/Light.ts:12](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Light.ts#L12)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:13](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Light.ts#L13)
+[src/structures/Light.ts:13](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Light.ts#L13)

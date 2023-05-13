@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:74](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L74)
+[src/managers/ResourceManager.ts:74](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L74)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:71](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L71)
+[src/managers/ResourceManager.ts:71](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L71)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:72](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L72)
+[src/managers/ResourceManager.ts:72](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L72)
 
 ## Methods
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:143](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L143)
+[src/managers/ResourceManager.ts:143](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L143)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:161](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L161)
+[src/managers/ResourceManager.ts:161](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L161)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:153](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L153)
+[src/managers/ResourceManager.ts:153](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L153)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:78](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L78)
+[src/managers/ResourceManager.ts:78](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L78)
 
 ▸ **getById**<`T`\>(`id?`, `options?`): `undefined` \| [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:79](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L79)
+[src/managers/ResourceManager.ts:79](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L79)
 
 ___
 
@@ -206,7 +206,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:93](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L93)
+[src/managers/ResourceManager.ts:93](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L93)
 
 ▸ **getByIdentifier**<`T`, `U`\>(`identifier?`, `options?`): `undefined` \| [`NarrowResource`](../wiki/Exports#narrowresource)<`U` extends [`ApiResourceType`](../wiki/ApiResourceType) ? `U` : `T`\>
 
@@ -232,7 +232,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:97](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L97)
+[src/managers/ResourceManager.ts:97](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L97)
 
 ___
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:108](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L108)
+[src/managers/ResourceManager.ts:108](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L108)
 
 ___
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:114](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L114)
+[src/managers/ResourceManager.ts:114](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L114)
 
 ▸ **getByName**<`T`\>(`name?`, `options?`): `undefined` \| [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
 
@@ -306,7 +306,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:115](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L115)
+[src/managers/ResourceManager.ts:115](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L115)
 
 ___
 
@@ -335,7 +335,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:129](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L129)
+[src/managers/ResourceManager.ts:129](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L129)
 
 ▸ **getIdentifierByName**<`T`\>(`name?`, `options?`): `undefined` \| [`ResourceIdentifier`](../wiki/ResourceIdentifier)<`T`\>
 
@@ -360,4 +360,4 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:133](https://github.com/S222em/hue.ts/blob/b1c3250/src/managers/ResourceManager.ts#L133)
+[src/managers/ResourceManager.ts:133](https://github.com/S222em/hue.ts/blob/b7f9f48/src/managers/ResourceManager.ts#L133)

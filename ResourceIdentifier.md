@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/api/ResourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/ResourceIdentifier.ts#L4)
+[src/api/ResourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/ResourceIdentifier.ts#L4)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[src/api/ResourceIdentifier.ts:5](https://github.com/S222em/hue.ts/blob/b1c3250/src/api/ResourceIdentifier.ts#L5)
+[src/api/ResourceIdentifier.ts:5](https://github.com/S222em/hue.ts/blob/b7f9f48/src/api/ResourceIdentifier.ts#L5)

@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Zone.ts#L8)
+[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Zone.ts#L8)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:7](https://github.com/S222em/hue.ts/blob/b1c3250/src/structures/Zone.ts#L7)
+[src/structures/Zone.ts:7](https://github.com/S222em/hue.ts/blob/b7f9f48/src/structures/Zone.ts#L7)
