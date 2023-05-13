@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:63](https://github.com/S222em/hue.ts/blob/f5055a9/src/managers/ResourceManager.ts#L63)
+[src/managers/ResourceManager.ts:63](https://github.com/S222em/hue.ts/blob/f481e87/src/managers/ResourceManager.ts#L63)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:60](https://github.com/S222em/hue.ts/blob/f5055a9/src/managers/ResourceManager.ts#L60)
+[src/managers/ResourceManager.ts:60](https://github.com/S222em/hue.ts/blob/f481e87/src/managers/ResourceManager.ts#L60)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:59](https://github.com/S222em/hue.ts/blob/f5055a9/src/managers/ResourceManager.ts#L59)
+[src/managers/ResourceManager.ts:59](https://github.com/S222em/hue.ts/blob/f481e87/src/managers/ResourceManager.ts#L59)

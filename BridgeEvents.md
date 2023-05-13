@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:48](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L48)
+[src/bridge/BridgeEvents.ts:48](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L48)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:45](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L45)
+[src/bridge/BridgeEvents.ts:45](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L45)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:50](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L50)
+[src/bridge/BridgeEvents.ts:50](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L50)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:51](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L51)
+[src/bridge/BridgeEvents.ts:51](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L51)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:53](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L53)
+[src/bridge/BridgeEvents.ts:53](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L53)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:52](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L52)
+[src/bridge/BridgeEvents.ts:52](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L52)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:43](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L43)
+[src/bridge/BridgeEvents.ts:43](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L43)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:54](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L54)
+[src/bridge/BridgeEvents.ts:54](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L54)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:56](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L56)
+[src/bridge/BridgeEvents.ts:56](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L56)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:55](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L55)
+[src/bridge/BridgeEvents.ts:55](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L55)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:57](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L57)
+[src/bridge/BridgeEvents.ts:57](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L57)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:59](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L59)
+[src/bridge/BridgeEvents.ts:59](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L59)
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:58](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L58)
+[src/bridge/BridgeEvents.ts:58](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L58)
 
 ___
 
@@ -170,7 +170,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:44](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L44)
+[src/bridge/BridgeEvents.ts:44](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L44)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:42](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L42)
+[src/bridge/BridgeEvents.ts:42](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L42)
 
 ___
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:46](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L46)
+[src/bridge/BridgeEvents.ts:46](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L46)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:47](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L47)
+[src/bridge/BridgeEvents.ts:47](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L47)
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:60](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L60)
+[src/bridge/BridgeEvents.ts:60](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L60)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:62](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L62)
+[src/bridge/BridgeEvents.ts:62](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L62)
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:61](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L61)
+[src/bridge/BridgeEvents.ts:61](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L61)
 
 ___
 
@@ -240,7 +240,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:63](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L63)
+[src/bridge/BridgeEvents.ts:63](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L63)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:65](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L65)
+[src/bridge/BridgeEvents.ts:65](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L65)
 
 ___
 
@@ -260,7 +260,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:64](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L64)
+[src/bridge/BridgeEvents.ts:64](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L64)
 
 ___
 
@@ -270,7 +270,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:49](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L49)
+[src/bridge/BridgeEvents.ts:49](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L49)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:66](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L66)
+[src/bridge/BridgeEvents.ts:66](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L66)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:68](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L68)
+[src/bridge/BridgeEvents.ts:68](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L68)
 
 ___
 
@@ -300,4 +300,4 @@ ___
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:67](https://github.com/S222em/hue.ts/blob/f5055a9/src/bridge/BridgeEvents.ts#L67)
+[src/bridge/BridgeEvents.ts:67](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/BridgeEvents.ts#L67)
