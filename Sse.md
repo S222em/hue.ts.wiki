@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/connections/Sse.ts:39](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L39)
+[src/connections/Sse.ts:39](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L39)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/connections/Sse.ts:35](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L35)
+[src/connections/Sse.ts:35](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L35)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:37](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L37)
+[src/connections/Sse.ts:37](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L37)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:36](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L36)
+[src/connections/Sse.ts:36](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L36)
 
 ## Methods
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:108](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L108)
+[src/connections/Sse.ts:108](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L108)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:57](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L57)
+[src/connections/Sse.ts:57](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L57)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:53](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L53)
+[src/connections/Sse.ts:53](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L53)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:130](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L130)
+[src/connections/Sse.ts:130](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L130)
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L82)
+[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L82)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:144](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L144)
+[src/connections/Sse.ts:144](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L144)
 
 ___
 
@@ -200,4 +200,4 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:118](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Sse.ts#L118)
+[src/connections/Sse.ts:118](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L118)

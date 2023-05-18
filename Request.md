@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[src/connections/Rest.ts:11](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Rest.ts#L11)
+[src/connections/Rest.ts:11](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L11)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:9](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Rest.ts#L9)
+[src/connections/Rest.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L9)
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:8](https://github.com/S222em/hue.ts/blob/f481e87/src/connections/Rest.ts#L8)
+[src/connections/Rest.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L8)

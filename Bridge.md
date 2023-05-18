@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[src/bridge/Bridge.ts:53](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L53)
+[src/bridge/Bridge.ts:53](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L53)
 
 ## Properties
 
@@ -96,7 +96,7 @@
 
 #### Defined in
 
-[src/bridge/Bridge.ts:42](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L42)
+[src/bridge/Bridge.ts:42](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L42)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L43)
+[src/bridge/Bridge.ts:43](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L43)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:40](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L40)
+[src/bridge/Bridge.ts:40](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L40)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:41](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L41)
+[src/bridge/Bridge.ts:41](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L41)
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L48)
+[src/bridge/Bridge.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L48)
 
 ___
 
@@ -229,7 +229,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:44](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L44)
+[src/bridge/Bridge.ts:44](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L44)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:51](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L51)
+[src/bridge/Bridge.ts:51](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L51)
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:49](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L49)
+[src/bridge/Bridge.ts:49](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L49)
 
 ___
 
@@ -259,7 +259,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:50](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L50)
+[src/bridge/Bridge.ts:50](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L50)
 
 ___
 
@@ -376,7 +376,7 @@ node_modules/@types/node/events.d.ts:319
 
 #### Defined in
 
-[src/bridge/Bridge.ts:58](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L58)
+[src/bridge/Bridge.ts:58](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L58)
 
 ## Methods
 
@@ -417,7 +417,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:63](https://github.com/S222em/hue.ts/blob/f481e87/src/bridge/Bridge.ts#L63)
+[src/bridge/Bridge.ts:63](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L63)
 
 ___
 

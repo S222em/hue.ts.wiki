@@ -71,7 +71,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L8)
 
 ## Properties
 
@@ -85,7 +85,7 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L48)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:9](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/DimmableLight.ts#L9)
+[src/structures/DimmableLight.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/structures/DimmableLight.ts#L9)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L6)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L55)
+[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L55)
 
 ## Accessors
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:11](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/DimmableLight.ts#L11)
+[src/structures/DimmableLight.ts:11](https://github.com/S222em/hue.ts/blob/112f554/src/structures/DimmableLight.ts#L11)
 
 ___
 
@@ -159,7 +159,7 @@ Light.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
 
 ___
 
@@ -177,7 +177,7 @@ Light.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:15](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/DimmableLight.ts#L15)
+[src/structures/DimmableLight.ts:15](https://github.com/S222em/hue.ts/blob/112f554/src/structures/DimmableLight.ts#L15)
 
 ___
 
@@ -209,7 +209,7 @@ Light.mode
 
 #### Defined in
 
-[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L61)
+[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L61)
 
 ___
 
@@ -227,7 +227,7 @@ Light.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L13)
 
 ## Methods
 
@@ -245,7 +245,7 @@ Light.name
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
 
 ___
 
@@ -269,7 +269,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
 
 ___
 
@@ -293,7 +293,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
 
 ___
 
@@ -317,7 +317,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
 
 ___
 
@@ -342,7 +342,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:23](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/DimmableLight.ts#L23)
+[src/structures/DimmableLight.ts:23](https://github.com/S222em/hue.ts/blob/112f554/src/structures/DimmableLight.ts#L23)
 
 ___
 
@@ -366,7 +366,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L102)
+[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L102)
 
 ___
 
@@ -396,7 +396,7 @@ this is NarrowLight<T\>
 
 #### Defined in
 
-[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L65)
+[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L65)
 
 ___
 
@@ -414,7 +414,7 @@ this is DimmableLight \| MirekLight \| XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L74)
+[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L74)
 
 ___
 
@@ -432,7 +432,7 @@ this is MirekLight \| XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L78)
+[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L78)
 
 ___
 
@@ -450,7 +450,7 @@ this is XyLight \| XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L82)
+[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L82)
 
 ___
 
@@ -468,7 +468,7 @@ this is XysLight
 
 #### Defined in
 
-[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L86)
+[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L86)
 
 ___
 
@@ -486,7 +486,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L57)
+[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L57)
 
 ___
 
@@ -516,7 +516,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
 
 ___
 
@@ -540,7 +540,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L94)
+[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L94)
 
 ___
 
@@ -564,7 +564,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L90)
+[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L90)
 
 ___
 
@@ -585,7 +585,7 @@ ___
 
 #### Defined in
 
-[src/structures/DimmableLight.ts:19](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/DimmableLight.ts#L19)
+[src/structures/DimmableLight.ts:19](https://github.com/S222em/hue.ts/blob/112f554/src/structures/DimmableLight.ts#L19)
 
 ___
 
@@ -609,7 +609,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L17)
 
 ___
 
@@ -633,7 +633,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L106)
+[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L106)
 
 ___
 
@@ -657,4 +657,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Light.ts#L98)
+[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L98)

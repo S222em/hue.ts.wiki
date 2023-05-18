@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/structures/Room.ts:8](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Room.ts#L8)
+[src/structures/Room.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Room.ts#L8)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:7](https://github.com/S222em/hue.ts/blob/f481e87/src/structures/Room.ts#L7)
+[src/structures/Room.ts:7](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Room.ts#L7)
