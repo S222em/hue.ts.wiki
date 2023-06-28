@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<[`Scene`](../wiki/ApiResourceType#scene)\>
+- [`NamedResource`](../wiki/NamedResource)<[`Scene`](../wiki/ResourceType#scene)\>
 
   ↳ **`Scene`**
 
@@ -14,17 +14,18 @@
 
 ### Properties
 
-- [bridge](../wiki/Scene#bridge)
 - [data](../wiki/Scene#data)
+- [hue](../wiki/Scene#hue)
 - [type](../wiki/Scene#type)
 
 ### Accessors
 
 - [actions](../wiki/Scene#actions)
-- [group](../wiki/Scene#group)
-- [groupIdentifier](../wiki/Scene#groupidentifier)
+- [archeType](../wiki/Scene#archetype)
+- [groupId](../wiki/Scene#groupid)
 - [id](../wiki/Scene#id)
 - [identifier](../wiki/Scene#identifier)
+- [manager](../wiki/Scene#manager)
 - [name](../wiki/Scene#name)
 - [speed](../wiki/Scene#speed)
 
@@ -32,12 +33,16 @@
 
 - [\_clone](../wiki/Scene#_clone)
 - [\_patch](../wiki/Scene#_patch)
-- [\_put](../wiki/Scene#_put)
 - [\_update](../wiki/Scene#_update)
 - [actionFor](../wiki/Scene#actionfor)
+- [createActionFor](../wiki/Scene#createactionfor)
+- [delete](../wiki/Scene#delete)
 - [edit](../wiki/Scene#edit)
+- [editActionFor](../wiki/Scene#editactionfor)
 - [isType](../wiki/Scene#istype)
 - [recall](../wiki/Scene#recall)
+- [setActions](../wiki/Scene#setactions)
+- [setArcheType](../wiki/Scene#setarchetype)
 - [setName](../wiki/Scene#setname)
 
 ## Constructors
@@ -50,8 +55,8 @@
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiSceneGet`](../wiki/ApiSceneGet) & { `metadata`: { `name`: `string`  }  } |
+| `bridge` | [`Hue`](../wiki/Hue) |
+| `data` | `SceneGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  } |
 
 #### Inherited from
 
@@ -59,27 +64,13 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L15)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
-
-#### Defined in
-
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
-
-___
-
 ### data
 
-• **data**: [`ApiSceneGet`](../wiki/ApiSceneGet) & { `metadata`: { `name`: `string`  }  }
+• **data**: `SceneGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  }
 
 #### Inherited from
 
@@ -87,13 +78,27 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L13)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[hue](../wiki/NamedResource#hue)
+
+#### Defined in
+
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
 
 ___
 
 ### type
 
-• **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Scene`
+• **type**: [`ResourceType`](../wiki/ResourceType) = `ResourceType.Scene`
 
 #### Overrides
 
@@ -101,7 +106,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:44](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L44)
+[src/structures/Scene.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L52)
 
 ## Accessors
 
@@ -115,35 +120,39 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:54](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L54)
+[src/structures/Scene.ts:62](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L62)
 
 ___
 
-### group
+### archeType
 
-• `get` **group**(): [`NarrowResource`](../wiki/Exports#narrowresource)
+• `get` **archeType**(): [`ArcheType`](../wiki/ArcheType)
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)
+[`ArcheType`](../wiki/ArcheType)
+
+#### Inherited from
+
+NamedResource.archeType
 
 #### Defined in
 
-[src/structures/Scene.ts:46](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L46)
+[src/structures/NamedResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L24)
 
 ___
 
-### groupIdentifier
+### groupId
 
-• `get` **groupIdentifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **groupId**(): `string`
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+`string`
 
 #### Defined in
 
-[src/structures/Scene.ts:50](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L50)
+[src/structures/Scene.ts:58](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L58)
 
 ___
 
@@ -161,17 +170,17 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Inherited from
 
@@ -179,7 +188,25 @@ NamedResource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+
+___
+
+### manager
+
+• `get` **manager**(): [`SceneManager`](../wiki/SceneManager)
+
+#### Returns
+
+[`SceneManager`](../wiki/SceneManager)
+
+#### Overrides
+
+NamedResource.manager
+
+#### Defined in
+
+[src/structures/Scene.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L54)
 
 ___
 
@@ -197,7 +224,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
 
 ___
 
@@ -211,7 +238,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L73)
+[src/structures/Scene.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L77)
 
 ## Methods
 
@@ -229,7 +256,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -241,7 +268,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiSceneGet`](../wiki/ApiSceneGet)\> |
+| `data` | `Partial`<`SceneGet`\> |
 
 #### Returns
 
@@ -253,31 +280,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiScenePut`](../wiki/ApiScenePut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -289,7 +292,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiSceneGet`](../wiki/ApiSceneGet)\> |
+| `data` | `Partial`<`SceneGet`\> |
 
 #### Returns
 
@@ -301,19 +304,19 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
 
 ___
 
 ### actionFor
 
-▸ **actionFor**(`identifier`): `undefined` \| [`SceneAction`](../wiki/SceneAction)
+▸ **actionFor**(`id`): `undefined` \| [`SceneAction`](../wiki/SceneAction)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `identifier` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`Light`](../wiki/ApiResourceType#light)\> |
+| `id` | `string` |
 
 #### Returns
 
@@ -321,7 +324,42 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L69)
+[src/structures/Scene.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L81)
+
+___
+
+### createActionFor
+
+▸ **createActionFor**(`id`, `options`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `id` | `string` |
+| `options` | `Omit`<[`SceneAction`](../wiki/SceneAction), ``"id"``\> |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Scene.ts:89](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L89)
+
+___
+
+### delete
+
+▸ **delete**(): `Promise`<`void`\>
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Scene.ts:112](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L112)
 
 ___
 
@@ -345,7 +383,28 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:81](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L81)
+[src/structures/Scene.ts:108](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L108)
+
+___
+
+### editActionFor
+
+▸ **editActionFor**(`id`, `options`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `id` | `string` |
+| `options` | `Omit`<[`SceneAction`](../wiki/SceneAction), ``"id"``\> |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Scene.ts:95](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L95)
 
 ___
 
@@ -357,7 +416,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -375,7 +434,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
 
 ___
 
@@ -398,7 +457,51 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L77)
+[src/structures/Scene.ts:85](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L85)
+
+___
+
+### setActions
+
+▸ **setActions**(`actions`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `actions` | [`SceneAction`](../wiki/SceneAction)[] |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Scene.ts:104](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L104)
+
+___
+
+### setArcheType
+
+▸ **setArcheType**(`archeType`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `archeType` | [`ArcheType`](../wiki/ArcheType) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[setArcheType](../wiki/NamedResource#setarchetype)
+
+#### Defined in
+
+[src/structures/NamedResource.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L32)
 
 ___
 
@@ -422,4 +525,4 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)

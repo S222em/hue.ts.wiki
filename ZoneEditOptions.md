@@ -1,21 +1,42 @@
 # Interface: ZoneEditOptions
 
+## Hierarchy
+
+- `ArcheTypeResourceEditOptions`
+
+  ↳ **`ZoneEditOptions`**
+
 ## Table of contents
 
 ### Properties
 
+- [archeType](../wiki/ZoneEditOptions#archetype)
 - [children](../wiki/ZoneEditOptions#children)
 - [name](../wiki/ZoneEditOptions#name)
 
 ## Properties
 
-### children
+### archeType
 
-• `Optional` **children**: [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+• `Optional` **archeType**: [`ArcheType`](../wiki/ArcheType)
+
+#### Inherited from
+
+ArcheTypeResourceEditOptions.archeType
 
 #### Defined in
 
-[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L8)
+[src/structures/ArcheTypeResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L7)
+
+___
+
+### children
+
+• `Optional` **children**: `string`[]
+
+#### Defined in
+
+[src/structures/Zone.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L8)
 
 ___
 
@@ -23,6 +44,10 @@ ___
 
 • `Optional` **name**: `string`
 
+#### Inherited from
+
+ArcheTypeResourceEditOptions.name
+
 #### Defined in
 
-[src/structures/Zone.ts:7](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L7)
+[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L7)

@@ -4,15 +4,19 @@
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 ## Hierarchy
 
 - **`Resource`**
 
+  ↳ [`DevicePower`](../wiki/DevicePower)
+
   ↳ [`GroupedLight`](../wiki/GroupedLight)
 
   ↳ [`NamedResource`](../wiki/NamedResource)
+
+  ↳ [`Motion`](../wiki/Motion)
 
 ## Table of contents
 
@@ -22,8 +26,9 @@
 
 ### Properties
 
-- [bridge](../wiki/Resource#bridge)
 - [data](../wiki/Resource#data)
+- [hue](../wiki/Resource#hue)
+- [manager](../wiki/Resource#manager)
 - [type](../wiki/Resource#type)
 
 ### Accessors
@@ -35,63 +40,71 @@
 
 - [\_clone](../wiki/Resource#_clone)
 - [\_patch](../wiki/Resource#_patch)
-- [\_put](../wiki/Resource#_put)
 - [\_update](../wiki/Resource#_update)
-- [edit](../wiki/Resource#edit)
 - [isType](../wiki/Resource#istype)
 
 ## Constructors
 
 ### constructor
 
-• **new Resource**<`T`\>(`bridge`, `data`)
+• **new Resource**<`T`\>(`hue`, `data`)
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\> |
+| `hue` | [`Hue`](../wiki/Hue) |
+| `data` | [`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\> |
 
 #### Defined in
 
-[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L60)
+[src/structures/Resource.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L64)
 
 ## Properties
 
-### bridge
+### data
 
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
+• **data**: [`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\>
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
+[src/structures/Resource.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L54)
 
 ___
 
-### data
+### hue
 
-• **data**: [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
 
 #### Defined in
 
-[src/structures/Resource.ts:50](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L50)
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
+
+___
+
+### manager
+
+• `Readonly` `Abstract` **manager**: [`Manager`](../wiki/Manager)<`T`\>
+
+#### Defined in
+
+[src/structures/Resource.ts:53](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L53)
 
 ___
 
 ### type
 
-• `Readonly` `Abstract` **type**: [`ApiResourceType`](../wiki/ApiResourceType)
+• `Readonly` `Abstract` **type**: [`ResourceType`](../wiki/ResourceType)
 
 #### Defined in
 
-[src/structures/Resource.ts:49](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L49)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L52)
 
 ## Accessors
 
@@ -105,21 +118,21 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
 
 ## Methods
 
@@ -133,7 +146,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -145,7 +158,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
+| `data` | `Partial`<[`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\>\> |
 
 #### Returns
 
@@ -153,27 +166,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiResourceTypePut`](../wiki/Exports#apiresourcetypeput)<`T`\> |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -185,7 +178,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
+| `data` | `Partial`<[`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\>\> |
 
 #### Returns
 
@@ -193,27 +186,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
-
-___
-
-### edit
-
-▸ `Abstract` **edit**(`options`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | `Record`<`string`, `any`\> |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/Resource.ts:87](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L87)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
 
 ___
 
@@ -225,7 +198,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -239,4 +212,4 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)

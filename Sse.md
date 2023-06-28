@@ -8,47 +8,34 @@
 
 ### Properties
 
-- [bridge](../wiki/Sse#bridge)
 - [connection](../wiki/Sse#connection)
 - [dispatcher](../wiki/Sse#dispatcher)
+- [hue](../wiki/Sse#hue)
 
 ### Methods
 
-- [add](../wiki/Sse#add)
+- [\_parse](../wiki/Sse#_parse)
 - [connect](../wiki/Sse#connect)
 - [debug](../wiki/Sse#debug)
-- [delete](../wiki/Sse#delete)
 - [event](../wiki/Sse#event)
-- [parse](../wiki/Sse#parse)
-- [update](../wiki/Sse#update)
 
 ## Constructors
 
 ### constructor
 
-• **new Sse**(`bridge`)
+• **new Sse**(`hue`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
+| `hue` | [`Hue`](../wiki/Hue) |
 
 #### Defined in
 
-[src/connections/Sse.ts:39](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L39)
+[src/connections/Sse.ts:12](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L12)
 
 ## Properties
-
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Defined in
-
-[src/connections/Sse.ts:35](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L35)
-
-___
 
 ### connection
 
@@ -56,7 +43,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:37](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L37)
+[src/connections/Sse.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L10)
 
 ___
 
@@ -66,27 +53,37 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:36](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L36)
+[src/connections/Sse.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L9)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Defined in
+
+[src/connections/Sse.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L8)
 
 ## Methods
 
-### add
+### \_parse
 
-▸ **add**(`data`): `void`
+▸ **_parse**(`raw`): `Record`<`string`, `any`\>[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Record`<`string`, `any`\> |
+| `raw` | `string` |
 
 #### Returns
 
-`void`
+`Record`<`string`, `any`\>[]
 
 #### Defined in
 
-[src/connections/Sse.ts:108](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L108)
+[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L82)
 
 ___
 
@@ -100,7 +97,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:57](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L57)
+[src/connections/Sse.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L30)
 
 ___
 
@@ -120,27 +117,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:53](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L53)
-
-___
-
-### delete
-
-▸ **delete**(`data`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `Record`<`string`, `any`\> |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[src/connections/Sse.ts:130](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L130)
+[src/connections/Sse.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L26)
 
 ___
 
@@ -160,44 +137,4 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L82)
-
-___
-
-### parse
-
-▸ **parse**(`raw`): `Record`<`string`, `any`\>[]
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `raw` | `string` |
-
-#### Returns
-
-`Record`<`string`, `any`\>[]
-
-#### Defined in
-
-[src/connections/Sse.ts:144](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L144)
-
-___
-
-### update
-
-▸ **update**(`data`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `Record`<`string`, `any`\> |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[src/connections/Sse.ts:118](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L118)
+[src/connections/Sse.ts:55](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L55)

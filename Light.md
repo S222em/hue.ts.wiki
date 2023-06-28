@@ -2,11 +2,9 @@
 
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<[`Light`](../wiki/ApiResourceType#light)\>
+- `ArcheTypeResource`<[`Light`](../wiki/ResourceType#light)\>
 
   ↳ **`Light`**
-
-  ↳↳ [`DimmableLight`](../wiki/DimmableLight)
 
 ## Table of contents
 
@@ -16,15 +14,27 @@
 
 ### Properties
 
-- [bridge](../wiki/Light#bridge)
-- [capabilities](../wiki/Light#capabilities)
 - [data](../wiki/Light#data)
+- [hue](../wiki/Light#hue)
 - [type](../wiki/Light#type)
 
 ### Accessors
 
+- [archeType](../wiki/Light#archetype)
+- [brightness](../wiki/Light#brightness)
+- [color](../wiki/Light#color)
+- [colorTemperature](../wiki/Light#colortemperature)
+- [gamut](../wiki/Light#gamut)
+- [gradient](../wiki/Light#gradient)
 - [id](../wiki/Light#id)
 - [identifier](../wiki/Light#identifier)
+- [manager](../wiki/Light#manager)
+- [maxColorTemperature](../wiki/Light#maxcolortemperature)
+- [maxGamutBlue](../wiki/Light#maxgamutblue)
+- [maxGamutGreen](../wiki/Light#maxgamutgreen)
+- [maxGamutRed](../wiki/Light#maxgamutred)
+- [minBrightnessLevel](../wiki/Light#minbrightnesslevel)
+- [minColorTemperature](../wiki/Light#mincolortemperature)
 - [mode](../wiki/Light#mode)
 - [name](../wiki/Light#name)
 
@@ -32,19 +42,24 @@
 
 - [\_clone](../wiki/Light#_clone)
 - [\_patch](../wiki/Light#_patch)
-- [\_put](../wiki/Light#_put)
 - [\_update](../wiki/Light#_update)
+- [colorInRange](../wiki/Light#colorinrange)
+- [colorToRange](../wiki/Light#colortorange)
 - [edit](../wiki/Light#edit)
 - [effect](../wiki/Light#effect)
-- [isCapableOf](../wiki/Light#iscapableof)
+- [isCapableOfColor](../wiki/Light#iscapableofcolor)
+- [isCapableOfColorTemperature](../wiki/Light#iscapableofcolortemperature)
 - [isCapableOfDimming](../wiki/Light#iscapableofdimming)
-- [isCapableOfMirek](../wiki/Light#iscapableofmirek)
-- [isCapableOfXy](../wiki/Light#iscapableofxy)
-- [isCapableOfXys](../wiki/Light#iscapableofxys)
+- [isCapableOfGradient](../wiki/Light#iscapableofgradient)
 - [isOn](../wiki/Light#ison)
 - [isType](../wiki/Light#istype)
 - [off](../wiki/Light#off)
 - [on](../wiki/Light#on)
+- [setArcheType](../wiki/Light#setarchetype)
+- [setBrightness](../wiki/Light#setbrightness)
+- [setColor](../wiki/Light#setcolor)
+- [setGradient](../wiki/Light#setgradient)
+- [setMirek](../wiki/Light#setmirek)
 - [setName](../wiki/Light#setname)
 - [timedEffect](../wiki/Light#timedeffect)
 - [toggle](../wiki/Light#toggle)
@@ -59,70 +74,148 @@
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiLightGet`](../wiki/ApiLightGet) & { `metadata`: { `name`: `string`  }  } |
+| `bridge` | [`Hue`](../wiki/Hue) |
+| `data` | `LightGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  } |
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[constructor](../wiki/NamedResource#constructor)
+ArcheTypeResource<ResourceType.Light\>.constructor
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L8)
+[src/structures/ArcheTypeResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L15)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
-
-#### Defined in
-
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
-
-___
-
-### capabilities
-
-• **capabilities**: [`LightCapabilities`](../wiki/LightCapabilities) = `LightCapabilities.None`
-
-#### Defined in
-
-[src/structures/Light.ts:54](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L54)
-
-___
-
 ### data
 
-• **data**: [`ApiLightGet`](../wiki/ApiLightGet) & { `metadata`: { `name`: `string`  }  }
+• **data**: `LightGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  }
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[data](../wiki/NamedResource#data)
+ArcheTypeResource.data
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L6)
+[src/structures/ArcheTypeResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L13)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Inherited from
+
+ArcheTypeResource.hue
+
+#### Defined in
+
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
 
 ___
 
 ### type
 
-• **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Light`
+• **type**: [`ResourceType`](../wiki/ResourceType) = `ResourceType.Light`
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[type](../wiki/NamedResource#type)
+ArcheTypeResource.type
 
 #### Defined in
 
-[src/structures/Light.ts:55](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L55)
+[src/structures/Light.ts:76](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L76)
 
 ## Accessors
+
+### archeType
+
+• `get` **archeType**(): [`ArcheType`](../wiki/ArcheType)
+
+#### Returns
+
+[`ArcheType`](../wiki/ArcheType)
+
+#### Inherited from
+
+ArcheTypeResource.archeType
+
+#### Defined in
+
+[src/structures/ArcheTypeResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L20)
+
+___
+
+### brightness
+
+• `get` **brightness**(): `undefined` \| `number`
+
+#### Returns
+
+`undefined` \| `number`
+
+#### Defined in
+
+[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L86)
+
+___
+
+### color
+
+• `get` **color**(): `undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L106)
+
+___
+
+### colorTemperature
+
+• `get` **colorTemperature**(): `undefined` \| `number`
+
+#### Returns
+
+`undefined` \| `number`
+
+#### Defined in
+
+[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L94)
+
+___
+
+### gamut
+
+• `get` **gamut**(): `undefined` \| [`Gamut`](../wiki/Gamut)
+
+#### Returns
+
+`undefined` \| [`Gamut`](../wiki/Gamut)
+
+#### Defined in
+
+[src/structures/Light.ts:130](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L130)
+
+___
+
+### gradient
+
+• `get` **gradient**(): `undefined` \| [`XyPoint`](../wiki/XyPoint)[]
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)[]
+
+#### Defined in
+
+[src/structures/Light.ts:136](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L136)
+
+___
 
 ### id
 
@@ -134,43 +227,145 @@ ___
 
 #### Inherited from
 
-NamedResource.id
+ArcheTypeResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Inherited from
 
-NamedResource.identifier
+ArcheTypeResource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+
+___
+
+### manager
+
+• `get` **manager**(): [`LightManager`](../wiki/LightManager)
+
+#### Returns
+
+[`LightManager`](../wiki/LightManager)
+
+#### Overrides
+
+ArcheTypeResource.manager
+
+#### Defined in
+
+[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L78)
+
+___
+
+### maxColorTemperature
+
+• `get` **maxColorTemperature**(): `undefined` \| `number`
+
+#### Returns
+
+`undefined` \| `number`
+
+#### Defined in
+
+[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L102)
+
+___
+
+### maxGamutBlue
+
+• `get` **maxGamutBlue**(): `undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Light.ts:124](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L124)
+
+___
+
+### maxGamutGreen
+
+• `get` **maxGamutGreen**(): `undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Light.ts:118](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L118)
+
+___
+
+### maxGamutRed
+
+• `get` **maxGamutRed**(): `undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Light.ts:112](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L112)
+
+___
+
+### minBrightnessLevel
+
+• `get` **minBrightnessLevel**(): `undefined` \| `number`
+
+#### Returns
+
+`undefined` \| `number`
+
+#### Defined in
+
+[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L90)
+
+___
+
+### minColorTemperature
+
+• `get` **minColorTemperature**(): `undefined` \| `number`
+
+#### Returns
+
+`undefined` \| `number`
+
+#### Defined in
+
+[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L98)
 
 ___
 
 ### mode
 
-• `get` **mode**(): ``"normal"`` \| ``"streaming"``
+• `get` **mode**(): [`LightMode`](../wiki/LightMode)
 
 #### Returns
 
-``"normal"`` \| ``"streaming"``
+[`LightMode`](../wiki/LightMode)
 
 #### Defined in
 
-[src/structures/Light.ts:61](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L61)
+[src/structures/Light.ts:140](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L140)
 
 ___
 
@@ -184,11 +379,11 @@ ___
 
 #### Inherited from
 
-NamedResource.name
+ArcheTypeResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
 
 ## Methods
 
@@ -202,11 +397,11 @@ NamedResource.name
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_clone](../wiki/NamedResource#_clone)
+ArcheTypeResource.\_clone
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -218,7 +413,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiLightGet`](../wiki/ApiLightGet)\> |
+| `data` | `Partial`<`LightGet`\> |
 
 #### Returns
 
@@ -226,35 +421,11 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_patch](../wiki/NamedResource#_patch)
+ArcheTypeResource.\_patch
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiLightPut`](../wiki/ApiLightPut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -266,7 +437,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiLightGet`](../wiki/ApiLightGet)\> |
+| `data` | `Partial`<`LightGet`\> |
 
 #### Returns
 
@@ -274,24 +445,63 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[_update](../wiki/NamedResource#_update)
+ArcheTypeResource.\_update
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
+
+___
+
+### colorInRange
+
+▸ **colorInRange**(`color`): `undefined` \| `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `color` | [`XyPoint`](../wiki/XyPoint) |
+
+#### Returns
+
+`undefined` \| `boolean`
+
+#### Defined in
+
+[src/structures/Light.ts:172](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L172)
+
+___
+
+### colorToRange
+
+▸ **colorToRange**(`color`): `undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `color` | [`XyPoint`](../wiki/XyPoint) |
+
+#### Returns
+
+`undefined` \| [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Light.ts:176](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L176)
 
 ___
 
 ### edit
 
-▸ **edit**(`options`, `_inject?`): `Promise`<`void`\>
+▸ **edit**(`options`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `options` | [`LightEditOptions`](../wiki/LightEditOptions) |
-| `_inject?` | [`ApiLightPut`](../wiki/ApiLightPut) |
 
 #### Returns
 
@@ -299,11 +509,11 @@ ___
 
 #### Overrides
 
-[NamedResource](../wiki/NamedResource).[edit](../wiki/NamedResource#edit)
+ArcheTypeResource.edit
 
 #### Defined in
 
-[src/structures/Light.ts:110](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L110)
+[src/structures/Light.ts:188](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L188)
 
 ___
 
@@ -315,7 +525,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `effect` | `undefined` \| ``"fire"`` \| ``"candle"`` \| ``"no_effect"`` |
+| `effect` | `undefined` \| [`LightEffect`](../wiki/LightEffect) |
 
 #### Returns
 
@@ -323,89 +533,63 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:102](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L102)
+[src/structures/Light.ts:156](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L156)
 
 ___
 
-### isCapableOf
+### isCapableOfColor
 
-▸ **isCapableOf**<`T`\>(`capability`): this is NarrowLight<T\>
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`LightCapabilities`](../wiki/LightCapabilities) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `capability` | `T` |
+▸ **isCapableOfColor**(): this is Light & LightIsCapableOfColor
 
 #### Returns
 
-this is NarrowLight<T\>
+this is Light & LightIsCapableOfColor
 
 #### Defined in
 
-[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L65)
+[src/structures/Light.ts:200](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L200)
+
+___
+
+### isCapableOfColorTemperature
+
+▸ **isCapableOfColorTemperature**(): this is Light & LightIsCapableOfColorTemperature
+
+#### Returns
+
+this is Light & LightIsCapableOfColorTemperature
+
+#### Defined in
+
+[src/structures/Light.ts:196](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L196)
 
 ___
 
 ### isCapableOfDimming
 
-▸ **isCapableOfDimming**(): this is DimmableLight \| MirekLight \| XyLight \| XysLight
+▸ **isCapableOfDimming**(): this is Light & LightIsCapableOfDimming
 
 #### Returns
 
-this is DimmableLight \| MirekLight \| XyLight \| XysLight
+this is Light & LightIsCapableOfDimming
 
 #### Defined in
 
-[src/structures/Light.ts:74](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L74)
+[src/structures/Light.ts:192](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L192)
 
 ___
 
-### isCapableOfMirek
+### isCapableOfGradient
 
-▸ **isCapableOfMirek**(): this is MirekLight \| XyLight \| XysLight
-
-#### Returns
-
-this is MirekLight \| XyLight \| XysLight
-
-#### Defined in
-
-[src/structures/Light.ts:78](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L78)
-
-___
-
-### isCapableOfXy
-
-▸ **isCapableOfXy**(): this is XyLight \| XysLight
+▸ **isCapableOfGradient**(): this is Light & LightIsCapableOfGradient
 
 #### Returns
 
-this is XyLight \| XysLight
+this is Light & LightIsCapableOfGradient
 
 #### Defined in
 
-[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L82)
-
-___
-
-### isCapableOfXys
-
-▸ **isCapableOfXys**(): this is XysLight
-
-#### Returns
-
-this is XysLight
-
-#### Defined in
-
-[src/structures/Light.ts:86](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L86)
+[src/structures/Light.ts:204](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L204)
 
 ___
 
@@ -419,7 +603,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:57](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L57)
+[src/structures/Light.ts:82](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L82)
 
 ___
 
@@ -431,7 +615,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -445,11 +629,11 @@ this is NarrowResource<T\>
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[isType](../wiki/NamedResource#istype)
+ArcheTypeResource.isType
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
 
 ___
 
@@ -469,7 +653,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:94](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L94)
+[src/structures/Light.ts:148](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L148)
 
 ___
 
@@ -489,7 +673,115 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:90](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L90)
+[src/structures/Light.ts:144](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L144)
+
+___
+
+### setArcheType
+
+▸ **setArcheType**(`archeType`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `archeType` | [`ArcheType`](../wiki/ArcheType) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+ArcheTypeResource.setArcheType
+
+#### Defined in
+
+[src/structures/ArcheTypeResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L24)
+
+___
+
+### setBrightness
+
+▸ **setBrightness**(`brightness`, `duration?`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `brightness` | `undefined` \| `number` |
+| `duration?` | `number` |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Light.ts:164](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L164)
+
+___
+
+### setColor
+
+▸ **setColor**(`color`, `duration?`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `color` | `undefined` \| [`XyPoint`](../wiki/XyPoint) |
+| `duration?` | `number` |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Light.ts:180](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L180)
+
+___
+
+### setGradient
+
+▸ **setGradient**(`gradient`, `duration?`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `gradient` | `undefined` \| [`XyPoint`](../wiki/XyPoint)[] |
+| `duration?` | `number` |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Light.ts:184](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L184)
+
+___
+
+### setMirek
+
+▸ **setMirek**(`mirek`, `duration?`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `mirek` | `undefined` \| `number` |
+| `duration?` | `number` |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Light.ts:168](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L168)
 
 ___
 
@@ -509,11 +801,11 @@ ___
 
 #### Inherited from
 
-[NamedResource](../wiki/NamedResource).[setName](../wiki/NamedResource#setname)
+ArcheTypeResource.setName
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)
 
 ___
 
@@ -525,7 +817,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `timedEffects` | `undefined` \| { `duration?`: `number` ; `effect?`: ``"no_effect"`` \| ``"sunrise"``  } |
+| `timedEffects` | `undefined` \| { `duration?`: `number` ; `effect?`: [`LightTimedEffect`](../wiki/LightTimedEffect)  } |
 
 #### Returns
 
@@ -533,7 +825,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:106](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L106)
+[src/structures/Light.ts:160](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L160)
 
 ___
 
@@ -553,4 +845,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:98](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L98)
+[src/structures/Light.ts:152](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L152)

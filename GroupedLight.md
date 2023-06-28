@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- [`Resource`](../wiki/Resource)<[`GroupedLight`](../wiki/ApiResourceType#groupedlight)\>
+- [`Resource`](../wiki/Resource)<[`GroupedLight`](../wiki/ResourceType#groupedlight)\>
 
   ↳ **`GroupedLight`**
 
@@ -14,8 +14,8 @@
 
 ### Properties
 
-- [bridge](../wiki/GroupedLight#bridge)
 - [data](../wiki/GroupedLight#data)
+- [hue](../wiki/GroupedLight#hue)
 - [type](../wiki/GroupedLight#type)
 
 ### Accessors
@@ -23,14 +23,13 @@
 - [brightness](../wiki/GroupedLight#brightness)
 - [id](../wiki/GroupedLight#id)
 - [identifier](../wiki/GroupedLight#identifier)
-- [owner](../wiki/GroupedLight#owner)
-- [ownerIdentifier](../wiki/GroupedLight#owneridentifier)
+- [manager](../wiki/GroupedLight#manager)
+- [ownerId](../wiki/GroupedLight#ownerid)
 
 ### Methods
 
 - [\_clone](../wiki/GroupedLight#_clone)
 - [\_patch](../wiki/GroupedLight#_patch)
-- [\_put](../wiki/GroupedLight#_put)
 - [\_update](../wiki/GroupedLight#_update)
 - [edit](../wiki/GroupedLight#edit)
 - [isOn](../wiki/GroupedLight#ison)
@@ -38,22 +37,22 @@
 - [off](../wiki/GroupedLight#off)
 - [on](../wiki/GroupedLight#on)
 - [setBrightness](../wiki/GroupedLight#setbrightness)
+- [setColor](../wiki/GroupedLight#setcolor)
 - [setMirek](../wiki/GroupedLight#setmirek)
-- [setXy](../wiki/GroupedLight#setxy)
 - [toggle](../wiki/GroupedLight#toggle)
 
 ## Constructors
 
 ### constructor
 
-• **new GroupedLight**(`bridge`, `data`)
+• **new GroupedLight**(`hue`, `data`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiGroupedLightGet`](../wiki/ApiGroupedLightGet) |
+| `hue` | [`Hue`](../wiki/Hue) |
+| `data` | `GroupedLightGet` |
 
 #### Inherited from
 
@@ -61,27 +60,13 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L60)
+[src/structures/Resource.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L64)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Inherited from
-
-[Resource](../wiki/Resource).[bridge](../wiki/Resource#bridge)
-
-#### Defined in
-
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
-
-___
-
 ### data
 
-• **data**: [`ApiGroupedLightGet`](../wiki/ApiGroupedLightGet)
+• **data**: `GroupedLightGet`
 
 #### Inherited from
 
@@ -89,13 +74,27 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:50](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L50)
+[src/structures/Resource.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L54)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Inherited from
+
+[Resource](../wiki/Resource).[hue](../wiki/Resource#hue)
+
+#### Defined in
+
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
 
 ___
 
 ### type
 
-• **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.GroupedLight`
+• **type**: [`ResourceType`](../wiki/ResourceType) = `ResourceType.GroupedLight`
 
 #### Overrides
 
@@ -103,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L14)
+[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L14)
 
 ## Accessors
 
@@ -117,7 +116,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:28](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L28)
+[src/structures/GroupedLight.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L28)
 
 ___
 
@@ -135,17 +134,17 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Inherited from
 
@@ -153,35 +152,39 @@ Resource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
 
 ___
 
-### owner
+### manager
 
-• `get` **owner**(): [`NarrowResource`](../wiki/Exports#narrowresource)
+• `get` **manager**(): [`GroupedLightManager`](../wiki/GroupedLightManager)
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)
+[`GroupedLightManager`](../wiki/GroupedLightManager)
+
+#### Overrides
+
+Resource.manager
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:16](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L16)
+[src/structures/GroupedLight.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L16)
 
 ___
 
-### ownerIdentifier
+### ownerId
 
-• `get` **ownerIdentifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **ownerId**(): `string`
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+`string`
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:20](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L20)
+[src/structures/GroupedLight.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L20)
 
 ## Methods
 
@@ -199,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -211,7 +214,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiGroupedLightGet`](../wiki/ApiGroupedLightGet)\> |
+| `data` | `Partial`<`GroupedLightGet`\> |
 
 #### Returns
 
@@ -223,31 +226,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiGroupedLightPut`](../wiki/ApiGroupedLightPut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Resource](../wiki/Resource).[_put](../wiki/Resource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -259,7 +238,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiGroupedLightGet`](../wiki/ApiGroupedLightGet)\> |
+| `data` | `Partial`<`GroupedLightGet`\> |
 
 #### Returns
 
@@ -271,7 +250,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
 
 ___
 
@@ -289,13 +268,9 @@ ___
 
 `Promise`<`void`\>
 
-#### Overrides
-
-[Resource](../wiki/Resource).[edit](../wiki/Resource#edit)
-
 #### Defined in
 
-[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L56)
+[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L56)
 
 ___
 
@@ -309,7 +284,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:24](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L24)
+[src/structures/GroupedLight.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L24)
 
 ___
 
@@ -321,7 +296,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -339,7 +314,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
 
 ___
 
@@ -353,7 +328,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:36](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L36)
+[src/structures/GroupedLight.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L36)
 
 ___
 
@@ -367,7 +342,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:32](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L32)
+[src/structures/GroupedLight.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L32)
 
 ___
 
@@ -387,7 +362,27 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:44](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L44)
+[src/structures/GroupedLight.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L44)
+
+___
+
+### setColor
+
+▸ **setColor**(`color`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `color` | `undefined` \| [`XyPoint`](../wiki/XyPoint) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/GroupedLight.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L52)
 
 ___
 
@@ -407,27 +402,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L48)
-
-___
-
-### setXy
-
-▸ **setXy**(`xy`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `xy` | `undefined` \| [`XyPoint`](../wiki/XyPoint) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/structures/GroupedLight.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L52)
+[src/structures/GroupedLight.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L48)
 
 ___
 
@@ -441,4 +416,4 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:40](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L40)
+[src/structures/GroupedLight.ts:40](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L40)

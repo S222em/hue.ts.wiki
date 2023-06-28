@@ -4,19 +4,13 @@
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 ## Hierarchy
 
 - [`Resource`](../wiki/Resource)<`T`\>
 
   ↳ **`NamedResource`**
-
-  ↳↳ [`Device`](../wiki/Device)
-
-  ↳↳ [`Light`](../wiki/Light)
-
-  ↳↳ [`Room`](../wiki/Room)
 
   ↳↳ [`Scene`](../wiki/Scene)
 
@@ -30,12 +24,14 @@
 
 ### Properties
 
-- [bridge](../wiki/NamedResource#bridge)
 - [data](../wiki/NamedResource#data)
+- [hue](../wiki/NamedResource#hue)
+- [manager](../wiki/NamedResource#manager)
 - [type](../wiki/NamedResource#type)
 
 ### Accessors
 
+- [archeType](../wiki/NamedResource#archetype)
 - [id](../wiki/NamedResource#id)
 - [identifier](../wiki/NamedResource#identifier)
 - [name](../wiki/NamedResource#name)
@@ -44,10 +40,10 @@
 
 - [\_clone](../wiki/NamedResource#_clone)
 - [\_patch](../wiki/NamedResource#_patch)
-- [\_put](../wiki/NamedResource#_put)
 - [\_update](../wiki/NamedResource#_update)
 - [edit](../wiki/NamedResource#edit)
 - [isType](../wiki/NamedResource#istype)
+- [setArcheType](../wiki/NamedResource#setarchetype)
 - [setName](../wiki/NamedResource#setname)
 
 ## Constructors
@@ -60,14 +56,14 @@
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\> & { `metadata`: { `name`: `string`  }  } |
+| `bridge` | [`Hue`](../wiki/Hue) |
+| `data` | [`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\> & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  } |
 
 #### Overrides
 
@@ -75,27 +71,13 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L15)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Inherited from
-
-[Resource](../wiki/Resource).[bridge](../wiki/Resource#bridge)
-
-#### Defined in
-
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
-
-___
-
 ### data
 
-• **data**: [`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\> & { `metadata`: { `name`: `string`  }  }
+• **data**: [`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\> & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  }
 
 #### Overrides
 
@@ -103,13 +85,41 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L13)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Inherited from
+
+[Resource](../wiki/Resource).[hue](../wiki/Resource#hue)
+
+#### Defined in
+
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
+
+___
+
+### manager
+
+• `Readonly` `Abstract` **manager**: [`Manager`](../wiki/Manager)<`T`\>
+
+#### Inherited from
+
+[Resource](../wiki/Resource).[manager](../wiki/Resource#manager)
+
+#### Defined in
+
+[src/structures/Resource.ts:53](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L53)
 
 ___
 
 ### type
 
-• `Readonly` `Abstract` **type**: [`ApiResourceType`](../wiki/ApiResourceType)
+• `Readonly` `Abstract` **type**: [`ResourceType`](../wiki/ResourceType)
 
 #### Inherited from
 
@@ -117,9 +127,23 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:49](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L49)
+[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L52)
 
 ## Accessors
+
+### archeType
+
+• `get` **archeType**(): [`ArcheType`](../wiki/ArcheType)
+
+#### Returns
+
+[`ArcheType`](../wiki/ArcheType)
+
+#### Defined in
+
+[src/structures/NamedResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L24)
+
+___
 
 ### id
 
@@ -135,17 +159,17 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Inherited from
 
@@ -153,7 +177,7 @@ Resource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
 
 ___
 
@@ -167,7 +191,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
 
 ## Methods
 
@@ -185,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -197,7 +221,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
+| `data` | `Partial`<[`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\>\> |
 
 #### Returns
 
@@ -209,31 +233,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiResourceTypePut`](../wiki/Exports#apiresourcetypeput)<`T`\> |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[Resource](../wiki/Resource).[_put](../wiki/Resource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -245,7 +245,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiResourceTypeGet`](../wiki/Exports#apiresourcetypeget)<`T`\>\> |
+| `data` | `Partial`<[`ResourceTypeGet`](../wiki/Exports#resourcetypeget)<`T`\>\> |
 
 #### Returns
 
@@ -257,7 +257,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
 
 ___
 
@@ -270,19 +270,16 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `options` | `Object` |
+| `options.archeType?` | [`ArcheType`](../wiki/ArcheType) |
 | `options.name?` | `string` |
 
 #### Returns
 
 `Promise`<`void`\>
 
-#### Overrides
-
-[Resource](../wiki/Resource).[edit](../wiki/Resource#edit)
-
 #### Defined in
 
-[src/structures/NamedResource.ts:21](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L21)
+[src/structures/NamedResource.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L36)
 
 ___
 
@@ -294,7 +291,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -312,7 +309,27 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
+
+___
+
+### setArcheType
+
+▸ **setArcheType**(`archeType`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `archeType` | [`ArcheType`](../wiki/ArcheType) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/NamedResource.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L32)
 
 ___
 
@@ -332,4 +349,4 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)

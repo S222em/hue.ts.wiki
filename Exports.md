@@ -4,88 +4,88 @@
 
 ### Enumerations
 
-- [ApiResourceType](../wiki/ApiResourceType)
+- [ArcheType](../wiki/ArcheType)
+- [DevicePowerBatteryState](../wiki/DevicePowerBatteryState)
 - [LightCapabilities](../wiki/LightCapabilities)
+- [LightEffect](../wiki/LightEffect)
+- [LightMode](../wiki/LightMode)
+- [LightTimedEffect](../wiki/LightTimedEffect)
+- [ResourceType](../wiki/ResourceType)
 - [RestRequestType](../wiki/RestRequestType)
+- [SceneRecallAction](../wiki/SceneRecallAction)
 
 ### Classes
 
-- [Bridge](../wiki/Bridge)
 - [Device](../wiki/Device)
-- [DimmableLight](../wiki/DimmableLight)
+- [DeviceManager](../wiki/DeviceManager)
+- [DevicePower](../wiki/DevicePower)
+- [DevicePowerManager](../wiki/DevicePowerManager)
 - [GroupedLight](../wiki/GroupedLight)
+- [GroupedLightManager](../wiki/GroupedLightManager)
+- [Hue](../wiki/Hue)
 - [Light](../wiki/Light)
+- [LightManager](../wiki/LightManager)
 - [Limit](../wiki/Limit)
-- [MirekLight](../wiki/MirekLight)
+- [Manager](../wiki/Manager)
+- [Motion](../wiki/Motion)
+- [MotionManager](../wiki/MotionManager)
 - [NamedResource](../wiki/NamedResource)
 - [Resource](../wiki/Resource)
-- [ResourceManager](../wiki/ResourceManager)
 - [Rest](../wiki/Rest)
 - [Room](../wiki/Room)
+- [RoomManager](../wiki/RoomManager)
 - [Scene](../wiki/Scene)
+- [SceneManager](../wiki/SceneManager)
 - [Sse](../wiki/Sse)
-- [XyLight](../wiki/XyLight)
-- [XysLight](../wiki/XysLight)
 - [Zone](../wiki/Zone)
+- [ZoneManager](../wiki/ZoneManager)
 
 ### Interfaces
 
-- [ApiDeviceGet](../wiki/ApiDeviceGet)
-- [ApiDevicePut](../wiki/ApiDevicePut)
-- [ApiGroupedLightGet](../wiki/ApiGroupedLightGet)
-- [ApiGroupedLightPut](../wiki/ApiGroupedLightPut)
-- [ApiLightGet](../wiki/ApiLightGet)
-- [ApiLightPut](../wiki/ApiLightPut)
-- [ApiResourceTypesGet](../wiki/ApiResourceTypesGet)
-- [ApiResourceTypesPost](../wiki/ApiResourceTypesPost)
-- [ApiResourceTypesPut](../wiki/ApiResourceTypesPut)
-- [ApiRoomGet](../wiki/ApiRoomGet)
-- [ApiRoomPost](../wiki/ApiRoomPost)
-- [ApiRoomPut](../wiki/ApiRoomPut)
-- [ApiSceneGet](../wiki/ApiSceneGet)
-- [ApiScenePost](../wiki/ApiScenePost)
-- [ApiScenePut](../wiki/ApiScenePut)
-- [ApiZoneGet](../wiki/ApiZoneGet)
-- [ApiZonePost](../wiki/ApiZonePost)
-- [ApiZonePut](../wiki/ApiZonePut)
-- [BridgeConnectionOptions](../wiki/BridgeConnectionOptions)
-- [BridgeEvents](../wiki/BridgeEvents)
-- [BridgeOptions](../wiki/BridgeOptions)
-- [DeviceEditOptions](../wiki/DeviceEditOptions)
-- [DimmableLightEditOptions](../wiki/DimmableLightEditOptions)
-- [ExternalBridgeConnectionOptions](../wiki/ExternalBridgeConnectionOptions)
+- [ExternalHueConnectionOptions](../wiki/ExternalHueConnectionOptions)
 - [Gamut](../wiki/Gamut)
 - [GroupedLightEditOptions](../wiki/GroupedLightEditOptions)
+- [HueConnectionOptions](../wiki/HueConnectionOptions)
+- [HueEvents](../wiki/HueEvents)
+- [HueOptions](../wiki/HueOptions)
 - [LightEditOptions](../wiki/LightEditOptions)
-- [LightStateOptions](../wiki/LightStateOptions)
-- [Lights](../wiki/Lights)
-- [LocalBridgeConnectionsOptions](../wiki/LocalBridgeConnectionsOptions)
-- [MirekLightEditOptions](../wiki/MirekLightEditOptions)
+- [LightIsCapableOfColor](../wiki/LightIsCapableOfColor)
+- [LightIsCapableOfColorTemperature](../wiki/LightIsCapableOfColorTemperature)
+- [LightIsCapableOfDimming](../wiki/LightIsCapableOfDimming)
+- [LightIsCapableOfGradient](../wiki/LightIsCapableOfGradient)
+- [LocalHueConnectionsOptions](../wiki/LocalHueConnectionsOptions)
+- [MotionEditOptions](../wiki/MotionEditOptions)
+- [NamedResourceEditOptions](../wiki/NamedResourceEditOptions)
 - [RGB](../wiki/RGB)
 - [RateLimits](../wiki/RateLimits)
 - [Request](../wiki/Request)
-- [ResolveOptions](../wiki/ResolveOptions)
 - [ResourceIdentifier](../wiki/ResourceIdentifier)
+- [ResourceTypesGet](../wiki/ResourceTypesGet)
+- [ResourceTypesPost](../wiki/ResourceTypesPost)
+- [ResourceTypesPut](../wiki/ResourceTypesPut)
 - [Resources](../wiki/Resources)
 - [Response](../wiki/Response)
 - [RoomEditOptions](../wiki/RoomEditOptions)
 - [SceneAction](../wiki/SceneAction)
 - [SceneEditOptions](../wiki/SceneEditOptions)
 - [ScenePalette](../wiki/ScenePalette)
-- [XyLightEditOptions](../wiki/XyLightEditOptions)
 - [XyPoint](../wiki/XyPoint)
-- [XysLightEditOptions](../wiki/XysLightEditOptions)
 - [ZoneEditOptions](../wiki/ZoneEditOptions)
 
 ### Type Aliases
 
-- [ApiResourceTypeGet](../wiki/Exports#apiresourcetypeget)
-- [ApiResourceTypePost](../wiki/Exports#apiresourcetypepost)
-- [ApiResourceTypePut](../wiki/Exports#apiresourcetypeput)
-- [NarrowLight](../wiki/Exports#narrowlight)
+- [By](../wiki/Exports#by)
+- [DeviceEditOptions](../wiki/Exports#deviceeditoptions)
+- [Force](../wiki/Exports#force)
+- [NamedResourceCreateOptions](../wiki/Exports#namedresourcecreateoptions)
 - [NarrowResource](../wiki/Exports#narrowresource)
-- [Resolvable](../wiki/Exports#resolvable)
-- [Resolved](../wiki/Exports#resolved)
+- [ResourceConstructorSignature](../wiki/Exports#resourceconstructorsignature)
+- [ResourceTypeGet](../wiki/Exports#resourcetypeget)
+- [ResourceTypePost](../wiki/Exports#resourcetypepost)
+- [ResourceTypePut](../wiki/Exports#resourcetypeput)
+- [RoomCreateOptions](../wiki/Exports#roomcreateoptions)
+- [SceneCreateOptions](../wiki/Exports#scenecreateoptions)
+- [ZoneCreateOptions](../wiki/Exports#zonecreateoptions)
 
 ### Variables
 
@@ -94,20 +94,16 @@
 - [GAMUT\_A](../wiki/Exports#gamut_a)
 - [GAMUT\_B](../wiki/Exports#gamut_b)
 - [GAMUT\_C](../wiki/Exports#gamut_c)
-- [RESOURCES](../wiki/Exports#resources)
-- [RESOURCES\_EVENTS](../wiki/Exports#resources_events)
 - [RateLimits](../wiki/Exports#ratelimits)
 
 ### Functions
 
-- [areIdentifiersEqual](../wiki/Exports#areidentifiersequal)
 - [checkXyInReach](../wiki/Exports#checkxyinreach)
 - [clone](../wiki/Exports#clone)
 - [createGamut](../wiki/Exports#creategamut)
 - [createResourceIdentifier](../wiki/Exports#createresourceidentifier)
 - [createXy](../wiki/Exports#createxy)
 - [crossPoints](../wiki/Exports#crosspoints)
-- [findResourceByTypeInArray](../wiki/Exports#findresourcebytypeinarray)
 - [fromHex](../wiki/Exports#fromhex)
 - [fromRGB](../wiki/Exports#fromrgb)
 - [getClosestXy](../wiki/Exports#getclosestxy)
@@ -122,67 +118,50 @@
 
 ## Type Aliases
 
-### ApiResourceTypeGet
+### By
 
-Ƭ **ApiResourceTypeGet**<`T`\>: [`ApiResourceTypesGet`](../wiki/ApiResourceTypesGet)[`T`]
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+Ƭ **By**: `string` \| [`ResourceIdentifier`](../wiki/ResourceIdentifier)
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:71](https://github.com/S222em/hue.ts/blob/112f554/src/api/ApiResourceType.ts#L71)
+[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L7)
 
 ___
 
-### ApiResourceTypePost
+### DeviceEditOptions
 
-Ƭ **ApiResourceTypePost**<`T`\>: [`ApiResourceTypesPost`](../wiki/ApiResourceTypesPost)[`T`]
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+Ƭ **DeviceEditOptions**: `ArcheTypeResourceEditOptions`
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:129](https://github.com/S222em/hue.ts/blob/112f554/src/api/ApiResourceType.ts#L129)
+[src/structures/Device.ts:5](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L5)
 
 ___
 
-### ApiResourceTypePut
+### Force
 
-Ƭ **ApiResourceTypePut**<`T`\>: [`ApiResourceTypesPut`](../wiki/ApiResourceTypesPut)[`T`]
+Ƭ **Force**<`B`, `T`\>: `B` extends ``true`` ? [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\> : [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\> \| `undefined`
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `B` | extends `boolean` |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Defined in
 
-[src/api/ApiResourceType.ts:100](https://github.com/S222em/hue.ts/blob/112f554/src/api/ApiResourceType.ts#L100)
+[src/managers/Manager.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L9)
 
 ___
 
-### NarrowLight
+### NamedResourceCreateOptions
 
-Ƭ **NarrowLight**<`T`\>: [`Lights`](../wiki/Lights)[`T`]
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`LightCapabilities`](../wiki/LightCapabilities) |
+Ƭ **NamedResourceCreateOptions**: `Required`<[`NamedResourceEditOptions`](../wiki/NamedResourceEditOptions)\>
 
 #### Defined in
 
-[src/structures/Light.ts:24](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Light.ts#L24)
+[src/structures/NamedResource.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L10)
 
 ___
 
@@ -190,52 +169,120 @@ ___
 
 Ƭ **NarrowResource**<`T`\>: [`Resources`](../wiki/Resources)[`T`]
 
-export type NarrowResource<T extends ApiResourceType = ApiResourceType> = T extends ApiResourceType
-	? Resources[T]
-	: Resource<any> | NamedResource<any>;
-
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) = [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) = [`ResourceType`](../wiki/ResourceType) |
 
 #### Defined in
 
-[src/structures/Resource.ts:45](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L45)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L48)
 
 ___
 
-### Resolvable
+### ResourceConstructorSignature
 
-Ƭ **Resolvable**<`T`\>: [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\> \| `string` \| [`ResourceIdentifier`](../wiki/ResourceIdentifier)<`T`\>
+Ƭ **ResourceConstructorSignature**<`T`\>: (`bridge`: [`Hue`](../wiki/Hue), `data`: `any`) => [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) = [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
+
+#### Type declaration
+
+• (`bridge`, `data`)
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `bridge` | [`Hue`](../wiki/Hue) |
+| `data` | `any` |
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:50](https://github.com/S222em/hue.ts/blob/112f554/src/managers/ResourceManager.ts#L50)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L13)
 
 ___
 
-### Resolved
+### ResourceTypeGet
 
-Ƭ **Resolved**<`T`, `L`\>: `T` extends [`Light`](../wiki/ApiResourceType#light) ? [`NarrowLight`](../wiki/Exports#narrowlight)<`L`\> : [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
+Ƭ **ResourceTypeGet**<`T`\>: [`ResourceTypesGet`](../wiki/ResourceTypesGet)[`T`]
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
-| `L` | extends [`LightCapabilities`](../wiki/LightCapabilities) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Defined in
 
-[src/managers/ResourceManager.ts:66](https://github.com/S222em/hue.ts/blob/112f554/src/managers/ResourceManager.ts#L66)
+[src/api/ResourceType.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L81)
+
+___
+
+### ResourceTypePost
+
+Ƭ **ResourceTypePost**<`T`\>: [`ResourceTypesPost`](../wiki/ResourceTypesPost)[`T`]
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
+
+#### Defined in
+
+[src/api/ResourceType.ts:141](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L141)
+
+___
+
+### ResourceTypePut
+
+Ƭ **ResourceTypePut**<`T`\>: [`ResourceTypesPut`](../wiki/ResourceTypesPut)[`T`]
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
+
+#### Defined in
+
+[src/api/ResourceType.ts:111](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L111)
+
+___
+
+### RoomCreateOptions
+
+Ƭ **RoomCreateOptions**: `Required`<[`RoomEditOptions`](../wiki/RoomEditOptions)\>
+
+#### Defined in
+
+[src/structures/Room.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Room.ts#L11)
+
+___
+
+### SceneCreateOptions
+
+Ƭ **SceneCreateOptions**: `Pick`<`Required`<[`SceneEditOptions`](../wiki/SceneEditOptions)\>, ``"name"`` \| ``"actions"``\>
+
+#### Defined in
+
+[src/structures/Scene.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L42)
+
+___
+
+### ZoneCreateOptions
+
+Ƭ **ZoneCreateOptions**: `Required`<[`ZoneEditOptions`](../wiki/ZoneEditOptions)\>
+
+#### Defined in
+
+[src/structures/Zone.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L11)
 
 ## Variables
 
@@ -245,7 +292,7 @@ ___
 
 #### Defined in
 
-[src/bridge/Bridge.ts:7](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/Bridge.ts#L7)
+[src/hue/Hue.ts:19](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L19)
 
 ___
 
@@ -258,10 +305,16 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `Add` | ``"add"`` |
+| `BridgeAdd` | ``"bridgeAdd"`` |
+| `BridgeDelete` | ``"bridgeDelete"`` |
+| `BridgeUpdate` | ``"bridgeUpdate"`` |
 | `Debug` | ``"debug"`` |
 | `Delete` | ``"delete"`` |
 | `DeviceAdd` | ``"deviceAdd"`` |
 | `DeviceDelete` | ``"deviceDelete"`` |
+| `DevicePowerAdd` | ``"devicePowerAdd"`` |
+| `DevicePowerDelete` | ``"devicePowerDelete"`` |
+| `DevicePowerUpdate` | ``"devicePowerUpdate"`` |
 | `DeviceUpdate` | ``"deviceUpdate"`` |
 | `Error` | ``"error"`` |
 | `GroupedLightAdd` | ``"groupedLightAdd"`` |
@@ -270,6 +323,9 @@ ___
 | `LightAdd` | ``"lightAdd"`` |
 | `LightDelete` | ``"lightDelete"`` |
 | `LightUpdate` | ``"lightUpdate"`` |
+| `MotionAdd` | ``"motionAdd"`` |
+| `MotionDelete` | ``"motionDelete"`` |
+| `MotionUpdate` | ``"motionUpdate"`` |
 | `Raw` | ``"raw"`` |
 | `Ready` | ``"ready"`` |
 | `Request` | ``"request"`` |
@@ -281,13 +337,19 @@ ___
 | `SceneDelete` | ``"sceneDelete"`` |
 | `SceneUpdate` | ``"sceneUpdate"`` |
 | `Update` | ``"update"`` |
+| `ZigbeeConnectivityAdd` | ``"zigbeeConnectivityAdd"`` |
+| `ZigbeeConnectivityDelete` | ``"zigbeeConnectivityDelete"`` |
+| `ZigbeeConnectivityUpdate` | ``"zigbeeConnectivityUpdate"`` |
+| `ZigbeeDeviceDiscoveryAdd` | ``"zigbeeDeviceDiscoveryAdd"`` |
+| `ZigbeeDeviceDiscoveryDelete` | ``"zigbeeDeviceDiscoveryDelete"`` |
+| `ZigbeeDeviceDiscoveryUpdate` | ``"zigbeeDeviceDiscoveryUpdate"`` |
 | `ZoneAdd` | ``"zoneAdd"`` |
 | `ZoneDelete` | ``"zoneDelete"`` |
 | `ZoneUpdate` | ``"zoneUpdate"`` |
 
 #### Defined in
 
-[src/bridge/BridgeEvents.ts:11](https://github.com/S222em/hue.ts/blob/112f554/src/bridge/BridgeEvents.ts#L11)
+[src/hue/HueEvents.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/HueEvents.ts#L16)
 
 ___
 
@@ -297,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/util/color/gamut.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/gamut.ts#L13)
+[src/color/gamut.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L13)
 
 ___
 
@@ -307,7 +369,7 @@ ___
 
 #### Defined in
 
-[src/util/color/gamut.ts:14](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/gamut.ts#L14)
+[src/color/gamut.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L14)
 
 ___
 
@@ -317,90 +379,7 @@ ___
 
 #### Defined in
 
-[src/util/color/gamut.ts:15](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/gamut.ts#L15)
-
-___
-
-### RESOURCES
-
-• `Const` **RESOURCES**: `Object`
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `behaviour_instance` | `undefined` |
-| `behaviour_script` | `undefined` |
-| `bridge` | `undefined` |
-| `bridge_home` | `undefined` |
-| `button` | `undefined` |
-| `device` | typeof [`Device`](../wiki/Device) |
-| `device_power` | `undefined` |
-| `entertainment` | `undefined` |
-| `entertainment_configuration` | `undefined` |
-| `geofence` | `undefined` |
-| `geofence_client` | `undefined` |
-| `geolocation` | `undefined` |
-| `grouped_light` | typeof [`GroupedLight`](../wiki/GroupedLight) |
-| `homekit` | `undefined` |
-| `light` | { `dimming`: typeof [`DimmableLight`](../wiki/DimmableLight) = DimmableLight; `mirek`: typeof [`MirekLight`](../wiki/MirekLight) = MirekLight; `none`: typeof [`Light`](../wiki/Light) = Light; `xy`: typeof [`XyLight`](../wiki/XyLight) = XyLight; `xys`: typeof [`XysLight`](../wiki/XysLight) = XysLight } |
-| `light.dimming` | typeof [`DimmableLight`](../wiki/DimmableLight) |
-| `light.mirek` | typeof [`MirekLight`](../wiki/MirekLight) |
-| `light.none` | typeof [`Light`](../wiki/Light) |
-| `light.xy` | typeof [`XyLight`](../wiki/XyLight) |
-| `light.xys` | typeof [`XysLight`](../wiki/XysLight) |
-| `light_level` | `undefined` |
-| `motion` | `undefined` |
-| `public_image` | `undefined` |
-| `room` | typeof [`Room`](../wiki/Room) |
-| `scene` | typeof [`Scene`](../wiki/Scene) |
-| `temperature` | `undefined` |
-| `zgp_connectivity` | `undefined` |
-| `zigbee_bridge_connectivity` | `undefined` |
-| `zone` | typeof [`Zone`](../wiki/Zone) |
-
-#### Defined in
-
-[src/managers/ResourceManager.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/managers/ResourceManager.ts#L17)
-
-___
-
-### RESOURCES\_EVENTS
-
-• `Const` **RESOURCES\_EVENTS**: `Object`
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `behaviour_instance` | `undefined` |
-| `behaviour_script` | `undefined` |
-| `bridge` | `undefined` |
-| `bridge_home` | `undefined` |
-| `button` | `undefined` |
-| `device` | (``"deviceAdd"`` \| ``"deviceUpdate"`` \| ``"deviceDelete"``)[] |
-| `device_power` | `undefined` |
-| `entertainment` | `undefined` |
-| `entertainment_configuration` | `undefined` |
-| `geofence` | `undefined` |
-| `geofence_client` | `undefined` |
-| `geolocation` | `undefined` |
-| `grouped_light` | (``"groupedLightAdd"`` \| ``"groupedLightUpdate"`` \| ``"groupedLightDelete"``)[] |
-| `homekit` | `undefined` |
-| `light` | (``"lightAdd"`` \| ``"lightUpdate"`` \| ``"lightDelete"``)[] |
-| `light_level` | `undefined` |
-| `motion` | `undefined` |
-| `public_image` | `undefined` |
-| `room` | (``"roomAdd"`` \| ``"roomUpdate"`` \| ``"roomDelete"``)[] |
-| `scene` | (``"sceneAdd"`` \| ``"sceneUpdate"`` \| ``"sceneDelete"``)[] |
-| `temperature` | `undefined` |
-| `zgp_connectivity` | `undefined` |
-| `zigbee_bridge_connectivity` | `undefined` |
-| `zone` | (``"zoneAdd"`` \| ``"zoneUpdate"`` \| ``"zoneDelete"``)[] |
-
-#### Defined in
-
-[src/connections/Sse.ts:7](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Sse.ts#L7)
+[src/color/gamut.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L15)
 
 ___
 
@@ -410,32 +389,11 @@ ___
 
 #### Defined in
 
-[src/connections/Limit.ts:5](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Limit.ts#L5)
+[src/connections/Limit.ts:5](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Limit.ts#L5)
 
-[src/connections/Limit.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Limit.ts#L9)
+[src/connections/Limit.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Limit.ts#L9)
 
 ## Functions
-
-### areIdentifiersEqual
-
-▸ **areIdentifiersEqual**(`identifier1?`, `identifier2?`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `identifier1?` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\> |
-| `identifier2?` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\> |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-[src/util/resourceIdentifier.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/util/resourceIdentifier.ts#L8)
-
-___
 
 ### checkXyInReach
 
@@ -454,7 +412,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L17)
+[src/color/xy.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L17)
 
 ___
 
@@ -480,7 +438,7 @@ ___
 
 #### Defined in
 
-[src/util/clone.ts:1](https://github.com/S222em/hue.ts/blob/112f554/src/util/clone.ts#L1)
+[src/util/clone.ts:1](https://github.com/S222em/hue.ts/blob/677f29a/src/util/clone.ts#L1)
 
 ___
 
@@ -502,7 +460,7 @@ ___
 
 #### Defined in
 
-[src/util/color/gamut.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/gamut.ts#L9)
+[src/color/gamut.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L9)
 
 ___
 
@@ -514,7 +472,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -529,7 +487,7 @@ ___
 
 #### Defined in
 
-[src/util/resourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/112f554/src/util/resourceIdentifier.ts#L4)
+[src/util/resourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/677f29a/src/util/resourceIdentifier.ts#L4)
 
 ___
 
@@ -551,7 +509,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L9)
+[src/color/xy.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L9)
 
 ___
 
@@ -572,59 +530,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L13)
-
-___
-
-### findResourceByTypeInArray
-
-▸ **findResourceByTypeInArray**<`T`\>(`resources`, `type`, `force?`): [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\> \| `undefined`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `resources` | [`NarrowResource`](../wiki/Exports#narrowresource)[] |
-| `type` | `T` |
-| `force?` | `boolean` |
-
-#### Returns
-
-[`NarrowResource`](../wiki/Exports#narrowresource)<`T`\> \| `undefined`
-
-#### Defined in
-
-[src/util/util.ts:4](https://github.com/S222em/hue.ts/blob/112f554/src/util/util.ts#L4)
-
-▸ **findResourceByTypeInArray**<`T`\>(`resources`, `type`, `force`): [`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `resources` | [`NarrowResource`](../wiki/Exports#narrowresource)[] |
-| `type` | `T` |
-| `force` | ``true`` |
-
-#### Returns
-
-[`NarrowResource`](../wiki/Exports#narrowresource)<`T`\>
-
-#### Defined in
-
-[src/util/util.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/util/util.ts#L9)
+[src/color/xy.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L13)
 
 ___
 
@@ -644,7 +550,7 @@ ___
 
 #### Defined in
 
-[src/util/color/hex.ts:25](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/hex.ts#L25)
+[src/color/hex.ts:25](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L25)
 
 ___
 
@@ -664,7 +570,7 @@ ___
 
 #### Defined in
 
-[src/util/color/rgb.ts:38](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/rgb.ts#L38)
+[src/color/rgb.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/color/rgb.ts#L38)
 
 ___
 
@@ -685,7 +591,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:47](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L47)
+[src/color/xy.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L47)
 
 ___
 
@@ -707,7 +613,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:35](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L35)
+[src/color/xy.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L35)
 
 ___
 
@@ -728,7 +634,7 @@ ___
 
 #### Defined in
 
-[src/util/color/xy.ts:28](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/xy.ts#L28)
+[src/color/xy.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L28)
 
 ___
 
@@ -748,7 +654,7 @@ ___
 
 #### Defined in
 
-[src/util/color/hex.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/hex.ts#L8)
+[src/color/hex.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L8)
 
 ___
 
@@ -775,7 +681,7 @@ ___
 
 #### Defined in
 
-[src/util/merge.ts:1](https://github.com/S222em/hue.ts/blob/112f554/src/util/merge.ts#L1)
+[src/util/merge.ts:1](https://github.com/S222em/hue.ts/blob/677f29a/src/util/merge.ts#L1)
 
 ___
 
@@ -795,7 +701,7 @@ ___
 
 #### Defined in
 
-[src/util/color/gamut.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/gamut.ts#L17)
+[src/color/gamut.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L17)
 
 ___
 
@@ -815,7 +721,7 @@ ___
 
 #### Defined in
 
-[src/util/color/hex.ts:4](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/hex.ts#L4)
+[src/color/hex.ts:4](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L4)
 
 ___
 
@@ -835,7 +741,7 @@ ___
 
 #### Defined in
 
-[src/util/color/hex.ts:19](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/hex.ts#L19)
+[src/color/hex.ts:19](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L19)
 
 ___
 
@@ -855,4 +761,4 @@ ___
 
 #### Defined in
 
-[src/util/color/rgb.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/util/color/rgb.ts#L9)
+[src/color/rgb.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/rgb.ts#L9)

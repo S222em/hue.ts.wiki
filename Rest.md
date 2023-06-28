@@ -8,8 +8,8 @@
 
 ### Properties
 
-- [bridge](../wiki/Rest#bridge)
 - [dispatcher](../wiki/Rest#dispatcher)
+- [hue](../wiki/Rest#hue)
 - [limits](../wiki/Rest#limits)
 
 ### Methods
@@ -26,29 +26,19 @@
 
 ### constructor
 
-• **new Rest**(`bridge`)
+• **new Rest**(`hue`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
+| `hue` | [`Hue`](../wiki/Hue) |
 
 #### Defined in
 
-[src/connections/Rest.ts:30](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L30)
+[src/connections/Rest.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L30)
 
 ## Properties
-
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Defined in
-
-[src/connections/Rest.ts:26](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L26)
-
-___
 
 ### dispatcher
 
@@ -56,7 +46,17 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:27](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L27)
+[src/connections/Rest.ts:27](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L27)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Defined in
+
+[src/connections/Rest.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L26)
 
 ___
 
@@ -66,13 +66,13 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:28](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L28)
+[src/connections/Rest.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L28)
 
 ## Methods
 
 ### \_getLimit
 
-▸ `Private` **_getLimit**(`route`): [`Limit`](../wiki/Limit)
+▸ **_getLimit**(`route`): [`Limit`](../wiki/Limit)
 
 #### Parameters
 
@@ -86,13 +86,13 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:103](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L103)
+[src/connections/Rest.ts:104](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L104)
 
 ___
 
 ### \_queue
 
-▸ `Private` **_queue**(`route`, `method`, `data?`): `Promise`<`any`\>
+▸ **_queue**(`route`, `method`, `data?`): `Promise`<`any`\>
 
 #### Parameters
 
@@ -108,13 +108,13 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:59](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L59)
+[src/connections/Rest.ts:59](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L59)
 
 ___
 
 ### \_sanitizeRoute
 
-▸ `Private` **_sanitizeRoute**(`route`): `string`
+▸ **_sanitizeRoute**(`route`): `string`
 
 #### Parameters
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:107](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L107)
+[src/connections/Rest.ts:108](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L108)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:55](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L55)
+[src/connections/Rest.ts:55](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L55)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:43](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L43)
+[src/connections/Rest.ts:43](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L43)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:51](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L51)
+[src/connections/Rest.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L51)
 
 ___
 
@@ -210,4 +210,4 @@ ___
 
 #### Defined in
 
-[src/connections/Rest.ts:47](https://github.com/S222em/hue.ts/blob/112f554/src/connections/Rest.ts#L47)
+[src/connections/Rest.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Rest.ts#L47)

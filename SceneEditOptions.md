@@ -6,7 +6,6 @@
 
 - [actions](../wiki/SceneEditOptions#actions)
 - [name](../wiki/SceneEditOptions#name)
-- [palette](../wiki/SceneEditOptions#palette)
 - [recall](../wiki/SceneEditOptions#recall)
 - [speed](../wiki/SceneEditOptions#speed)
 
@@ -18,7 +17,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:32](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L32)
+[src/structures/Scene.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L32)
 
 ___
 
@@ -28,17 +27,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:31](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L31)
-
-___
-
-### palette
-
-• `Optional` **palette**: [`ScenePalette`](../wiki/ScenePalette)
-
-#### Defined in
-
-[src/structures/Scene.ts:33](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L33)
+[src/structures/Scene.ts:31](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L31)
 
 ___
 
@@ -56,7 +45,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L35)
+[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L35)
 
 ___
 
@@ -66,4 +55,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:34](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L34)
+[src/structures/Scene.ts:34](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L34)

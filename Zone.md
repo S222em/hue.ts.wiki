@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- [`NamedResource`](../wiki/NamedResource)<[`Zone`](../wiki/ApiResourceType#zone)\>
+- [`NamedResource`](../wiki/NamedResource)<[`Zone`](../wiki/ResourceType#zone)\>
 
   ↳ **`Zone`**
 
@@ -14,30 +14,33 @@
 
 ### Properties
 
-- [bridge](../wiki/Zone#bridge)
 - [data](../wiki/Zone#data)
+- [hue](../wiki/Zone#hue)
 - [type](../wiki/Zone#type)
 
 ### Accessors
 
-- [childIdentifiers](../wiki/Zone#childidentifiers)
-- [children](../wiki/Zone#children)
+- [archeType](../wiki/Zone#archetype)
+- [childIds](../wiki/Zone#childids)
 - [id](../wiki/Zone#id)
 - [identifier](../wiki/Zone#identifier)
+- [manager](../wiki/Zone#manager)
 - [name](../wiki/Zone#name)
-- [serviceIdentifiers](../wiki/Zone#serviceidentifiers)
-- [services](../wiki/Zone#services)
+- [serviceIds](../wiki/Zone#serviceids)
 
 ### Methods
 
 - [\_clone](../wiki/Zone#_clone)
 - [\_patch](../wiki/Zone#_patch)
-- [\_put](../wiki/Zone#_put)
 - [\_update](../wiki/Zone#_update)
 - [addChildren](../wiki/Zone#addchildren)
+- [createScene](../wiki/Zone#createscene)
+- [delete](../wiki/Zone#delete)
 - [edit](../wiki/Zone#edit)
 - [isType](../wiki/Zone#istype)
 - [removeChildren](../wiki/Zone#removechildren)
+- [setArcheType](../wiki/Zone#setarchetype)
+- [setChildren](../wiki/Zone#setchildren)
 - [setName](../wiki/Zone#setname)
 
 ## Constructors
@@ -50,8 +53,8 @@
 
 | Name | Type |
 | :------ | :------ |
-| `bridge` | [`Bridge`](../wiki/Bridge) |
-| `data` | [`ApiZoneGet`](../wiki/ApiZoneGet) & { `metadata`: { `name`: `string`  }  } |
+| `bridge` | [`Hue`](../wiki/Hue) |
+| `data` | `ZoneGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  } |
 
 #### Inherited from
 
@@ -59,27 +62,13 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L8)
+[src/structures/NamedResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L15)
 
 ## Properties
 
-### bridge
-
-• `Readonly` **bridge**: [`Bridge`](../wiki/Bridge)
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[bridge](../wiki/NamedResource#bridge)
-
-#### Defined in
-
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L48)
-
-___
-
 ### data
 
-• **data**: [`ApiZoneGet`](../wiki/ApiZoneGet) & { `metadata`: { `name`: `string`  }  }
+• **data**: `ZoneGet` & { `metadata`: { `archetype`: [`ArcheType`](../wiki/ArcheType) ; `name`: `string`  }  }
 
 #### Inherited from
 
@@ -87,13 +76,27 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:6](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L6)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L13)
+
+___
+
+### hue
+
+• `Readonly` **hue**: [`Hue`](../wiki/Hue)
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[hue](../wiki/NamedResource#hue)
+
+#### Defined in
+
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
 
 ___
 
 ### type
 
-• **type**: [`ApiResourceType`](../wiki/ApiResourceType) = `ApiResourceType.Zone`
+• **type**: [`ResourceType`](../wiki/ResourceType) = `ResourceType.Zone`
 
 #### Overrides
 
@@ -101,35 +104,39 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:12](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L12)
+[src/structures/Zone.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L14)
 
 ## Accessors
 
-### childIdentifiers
+### archeType
 
-• `get` **childIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+• `get` **archeType**(): [`ArcheType`](../wiki/ArcheType)
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
+[`ArcheType`](../wiki/ArcheType)
+
+#### Inherited from
+
+NamedResource.archeType
 
 #### Defined in
 
-[src/structures/Zone.ts:18](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L18)
+[src/structures/NamedResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L24)
 
 ___
 
-### children
+### childIds
 
-• `get` **children**(): [`NarrowResource`](../wiki/Exports#narrowresource)[]
+• `get` **childIds**(): `string`[]
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)[]
+`string`[]
 
 #### Defined in
 
-[src/structures/Zone.ts:14](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L14)
+[src/structures/Zone.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L20)
 
 ___
 
@@ -147,17 +154,17 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:52](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L52)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
 
 ___
 
 ### identifier
 
-• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+• `get` **identifier**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Returns
 
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
+[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ResourceType`](../wiki/ResourceType)\>
 
 #### Inherited from
 
@@ -165,7 +172,25 @@ NamedResource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+
+___
+
+### manager
+
+• `get` **manager**(): [`ZoneManager`](../wiki/ZoneManager)
+
+#### Returns
+
+[`ZoneManager`](../wiki/ZoneManager)
+
+#### Overrides
+
+NamedResource.manager
+
+#### Defined in
+
+[src/structures/Zone.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L16)
 
 ___
 
@@ -183,35 +208,21 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
 
 ___
 
-### serviceIdentifiers
+### serviceIds
 
-• `get` **serviceIdentifiers**(): [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
-
-#### Returns
-
-[`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[]
-
-#### Defined in
-
-[src/structures/Zone.ts:26](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L26)
-
-___
-
-### services
-
-• `get` **services**(): [`NarrowResource`](../wiki/Exports#narrowresource)[]
+• `get` **serviceIds**(): `string`[]
 
 #### Returns
 
-[`NarrowResource`](../wiki/Exports#narrowresource)[]
+`string`[]
 
 #### Defined in
 
-[src/structures/Zone.ts:22](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L22)
+[src/structures/Zone.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L24)
 
 ## Methods
 
@@ -229,7 +240,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
 
 ___
 
@@ -241,7 +252,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiZoneGet`](../wiki/ApiZoneGet)\> |
+| `data` | `Partial`<`ZoneGet`\> |
 
 #### Returns
 
@@ -253,31 +264,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L69)
-
-___
-
-### \_put
-
-▸ `Protected` **_put**(`data`): `Promise`<`void`\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | [`ApiZonePut`](../wiki/ApiZonePut) |
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Inherited from
-
-[NamedResource](../wiki/NamedResource).[_put](../wiki/NamedResource#_put)
-
-#### Defined in
-
-[src/structures/Resource.ts:83](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L83)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
 
 ___
 
@@ -289,7 +276,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `Partial`<[`ApiZoneGet`](../wiki/ApiZoneGet)\> |
+| `data` | `Partial`<`ZoneGet`\> |
 
 #### Returns
 
@@ -301,19 +288,19 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
 
 ___
 
 ### addChildren
 
-▸ **addChildren**(`...children`): `Promise`<`void`\>
+▸ **addChildren**(`children`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `...children` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[] |
+| `children` | `string`[] |
 
 #### Returns
 
@@ -321,7 +308,41 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:36](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L36)
+[src/structures/Zone.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L32)
+
+___
+
+### createScene
+
+▸ **createScene**(`options`): `Promise`<`undefined` \| `string`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options` | [`SceneCreateOptions`](../wiki/Exports#scenecreateoptions) |
+
+#### Returns
+
+`Promise`<`undefined` \| `string`\>
+
+#### Defined in
+
+[src/structures/Zone.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L28)
+
+___
+
+### delete
+
+▸ **delete**(): `Promise`<`void`\>
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Zone.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L52)
 
 ___
 
@@ -345,7 +366,7 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:42](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L42)
+[src/structures/Zone.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L48)
 
 ___
 
@@ -357,7 +378,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`ApiResourceType`](../wiki/ApiResourceType) |
+| `T` | extends [`ResourceType`](../wiki/ResourceType) |
 
 #### Parameters
 
@@ -375,19 +396,19 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:65](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Resource.ts#L65)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
 
 ___
 
 ### removeChildren
 
-▸ **removeChildren**(`...children`): `Promise`<`void`\>
+▸ **removeChildren**(`children`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `...children` | [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>[] |
+| `children` | `string`[] |
 
 #### Returns
 
@@ -395,7 +416,51 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:30](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Zone.ts#L30)
+[src/structures/Zone.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L38)
+
+___
+
+### setArcheType
+
+▸ **setArcheType**(`archeType`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `archeType` | [`ArcheType`](../wiki/ArcheType) |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Inherited from
+
+[NamedResource](../wiki/NamedResource).[setArcheType](../wiki/NamedResource#setarchetype)
+
+#### Defined in
+
+[src/structures/NamedResource.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L32)
+
+___
+
+### setChildren
+
+▸ **setChildren**(`children`): `Promise`<`void`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `children` | `string`[] |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/structures/Zone.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L44)
 
 ___
 
@@ -419,4 +484,4 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:17](https://github.com/S222em/hue.ts/blob/112f554/src/structures/NamedResource.ts#L17)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)

@@ -5,13 +5,13 @@
 ### Properties
 
 - [brightness](../wiki/SceneAction#brightness)
+- [color](../wiki/SceneAction#color)
+- [colorTemperature](../wiki/SceneAction#colortemperature)
 - [dynamics](../wiki/SceneAction#dynamics)
 - [effects](../wiki/SceneAction#effects)
-- [mirek](../wiki/SceneAction#mirek)
+- [gradient](../wiki/SceneAction#gradient)
+- [id](../wiki/SceneAction#id)
 - [on](../wiki/SceneAction#on)
-- [target](../wiki/SceneAction#target)
-- [xy](../wiki/SceneAction#xy)
-- [xys](../wiki/SceneAction#xys)
 
 ## Properties
 
@@ -21,7 +21,27 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:10](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L10)
+[src/structures/Scene.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L10)
+
+___
+
+### color
+
+• `Optional` **color**: [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/Scene.ts:12](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L12)
+
+___
+
+### colorTemperature
+
+• `Optional` **colorTemperature**: `number`
+
+#### Defined in
+
+[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L11)
 
 ___
 
@@ -37,27 +57,37 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L15)
+[src/structures/Scene.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L15)
 
 ___
 
 ### effects
 
-• `Optional` **effects**: ``"fire"`` \| ``"candle"`` \| ``"no_effect"``
+• `Optional` **effects**: [`LightEffect`](../wiki/LightEffect)
 
 #### Defined in
 
-[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L14)
+[src/structures/Scene.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L14)
 
 ___
 
-### mirek
+### gradient
 
-• `Optional` **mirek**: `number`
+• `Optional` **gradient**: [`XyPoint`](../wiki/XyPoint)[]
 
 #### Defined in
 
-[src/structures/Scene.ts:11](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L11)
+[src/structures/Scene.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L13)
+
+___
+
+### id
+
+• **id**: `string`
+
+#### Defined in
+
+[src/structures/Scene.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L8)
 
 ___
 
@@ -67,34 +97,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L9)
-
-___
-
-### target
-
-• **target**: [`ResourceIdentifier`](../wiki/ResourceIdentifier)<[`ApiResourceType`](../wiki/ApiResourceType)\>
-
-#### Defined in
-
-[src/structures/Scene.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L8)
-
-___
-
-### xy
-
-• `Optional` **xy**: [`XyPoint`](../wiki/XyPoint)
-
-#### Defined in
-
-[src/structures/Scene.ts:12](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L12)
-
-___
-
-### xys
-
-• `Optional` **xys**: [`XyPoint`](../wiki/XyPoint)[]
-
-#### Defined in
-
-[src/structures/Scene.ts:13](https://github.com/S222em/hue.ts/blob/112f554/src/structures/Scene.ts#L13)
+[src/structures/Scene.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L9)

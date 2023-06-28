@@ -5,9 +5,9 @@
 ### Properties
 
 - [brightness](../wiki/GroupedLightEditOptions#brightness)
+- [color](../wiki/GroupedLightEditOptions#color)
 - [mirek](../wiki/GroupedLightEditOptions#mirek)
 - [on](../wiki/GroupedLightEditOptions#on)
-- [xy](../wiki/GroupedLightEditOptions#xy)
 
 ## Properties
 
@@ -17,7 +17,17 @@
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L8)
+[src/structures/GroupedLight.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L8)
+
+___
+
+### color
+
+• `Optional` **color**: [`XyPoint`](../wiki/XyPoint)
+
+#### Defined in
+
+[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L10)
 
 ___
 
@@ -27,7 +37,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:9](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L9)
+[src/structures/GroupedLight.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L9)
 
 ___
 
@@ -37,14 +47,4 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:7](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L7)
-
-___
-
-### xy
-
-• `Optional` **xy**: [`XyPoint`](../wiki/XyPoint)
-
-#### Defined in
-
-[src/structures/GroupedLight.ts:10](https://github.com/S222em/hue.ts/blob/112f554/src/structures/GroupedLight.ts#L10)
+[src/structures/GroupedLight.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L7)
