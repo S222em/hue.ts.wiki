@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L15)
+[src/structures/NamedResource.ts:15](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L15)
 
 ## Properties
 
@@ -78,7 +78,7 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L13)
+[src/structures/NamedResource.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L13)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L51)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L52)
+[src/structures/Scene.ts:52](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L52)
 
 ## Accessors
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:62](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L62)
+[src/structures/Scene.ts:62](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L62)
 
 ___
 
@@ -138,7 +138,7 @@ NamedResource.archeType
 
 #### Defined in
 
-[src/structures/NamedResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L24)
+[src/structures/NamedResource.ts:24](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L24)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:58](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L58)
+[src/structures/Scene.ts:58](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L58)
 
 ___
 
@@ -170,7 +170,7 @@ NamedResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L56)
 
 ___
 
@@ -188,7 +188,7 @@ NamedResource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L60)
 
 ___
 
@@ -206,7 +206,7 @@ NamedResource.manager
 
 #### Defined in
 
-[src/structures/Scene.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L54)
+[src/structures/Scene.ts:54](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L54)
 
 ___
 
@@ -224,7 +224,7 @@ NamedResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L20)
 
 ___
 
@@ -238,7 +238,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L77)
+[src/structures/Scene.ts:77](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L77)
 
 ## Methods
 
@@ -256,7 +256,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L77)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L73)
 
 ___
 
@@ -304,7 +304,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L81)
 
 ___
 
@@ -324,7 +324,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L81)
+[src/structures/Scene.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L81)
 
 ___
 
@@ -345,7 +345,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:89](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L89)
+[src/structures/Scene.ts:89](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L89)
 
 ___
 
@@ -359,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:112](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L112)
+[src/structures/Scene.ts:112](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L112)
 
 ___
 
@@ -383,7 +383,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:108](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L108)
+[src/structures/Scene.ts:108](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L108)
 
 ___
 
@@ -404,7 +404,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:95](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L95)
+[src/structures/Scene.ts:95](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L95)
 
 ___
 
@@ -434,7 +434,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L69)
 
 ___
 
@@ -457,7 +457,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:85](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L85)
+[src/structures/Scene.ts:85](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L85)
 
 ___
 
@@ -477,7 +477,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:104](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L104)
+[src/structures/Scene.ts:104](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L104)
 
 ___
 
@@ -501,7 +501,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L32)
+[src/structures/NamedResource.ts:32](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L32)
 
 ___
 
@@ -525,4 +525,4 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L28)

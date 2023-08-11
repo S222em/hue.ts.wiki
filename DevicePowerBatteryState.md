@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[src/structures/DevicePower.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/DevicePower.ts#L8)
+[src/structures/DevicePower.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/DevicePower.ts#L8)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[src/structures/DevicePower.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/DevicePower.ts#L7)
+[src/structures/DevicePower.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/DevicePower.ts#L7)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[src/structures/DevicePower.ts:6](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/DevicePower.ts#L6)
+[src/structures/DevicePower.ts:6](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/DevicePower.ts#L6)

@@ -33,7 +33,7 @@ ArcheTypeResourceEditOptions.archeType
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L7)
+[src/structures/ArcheTypeResource.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L7)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L51)
+[src/structures/Light.ts:51](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L51)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:53](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L53)
+[src/structures/Light.ts:53](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L53)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L52)
+[src/structures/Light.ts:52](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L52)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L42)
+[src/structures/Light.ts:42](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L42)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:46](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L46)
+[src/structures/Light.ts:46](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L46)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L54)
+[src/structures/Light.ts:54](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L54)
 
 ___
 
@@ -114,7 +114,7 @@ ArcheTypeResourceEditOptions.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L7)
+[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L7)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:41](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L41)
+[src/structures/Light.ts:41](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L41)
 
 ___
 
@@ -141,4 +141,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L47)
+[src/structures/Light.ts:47](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L47)

@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[src/api/ResourceType.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L47)
+[src/api/ResourceType.ts:47](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L47)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:46](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L46)
+[src/api/ResourceType.ts:46](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L46)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:41](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L41)
+[src/api/ResourceType.ts:41](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L41)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:27](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L27)
+[src/api/ResourceType.ts:27](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L27)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:31](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L31)
+[src/api/ResourceType.ts:31](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L31)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L26)
+[src/api/ResourceType.ts:26](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L26)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:37](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L37)
+[src/api/ResourceType.ts:37](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L37)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L35)
+[src/api/ResourceType.ts:35](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L35)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L44)
+[src/api/ResourceType.ts:44](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L44)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L48)
+[src/api/ResourceType.ts:48](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L48)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:49](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L49)
+[src/api/ResourceType.ts:49](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L49)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:50](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L50)
+[src/api/ResourceType.ts:50](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L50)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L36)
+[src/api/ResourceType.ts:36](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L36)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L42)
+[src/api/ResourceType.ts:42](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L42)
 
 ___
 
@@ -178,7 +178,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L30)
+[src/api/ResourceType.ts:30](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L30)
 
 ___
 
@@ -188,7 +188,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:33](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L33)
+[src/api/ResourceType.ts:33](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L33)
 
 ___
 
@@ -198,7 +198,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:34](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L34)
+[src/api/ResourceType.ts:34](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L34)
 
 ___
 
@@ -208,7 +208,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:45](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L45)
+[src/api/ResourceType.ts:45](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L45)
 
 ___
 
@@ -218,7 +218,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L28)
+[src/api/ResourceType.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L28)
 
 ___
 
@@ -228,7 +228,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:43](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L43)
+[src/api/ResourceType.ts:43](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L43)
 
 ___
 
@@ -238,7 +238,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L32)
+[src/api/ResourceType.ts:32](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L32)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:39](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L39)
+[src/api/ResourceType.ts:39](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L39)
 
 ___
 
@@ -258,7 +258,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L38)
+[src/api/ResourceType.ts:38](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L38)
 
 ___
 
@@ -268,7 +268,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:40](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L40)
+[src/api/ResourceType.ts:40](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L40)
 
 ___
 
@@ -278,4 +278,4 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:29](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L29)
+[src/api/ResourceType.ts:29](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L29)

@@ -64,7 +64,7 @@ ArcheTypeResource<ResourceType.Device\>.constructor
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L15)
+[src/structures/ArcheTypeResource.ts:15](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L15)
 
 ## Properties
 
@@ -78,7 +78,7 @@ ArcheTypeResource.data
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L13)
+[src/structures/ArcheTypeResource.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L13)
 
 ___
 
@@ -92,7 +92,7 @@ ArcheTypeResource.hue
 
 #### Defined in
 
-[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L51)
 
 ___
 
@@ -106,7 +106,7 @@ ArcheTypeResource.type
 
 #### Defined in
 
-[src/structures/Device.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L8)
+[src/structures/Device.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L8)
 
 ## Accessors
 
@@ -124,7 +124,7 @@ ArcheTypeResource.archeType
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L20)
+[src/structures/ArcheTypeResource.ts:20](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L20)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L26)
+[src/structures/Device.ts:26](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L26)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:34](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L34)
+[src/structures/Device.ts:34](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L34)
 
 ___
 
@@ -170,7 +170,7 @@ ArcheTypeResource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L56)
 
 ___
 
@@ -188,7 +188,7 @@ ArcheTypeResource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L60)
 
 ___
 
@@ -206,7 +206,7 @@ ArcheTypeResource.manager
 
 #### Defined in
 
-[src/structures/Device.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L10)
+[src/structures/Device.ts:10](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L10)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:18](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L18)
+[src/structures/Device.ts:18](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L18)
 
 ___
 
@@ -234,7 +234,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L14)
+[src/structures/Device.ts:14](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L14)
 
 ___
 
@@ -252,7 +252,7 @@ ArcheTypeResource.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L20)
+[src/structures/NamedResource.ts:20](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L20)
 
 ___
 
@@ -266,7 +266,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:22](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L22)
+[src/structures/Device.ts:22](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L22)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L38)
+[src/structures/Device.ts:38](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L38)
 
 ___
 
@@ -294,7 +294,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L30)
+[src/structures/Device.ts:30](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L30)
 
 ## Methods
 
@@ -312,7 +312,7 @@ ArcheTypeResource.\_clone
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L77)
 
 ___
 
@@ -336,7 +336,7 @@ ArcheTypeResource.\_patch
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L73)
 
 ___
 
@@ -360,7 +360,7 @@ ArcheTypeResource.\_update
 
 #### Defined in
 
-[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L81)
 
 ___
 
@@ -374,7 +374,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:50](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L50)
+[src/structures/Device.ts:50](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L50)
 
 ___
 
@@ -398,7 +398,7 @@ ArcheTypeResource.edit
 
 #### Defined in
 
-[src/structures/Device.ts:46](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L46)
+[src/structures/Device.ts:46](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L46)
 
 ___
 
@@ -412,7 +412,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L42)
+[src/structures/Device.ts:42](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L42)
 
 ___
 
@@ -442,7 +442,7 @@ ArcheTypeResource.isType
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L69)
 
 ___
 
@@ -466,7 +466,7 @@ ArcheTypeResource.setArcheType
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L24)
+[src/structures/ArcheTypeResource.ts:24](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L24)
 
 ___
 
@@ -490,4 +490,4 @@ ArcheTypeResource.setName
 
 #### Defined in
 
-[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L28)
+[src/structures/NamedResource.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L28)

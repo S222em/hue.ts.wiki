@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/structures/Motion.ts:6](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Motion.ts#L6)
+[src/structures/Motion.ts:6](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Motion.ts#L6)

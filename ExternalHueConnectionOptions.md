@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/hue/Hue.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L44)
+[src/hue/Hue.ts:44](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L44)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L36)
+[src/hue/Hue.ts:36](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L36)

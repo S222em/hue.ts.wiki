@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L64)
+[src/structures/Resource.ts:64](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L64)
 
 ## Properties
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[src/structures/Resource.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L54)
+[src/structures/Resource.ts:54](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L54)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L51)
+[src/structures/Resource.ts:51](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L51)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L14)
+[src/structures/GroupedLight.ts:14](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L14)
 
 ## Accessors
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L28)
+[src/structures/GroupedLight.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L28)
 
 ___
 
@@ -134,7 +134,7 @@ Resource.id
 
 #### Defined in
 
-[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L56)
+[src/structures/Resource.ts:56](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L56)
 
 ___
 
@@ -152,7 +152,7 @@ Resource.identifier
 
 #### Defined in
 
-[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L60)
+[src/structures/Resource.ts:60](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L60)
 
 ___
 
@@ -170,7 +170,7 @@ Resource.manager
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L16)
+[src/structures/GroupedLight.ts:16](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L16)
 
 ___
 
@@ -184,7 +184,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L20)
+[src/structures/GroupedLight.ts:20](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L20)
 
 ## Methods
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L77)
+[src/structures/Resource.ts:77](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L77)
 
 ___
 
@@ -226,7 +226,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L73)
+[src/structures/Resource.ts:73](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L73)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L81)
+[src/structures/Resource.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L81)
 
 ___
 
@@ -270,7 +270,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L56)
+[src/structures/GroupedLight.ts:56](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L56)
 
 ___
 
@@ -284,7 +284,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L24)
+[src/structures/GroupedLight.ts:24](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L24)
 
 ___
 
@@ -314,7 +314,7 @@ this is NarrowResource<T\>
 
 #### Defined in
 
-[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L69)
+[src/structures/Resource.ts:69](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L69)
 
 ___
 
@@ -328,7 +328,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L36)
+[src/structures/GroupedLight.ts:36](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L36)
 
 ___
 
@@ -342,7 +342,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L32)
+[src/structures/GroupedLight.ts:32](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L32)
 
 ___
 
@@ -362,7 +362,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L44)
+[src/structures/GroupedLight.ts:44](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L44)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L52)
+[src/structures/GroupedLight.ts:52](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L52)
 
 ___
 
@@ -402,7 +402,7 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L48)
+[src/structures/GroupedLight.ts:48](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L48)
 
 ___
 
@@ -416,4 +416,4 @@ ___
 
 #### Defined in
 
-[src/structures/GroupedLight.ts:40](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/GroupedLight.ts#L40)
+[src/structures/GroupedLight.ts:40](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/GroupedLight.ts#L40)

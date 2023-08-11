@@ -76,7 +76,7 @@
 
 #### Defined in
 
-[src/hue/Hue.ts:74](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L74)
+[src/hue/Hue.ts:74](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L74)
 
 ## Properties
 
@@ -86,7 +86,7 @@
 
 #### Defined in
 
-[src/hue/Hue.ts:71](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L71)
+[src/hue/Hue.ts:71](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L71)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:72](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L72)
+[src/hue/Hue.ts:72](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L72)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:70](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L70)
+[src/hue/Hue.ts:70](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L70)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:65](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L65)
+[src/hue/Hue.ts:65](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L65)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:61](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L61)
+[src/hue/Hue.ts:61](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L61)
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L64)
+[src/hue/Hue.ts:64](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L64)
 
 ___
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L60)
+[src/hue/Hue.ts:60](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L60)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:67](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L67)
+[src/hue/Hue.ts:67](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L67)
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L54)
+[src/hue/Hue.ts:54](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L54)
 
 ___
 
@@ -218,7 +218,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L52)
+[src/hue/Hue.ts:52](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L52)
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:53](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L53)
+[src/hue/Hue.ts:53](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L53)
 
 ___
 
@@ -259,7 +259,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:59](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L59)
+[src/hue/Hue.ts:59](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L59)
 
 ___
 
@@ -289,7 +289,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:55](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L55)
+[src/hue/Hue.ts:55](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L55)
 
 ___
 
@@ -299,7 +299,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:62](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L62)
+[src/hue/Hue.ts:62](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L62)
 
 ___
 
@@ -309,7 +309,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:66](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L66)
+[src/hue/Hue.ts:66](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L66)
 
 ___
 
@@ -319,7 +319,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:68](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L68)
+[src/hue/Hue.ts:68](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L68)
 
 ___
 
@@ -329,7 +329,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L69)
+[src/hue/Hue.ts:69](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L69)
 
 ___
 
@@ -339,7 +339,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:63](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L63)
+[src/hue/Hue.ts:63](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L63)
 
 ___
 
@@ -456,7 +456,7 @@ node_modules/@types/node/events.d.ts:319
 
 #### Defined in
 
-[src/hue/Hue.ts:79](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L79)
+[src/hue/Hue.ts:79](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L79)
 
 ## Methods
 
@@ -476,7 +476,7 @@ node_modules/@types/node/events.d.ts:319
 
 #### Defined in
 
-[src/hue/Hue.ts:96](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L96)
+[src/hue/Hue.ts:96](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L96)
 
 ___
 
@@ -517,7 +517,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:84](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L84)
+[src/hue/Hue.ts:84](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L84)
 
 ___
 

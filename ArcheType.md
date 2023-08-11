@@ -102,7 +102,7 @@
 
 #### Defined in
 
-[src/api/ArcheType.ts:73](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L73)
+[src/api/ArcheType.ts:73](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L73)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:86](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L86)
+[src/api/ArcheType.ts:86](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L86)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:88](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L88)
+[src/api/ArcheType.ts:88](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L88)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:56](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L56)
+[src/api/ArcheType.ts:56](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L56)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:54](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L54)
+[src/api/ArcheType.ts:54](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L54)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:31](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L31)
+[src/api/ArcheType.ts:31](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L31)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L7)
+[src/api/ArcheType.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L7)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:68](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L68)
+[src/api/ArcheType.ts:68](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L68)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:49](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L49)
+[src/api/ArcheType.ts:49](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L49)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L11)
+[src/api/ArcheType.ts:11](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L11)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:12](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L12)
+[src/api/ArcheType.ts:12](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L12)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:50](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L50)
+[src/api/ArcheType.ts:50](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L50)
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:41](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L41)
+[src/api/ArcheType.ts:41](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L41)
 
 ___
 
@@ -232,7 +232,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:3](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L3)
+[src/api/ArcheType.ts:3](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L3)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:83](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L83)
+[src/api/ArcheType.ts:83](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L83)
 
 ___
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:78](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L78)
+[src/api/ArcheType.ts:78](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L78)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:53](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L53)
+[src/api/ArcheType.ts:53](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L53)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:19](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L19)
+[src/api/ArcheType.ts:19](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L19)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:70](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L70)
+[src/api/ArcheType.ts:70](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L70)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:67](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L67)
+[src/api/ArcheType.ts:67](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L67)
 
 ___
 
@@ -302,7 +302,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:40](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L40)
+[src/api/ArcheType.ts:40](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L40)
 
 ___
 
@@ -312,7 +312,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:36](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L36)
+[src/api/ArcheType.ts:36](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L36)
 
 ___
 
@@ -322,7 +322,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:23](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L23)
+[src/api/ArcheType.ts:23](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L23)
 
 ___
 
@@ -332,7 +332,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:5](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L5)
+[src/api/ArcheType.ts:5](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L5)
 
 ___
 
@@ -342,7 +342,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L14)
+[src/api/ArcheType.ts:14](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L14)
 
 ___
 
@@ -352,7 +352,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L13)
+[src/api/ArcheType.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L13)
 
 ___
 
@@ -362,7 +362,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:63](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L63)
+[src/api/ArcheType.ts:63](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L63)
 
 ___
 
@@ -372,7 +372,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L64)
+[src/api/ArcheType.ts:64](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L64)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:66](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L66)
+[src/api/ArcheType.ts:66](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L66)
 
 ___
 
@@ -392,7 +392,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:24](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L24)
+[src/api/ArcheType.ts:24](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L24)
 
 ___
 
@@ -402,7 +402,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:74](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L74)
+[src/api/ArcheType.ts:74](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L74)
 
 ___
 
@@ -412,7 +412,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:60](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L60)
+[src/api/ArcheType.ts:60](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L60)
 
 ___
 
@@ -422,7 +422,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:61](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L61)
+[src/api/ArcheType.ts:61](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L61)
 
 ___
 
@@ -432,7 +432,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:69](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L69)
+[src/api/ArcheType.ts:69](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L69)
 
 ___
 
@@ -442,7 +442,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L30)
+[src/api/ArcheType.ts:30](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L30)
 
 ___
 
@@ -452,7 +452,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:43](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L43)
+[src/api/ArcheType.ts:43](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L43)
 
 ___
 
@@ -462,7 +462,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:27](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L27)
+[src/api/ArcheType.ts:27](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L27)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:29](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L29)
+[src/api/ArcheType.ts:29](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L29)
 
 ___
 
@@ -482,7 +482,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:45](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L45)
+[src/api/ArcheType.ts:45](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L45)
 
 ___
 
@@ -492,7 +492,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L28)
+[src/api/ArcheType.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L28)
 
 ___
 
@@ -502,7 +502,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:44](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L44)
+[src/api/ArcheType.ts:44](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L44)
 
 ___
 
@@ -512,7 +512,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:33](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L33)
+[src/api/ArcheType.ts:33](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L33)
 
 ___
 
@@ -522,7 +522,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L47)
+[src/api/ArcheType.ts:47](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L47)
 
 ___
 
@@ -532,7 +532,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:46](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L46)
+[src/api/ArcheType.ts:46](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L46)
 
 ___
 
@@ -542,7 +542,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:55](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L55)
+[src/api/ArcheType.ts:55](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L55)
 
 ___
 
@@ -552,7 +552,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:52](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L52)
+[src/api/ArcheType.ts:52](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L52)
 
 ___
 
@@ -562,7 +562,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:39](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L39)
+[src/api/ArcheType.ts:39](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L39)
 
 ___
 
@@ -572,7 +572,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:85](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L85)
+[src/api/ArcheType.ts:85](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L85)
 
 ___
 
@@ -582,7 +582,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:51](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L51)
+[src/api/ArcheType.ts:51](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L51)
 
 ___
 
@@ -592,7 +592,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:76](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L76)
+[src/api/ArcheType.ts:76](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L76)
 
 ___
 
@@ -602,7 +602,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L8)
+[src/api/ArcheType.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L8)
 
 ___
 
@@ -612,7 +612,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:77](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L77)
+[src/api/ArcheType.ts:77](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L77)
 
 ___
 
@@ -622,7 +622,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:80](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L80)
+[src/api/ArcheType.ts:80](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L80)
 
 ___
 
@@ -632,7 +632,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:57](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L57)
+[src/api/ArcheType.ts:57](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L57)
 
 ___
 
@@ -642,7 +642,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:59](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L59)
+[src/api/ArcheType.ts:59](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L59)
 
 ___
 
@@ -652,7 +652,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:90](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L90)
+[src/api/ArcheType.ts:90](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L90)
 
 ___
 
@@ -662,7 +662,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L10)
+[src/api/ArcheType.ts:10](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L10)
 
 ___
 
@@ -672,7 +672,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L9)
+[src/api/ArcheType.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L9)
 
 ___
 
@@ -682,7 +682,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L48)
+[src/api/ArcheType.ts:48](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L48)
 
 ___
 
@@ -692,7 +692,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L26)
+[src/api/ArcheType.ts:26](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L26)
 
 ___
 
@@ -702,7 +702,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:89](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L89)
+[src/api/ArcheType.ts:89](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L89)
 
 ___
 
@@ -712,7 +712,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:87](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L87)
+[src/api/ArcheType.ts:87](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L87)
 
 ___
 
@@ -722,7 +722,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:82](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L82)
+[src/api/ArcheType.ts:82](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L82)
 
 ___
 
@@ -732,7 +732,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L16)
+[src/api/ArcheType.ts:16](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L16)
 
 ___
 
@@ -742,7 +742,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L17)
+[src/api/ArcheType.ts:17](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L17)
 
 ___
 
@@ -752,7 +752,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:58](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L58)
+[src/api/ArcheType.ts:58](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L58)
 
 ___
 
@@ -762,7 +762,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:18](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L18)
+[src/api/ArcheType.ts:18](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L18)
 
 ___
 
@@ -772,7 +772,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L38)
+[src/api/ArcheType.ts:38](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L38)
 
 ___
 
@@ -782,7 +782,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:6](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L6)
+[src/api/ArcheType.ts:6](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L6)
 
 ___
 
@@ -792,7 +792,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:75](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L75)
+[src/api/ArcheType.ts:75](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L75)
 
 ___
 
@@ -802,7 +802,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:84](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L84)
+[src/api/ArcheType.ts:84](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L84)
 
 ___
 
@@ -812,7 +812,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L42)
+[src/api/ArcheType.ts:42](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L42)
 
 ___
 
@@ -822,7 +822,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:79](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L79)
+[src/api/ArcheType.ts:79](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L79)
 
 ___
 
@@ -832,7 +832,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:4](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L4)
+[src/api/ArcheType.ts:4](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L4)
 
 ___
 
@@ -842,7 +842,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L81)
+[src/api/ArcheType.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L81)
 
 ___
 
@@ -852,7 +852,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L15)
+[src/api/ArcheType.ts:15](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L15)
 
 ___
 
@@ -862,7 +862,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:20](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L20)
+[src/api/ArcheType.ts:20](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L20)
 
 ___
 
@@ -872,7 +872,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:65](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L65)
+[src/api/ArcheType.ts:65](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L65)
 
 ___
 
@@ -882,7 +882,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:62](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L62)
+[src/api/ArcheType.ts:62](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L62)
 
 ___
 
@@ -892,7 +892,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:72](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L72)
+[src/api/ArcheType.ts:72](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L72)
 
 ___
 
@@ -902,7 +902,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:37](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L37)
+[src/api/ArcheType.ts:37](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L37)
 
 ___
 
@@ -912,7 +912,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:2](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L2)
+[src/api/ArcheType.ts:2](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L2)
 
 ___
 
@@ -922,7 +922,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:71](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L71)
+[src/api/ArcheType.ts:71](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L71)
 
 ___
 
@@ -932,7 +932,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:34](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L34)
+[src/api/ArcheType.ts:34](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L34)
 
 ___
 
@@ -942,7 +942,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L35)
+[src/api/ArcheType.ts:35](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L35)
 
 ___
 
@@ -952,7 +952,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:21](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L21)
+[src/api/ArcheType.ts:21](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L21)
 
 ___
 
@@ -962,7 +962,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:22](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L22)
+[src/api/ArcheType.ts:22](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L22)
 
 ___
 
@@ -972,7 +972,7 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:25](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L25)
+[src/api/ArcheType.ts:25](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L25)
 
 ___
 
@@ -982,4 +982,4 @@ ___
 
 #### Defined in
 
-[src/api/ArcheType.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ArcheType.ts#L32)
+[src/api/ArcheType.ts:32](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ArcheType.ts#L32)

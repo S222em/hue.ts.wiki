@@ -26,7 +26,7 @@ ArcheTypeResourceEditOptions.archeType
 
 #### Defined in
 
-[src/structures/ArcheTypeResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/ArcheTypeResource.ts#L7)
+[src/structures/ArcheTypeResource.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/ArcheTypeResource.ts#L7)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Room.ts#L8)
+[src/structures/Room.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Room.ts#L8)
 
 ___
 
@@ -50,4 +50,4 @@ ArcheTypeResourceEditOptions.name
 
 #### Defined in
 
-[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L7)
+[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L7)

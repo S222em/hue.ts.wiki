@@ -124,7 +124,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L7)
+[src/managers/Manager.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L7)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/structures/Device.ts:5](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Device.ts#L5)
+[src/structures/Device.ts:5](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Device.ts#L5)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L9)
+[src/managers/Manager.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L9)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[src/structures/NamedResource.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L10)
+[src/structures/NamedResource.ts:10](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L10)
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Resource.ts#L48)
+[src/structures/Resource.ts:48](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Resource.ts#L48)
 
 ___
 
@@ -204,7 +204,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L13)
+[src/managers/Manager.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L13)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:81](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L81)
+[src/api/ResourceType.ts:81](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L81)
 
 ___
 
@@ -236,7 +236,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:141](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L141)
+[src/api/ResourceType.ts:141](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L141)
 
 ___
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[src/api/ResourceType.ts:111](https://github.com/S222em/hue.ts/blob/677f29a/src/api/ResourceType.ts#L111)
+[src/api/ResourceType.ts:111](https://github.com/S222em/hue.ts/blob/7597b9c/src/api/ResourceType.ts#L111)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[src/structures/Room.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Room.ts#L11)
+[src/structures/Room.ts:11](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Room.ts#L11)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:42](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L42)
+[src/structures/Scene.ts:42](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L42)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/structures/Zone.ts:11](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Zone.ts#L11)
+[src/structures/Zone.ts:11](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Zone.ts#L11)
 
 ## Variables
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[src/hue/Hue.ts:19](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/Hue.ts#L19)
+[src/hue/Hue.ts:19](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/Hue.ts#L19)
 
 ___
 
@@ -349,7 +349,7 @@ ___
 
 #### Defined in
 
-[src/hue/HueEvents.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/hue/HueEvents.ts#L16)
+[src/hue/HueEvents.ts:16](https://github.com/S222em/hue.ts/blob/7597b9c/src/hue/HueEvents.ts#L16)
 
 ___
 
@@ -359,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/color/gamut.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L13)
+[src/color/gamut.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/gamut.ts#L13)
 
 ___
 
@@ -369,7 +369,7 @@ ___
 
 #### Defined in
 
-[src/color/gamut.ts:14](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L14)
+[src/color/gamut.ts:14](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/gamut.ts#L14)
 
 ___
 
@@ -379,7 +379,7 @@ ___
 
 #### Defined in
 
-[src/color/gamut.ts:15](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L15)
+[src/color/gamut.ts:15](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/gamut.ts#L15)
 
 ___
 
@@ -389,9 +389,9 @@ ___
 
 #### Defined in
 
-[src/connections/Limit.ts:5](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Limit.ts#L5)
+[src/connections/Limit.ts:5](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Limit.ts#L5)
 
-[src/connections/Limit.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Limit.ts#L9)
+[src/connections/Limit.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Limit.ts#L9)
 
 ## Functions
 
@@ -412,7 +412,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L17)
+[src/color/xy.ts:17](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L17)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Defined in
 
-[src/util/clone.ts:1](https://github.com/S222em/hue.ts/blob/677f29a/src/util/clone.ts#L1)
+[src/util/clone.ts:1](https://github.com/S222em/hue.ts/blob/7597b9c/src/util/clone.ts#L1)
 
 ___
 
@@ -460,7 +460,7 @@ ___
 
 #### Defined in
 
-[src/color/gamut.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L9)
+[src/color/gamut.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/gamut.ts#L9)
 
 ___
 
@@ -487,7 +487,7 @@ ___
 
 #### Defined in
 
-[src/util/resourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/677f29a/src/util/resourceIdentifier.ts#L4)
+[src/util/resourceIdentifier.ts:4](https://github.com/S222em/hue.ts/blob/7597b9c/src/util/resourceIdentifier.ts#L4)
 
 ___
 
@@ -509,7 +509,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L9)
+[src/color/xy.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L9)
 
 ___
 
@@ -530,7 +530,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:13](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L13)
+[src/color/xy.ts:13](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L13)
 
 ___
 
@@ -550,7 +550,7 @@ ___
 
 #### Defined in
 
-[src/color/hex.ts:25](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L25)
+[src/color/hex.ts:25](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/hex.ts#L25)
 
 ___
 
@@ -570,7 +570,7 @@ ___
 
 #### Defined in
 
-[src/color/rgb.ts:38](https://github.com/S222em/hue.ts/blob/677f29a/src/color/rgb.ts#L38)
+[src/color/rgb.ts:38](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/rgb.ts#L38)
 
 ___
 
@@ -591,7 +591,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:47](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L47)
+[src/color/xy.ts:47](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L47)
 
 ___
 
@@ -613,7 +613,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L35)
+[src/color/xy.ts:35](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L35)
 
 ___
 
@@ -634,7 +634,7 @@ ___
 
 #### Defined in
 
-[src/color/xy.ts:28](https://github.com/S222em/hue.ts/blob/677f29a/src/color/xy.ts#L28)
+[src/color/xy.ts:28](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/xy.ts#L28)
 
 ___
 
@@ -654,7 +654,7 @@ ___
 
 #### Defined in
 
-[src/color/hex.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L8)
+[src/color/hex.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/hex.ts#L8)
 
 ___
 
@@ -681,7 +681,7 @@ ___
 
 #### Defined in
 
-[src/util/merge.ts:1](https://github.com/S222em/hue.ts/blob/677f29a/src/util/merge.ts#L1)
+[src/util/merge.ts:1](https://github.com/S222em/hue.ts/blob/7597b9c/src/util/merge.ts#L1)
 
 ___
 
@@ -701,7 +701,7 @@ ___
 
 #### Defined in
 
-[src/color/gamut.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/color/gamut.ts#L17)
+[src/color/gamut.ts:17](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/gamut.ts#L17)
 
 ___
 
@@ -721,7 +721,7 @@ ___
 
 #### Defined in
 
-[src/color/hex.ts:4](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L4)
+[src/color/hex.ts:4](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/hex.ts#L4)
 
 ___
 
@@ -741,7 +741,7 @@ ___
 
 #### Defined in
 
-[src/color/hex.ts:19](https://github.com/S222em/hue.ts/blob/677f29a/src/color/hex.ts#L19)
+[src/color/hex.ts:19](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/hex.ts#L19)
 
 ___
 
@@ -761,4 +761,4 @@ ___
 
 #### Defined in
 
-[src/color/rgb.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/color/rgb.ts#L9)
+[src/color/rgb.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/color/rgb.ts#L9)

@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:21](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L21)
+[src/managers/Manager.ts:21](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L21)
 
 ## Properties
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[src/managers/Manager.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L17)
+[src/managers/Manager.ts:17](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L17)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[src/managers/MotionManager.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/MotionManager.ts#L7)
+[src/managers/MotionManager.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/MotionManager.ts#L7)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L16)
+[src/managers/Manager.ts:16](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L16)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/managers/MotionManager.ts:6](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/MotionManager.ts#L6)
+[src/managers/MotionManager.ts:6](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/MotionManager.ts#L6)
 
 ## Methods
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:25](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L25)
+[src/managers/Manager.ts:25](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L25)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:45](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L45)
+[src/managers/Manager.ts:45](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L45)
 
 ___
 
@@ -174,7 +174,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:33](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L33)
+[src/managers/Manager.ts:33](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L33)
 
 ___
 
@@ -198,7 +198,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:41](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L41)
+[src/managers/Manager.ts:41](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L41)
 
 ___
 
@@ -223,7 +223,7 @@ ___
 
 #### Defined in
 
-[src/managers/Manager.ts:37](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/Manager.ts#L37)
+[src/managers/Manager.ts:37](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/Manager.ts#L37)
 
 ___
 
@@ -244,4 +244,4 @@ ___
 
 #### Defined in
 
-[src/managers/MotionManager.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/managers/MotionManager.ts#L9)
+[src/managers/MotionManager.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/managers/MotionManager.ts#L9)

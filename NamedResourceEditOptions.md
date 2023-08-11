@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/NamedResource.ts#L7)
+[src/structures/NamedResource.ts:7](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/NamedResource.ts#L7)

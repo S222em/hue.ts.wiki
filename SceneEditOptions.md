@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[src/structures/Scene.ts:32](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L32)
+[src/structures/Scene.ts:32](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L32)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:31](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L31)
+[src/structures/Scene.ts:31](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L31)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L35)
+[src/structures/Scene.ts:35](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L35)
 
 ___
 
@@ -55,4 +55,4 @@ ___
 
 #### Defined in
 
-[src/structures/Scene.ts:34](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Scene.ts#L34)
+[src/structures/Scene.ts:34](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Scene.ts#L34)

@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L65)
+[src/structures/Light.ts:65](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L65)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L64)
+[src/structures/Light.ts:64](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L64)

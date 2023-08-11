@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[src/connections/Sse.ts:12](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L12)
+[src/connections/Sse.ts:12](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L12)
 
 ## Properties
 
@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[src/connections/Sse.ts:10](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L10)
+[src/connections/Sse.ts:10](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L10)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:9](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L9)
+[src/connections/Sse.ts:9](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L9)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:8](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L8)
+[src/connections/Sse.ts:8](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L8)
 
 ## Methods
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L82)
+[src/connections/Sse.ts:82](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L82)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:30](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L30)
+[src/connections/Sse.ts:30](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L30)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:26](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L26)
+[src/connections/Sse.ts:26](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L26)
 
 ___
 
@@ -137,4 +137,4 @@ ___
 
 #### Defined in
 
-[src/connections/Sse.ts:55](https://github.com/S222em/hue.ts/blob/677f29a/src/connections/Sse.ts#L55)
+[src/connections/Sse.ts:55](https://github.com/S222em/hue.ts/blob/7597b9c/src/connections/Sse.ts#L55)

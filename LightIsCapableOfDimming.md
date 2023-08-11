@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/structures/Light.ts:16](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L16)
+[src/structures/Light.ts:16](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L16)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[src/structures/Light.ts:17](https://github.com/S222em/hue.ts/blob/677f29a/src/structures/Light.ts#L17)
+[src/structures/Light.ts:17](https://github.com/S222em/hue.ts/blob/7597b9c/src/structures/Light.ts#L17)
